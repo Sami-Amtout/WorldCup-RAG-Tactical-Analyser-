@@ -1,0 +1,286 @@
+{
+  "document_id": "2018_group_a_russia_vs_uruguay",
+  "chunk_count": 11,
+  "metadata": {
+    "doc_type": "match_document",
+    "year": "2018",
+    "competition": "FIFA World Cup",
+    "stage": "group_stage",
+    "date": "2018-06-25",
+    "venue": "Cosmos Arena, Samara",
+    "team_a": "Russia",
+    "team_b": "Uruguay",
+    "teams": [
+      "Russia",
+      "Uruguay"
+    ],
+    "score": "0-3",
+    "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md"
+  },
+  "chunks": [
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__01__1-match-identity",
+      "text": "## 1. Match Identity\n\n- Competition: FIFA World Cup\n- Year: 2018\n- Stage: group_stage\n- Date: 2018-06-25\n- Venue: Cosmos Arena, Samara\n- Match ID: 2018_group_a_russia_vs_uruguay\n- Score: 0-3\n- Team A: Russia\n- Team B: Uruguay\n- Team A Formation: 4-2-3-1\n- Team B Formation: 4-4-2\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 0,
+        "section_number": "1",
+        "section_heading": "1. Match Identity"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__02__2-one-line-tactical-answer",
+      "text": "## 2. One-Line Tactical Answer\n\nFrom starting shapes of 4-2-3-1 and 4-4-2, Russia created 3 shots (0.18 xG) to Uruguay's 16 (2.48 xG), with counter/set-piece shot splits of 0/1 and 1/7.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 1,
+        "section_number": "2",
+        "section_heading": "2. One-Line Tactical Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__03__3-tactical-summary",
+      "text": "## 3. Tactical Summary\n\nThe StatsBomb event record shows that Uruguay had the higher StatsBomb xG (2.48–0.18); average shot values were 0.060 for Russia and 0.155 for Uruguay. Completed final-third entries were 35–39, while explicitly tagged counterpressures were 27–35. Goal origins were Russia: no recorded goals; Uruguay: 1 from corner, 1 from free kick, 1 opponent own goal. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 2,
+        "section_number": "3",
+        "section_heading": "3. Tactical Summary"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__04__4-russia-tactical-profile",
+      "text": "## 4. Russia Tactical Profile\n\n### 4.1 In Possession\n\nStarted in a 4-2-3-1. Completed 290 of 380 passes (76.3%), including 35 completed entries from outside into the final third. The passing profile contained 100 attempts of at least 30 yards and 3 completed crosses from 8 attempted. The attack produced 3 open-play shots (0.18 xG) and 3 shots overall (0.18 xG).\n\n### 4.2 Out of Possession\n\nStatsBomb recorded 218 pressures, 7 interceptions, 18 blocks and 31 ball recoveries, with 19 fouls committed. The opponent finished 39 entries into the final third and generated 16 shots (2.48 xG).\n\n### 4.3 Transitions\n\nRussia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Russia defensive transition: recorded 27 pressure event(s) explicitly tagged 'counterpress' and allowed Uruguay 1 counterattack shot(s) (0.12 xG).\n\n### 4.4 Set Pieces\n\nRussia took 2 corner(s) and generated 1 shot(s) from corner, free-kick or throw-in play patterns, worth 0.09 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 3,
+        "section_number": "4",
+        "section_heading": "4. Russia Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__05__5-uruguay-tactical-profile",
+      "text": "## 5. Uruguay Tactical Profile\n\n### 5.1 In Possession\n\nStarted in a 4-4-2. Completed 436 of 526 passes (82.9%), including 39 completed entries from outside into the final third. The passing profile contained 126 attempts of at least 30 yards and 4 completed crosses from 9 attempted. The attack produced 14 open-play shots (2.30 xG) and 16 shots overall (2.48 xG).\n\n### 5.2 Out of Possession\n\nStatsBomb recorded 146 pressures, 6 interceptions, 12 blocks and 37 ball recoveries, with 19 fouls committed. The opponent finished 35 entries into the final third and generated 3 shots (0.18 xG).\n\n### 5.3 Transitions\n\nUruguay attacking transition: produced 1 shot(s) and 0.12 xG from possessions StatsBomb tagged 'From Counter'. Uruguay defensive transition: recorded 35 pressure event(s) explicitly tagged 'counterpress' and allowed Russia 0 counterattack shot(s) (0.00 xG).\n\n### 5.4 Set Pieces\n\nUruguay took 4 corner(s) and generated 7 shot(s) from corner, free-kick or throw-in play patterns, worth 1.37 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 4,
+        "section_number": "5",
+        "section_heading": "5. Uruguay Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__06__6-key-match-stats",
+      "text": "## 6. Key Match Stats\n\n- Team: Russia\n- Shots: 3\n- Shots On Target: 1\n- xG: 0.18\n- Average Shot xG: 0.06\n- Open Play Shots: 3\n- Open-Play xG: 0.18\n- Passes Attempted: 380\n- Passes Completed: 290\n- Pass Completion %: 76.3\n- Crosses Attempted: 8\n- Crosses Completed: 3\n- Long Passes Attempted: 100\n- Completed Final Third Entries: 35\n- Corners: 2\n- Counterattack Shots: 0\n- Counterattack xG: 0\n- Set Piece Shots: 1\n- Set-Piece xG: 0.09\n- Pressures: 218\n- Counterpressures: 27\n- Interceptions: 7\n- Blocks: 18\n- Recoveries: 31\n- Fouls Committed: 19\n- Yellow Cards: 2\n- Red Cards: 1\n\n- Team: Uruguay\n- Shots: 16\n- Shots On Target: 6\n- xG: 2.48\n- Average Shot xG: 0.155\n- Open Play Shots: 14\n- Open-Play xG: 2.3\n- Passes Attempted: 526\n- Passes Completed: 436\n- Pass Completion %: 82.9\n- Crosses Attempted: 9\n- Crosses Completed: 4\n- Long Passes Attempted: 126\n- Completed Final Third Entries: 39\n- Corners: 4\n- Counterattack Shots: 1\n- Counterattack xG: 0.12\n- Set Piece Shots: 7\n- Set-Piece xG: 1.37\n- Pressures: 146\n- Counterpressures: 35\n- Interceptions: 6\n- Blocks: 12\n- Recoveries: 37\n- Fouls Committed: 19\n- Yellow Cards: 1\n- Red Cards: 0\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 5,
+        "section_number": "6",
+        "section_heading": "6. Key Match Stats"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__07__7-key-tactical-moments",
+      "text": "## 7. Key Tactical Moments\n\n- Minute: 9\n- Second: 28\n- Event: goal\n- Team: Uruguay\n- Player: Luis Alberto Suárez Díaz\n- Play Pattern: From Free Kick\n- Shot Type: Free Kick\n- StatsBomb xG: 0.122\n\n- Minute: 11\n- Second: 51\n- Event: highest_xg_non_goal_chance\n- Team: Russia\n- Player: Denis Cheryshev\n- Outcome: Saved\n- Play Pattern: From Free Kick\n- StatsBomb xG: 0.086\n\n- Minute: 22\n- Second: 42\n- Event: own_goal_against\n- Team: Russia\n- Player: Denis Cheryshev\n\n- Minute: 27\n- Second: 45\n- Event: highest_xg_non_goal_chance\n- Team: Uruguay\n- Player: Rodrigo Bentancur Colmán\n- Outcome: Saved\n- Play Pattern: Regular Play\n- StatsBomb xG: 0.433\n\n- Minute: 35\n- Second: 28\n- Event: dismissal\n- Team: Russia\n- Player: Igor Smolnikov\n- Card: Second Yellow\n\n- Minute: 89\n- Second: 48\n- Event: goal\n- Team: Uruguay\n- Player: Edinson Roberto Cavani Gómez\n- Play Pattern: From Corner\n- Shot Type: Open Play\n- StatsBomb xG: 0.708\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 6,
+        "section_number": "7",
+        "section_heading": "7. Key Tactical Moments"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__08__8-tactical-patterns-shown-in-this-match",
+      "text": "## 8. Tactical Patterns Shown in This Match\n\n- Pattern: shot_and_chance_profile\n- Russia:\n  - Shots: 3\n  - xG: 0.18\n- Uruguay:\n  - Shots: 16\n  - xG: 2.48\n\n- Pattern: attacking_and_defensive_transition\n- Russia:\n  - Shots From Counter: 0\n  - Counterattack xG: 0\n  - Counterpressures: 27\n  - Opponent Counter Shots Allowed: 1\n- Uruguay:\n  - Shots From Counter: 1\n  - Counterattack xG: 0.12\n  - Counterpressures: 35\n  - Opponent Counter Shots Allowed: 0\n\n- Pattern: set_piece_attack\n- Russia:\n  - Set Piece Shots: 1\n  - Set-Piece xG: 0.09\n- Uruguay:\n  - Set Piece Shots: 7\n  - Set-Piece xG: 1.37\n\n- Pattern: territory_and_delivery\n- Russia:\n  - Completed Final Third Entries: 35\n  - Crosses Attempted: 8\n  - Long Passes Attempted: 100\n- Uruguay:\n  - Completed Final Third Entries: 39\n  - Crosses Attempted: 9\n  - Long Passes Attempted: 126\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 7,
+        "section_number": "8",
+        "section_heading": "8. Tactical Patterns Shown in This Match"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__09__9-retrieval-questions-this-document-should-answer",
+      "text": "## 9. Retrieval Questions This Document Should Answer\n\n- What formations did Russia and Uruguay start in?\n- How did Russia and Uruguay compare in shots and StatsBomb xG?\n- Which goals, dismissals, counterattacks and set pieces shaped the match?\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 8,
+        "section_number": "9",
+        "section_heading": "9. Retrieval Questions This Document Should Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__10__10-data-sources-used",
+      "text": "## 10. Data Sources Used\n\n- Source: StatsBomb Open Data match metadata\n- URL: https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json\n- Match ID: 7558\n- Used For: date, teams, score, stage and stadium cross-check\n\n- Source: StatsBomb Open Data events\n- URL: https://github.com/statsbomb/open-data/blob/master/data/events/7558.json\n- Used For: starting formations, event counts, xG, goals, cards and tactical evidence\n\n- Source: StatsBomb Open Data lineups\n- URL: https://github.com/statsbomb/open-data/blob/master/data/lineups/7558.json\n- Used For: lineup identity cross-check\n\n- Source: FIFA 2018 World Cup Technical Study Group report\n- URL: https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf\n- Used For: high-level transition and set-piece analysis framework; not match-event counts\n\n---",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 9,
+        "section_number": "10",
+        "section_heading": "10. Data Sources Used"
+      }
+    },
+    {
+      "chunk_id": "2018-group-a-russia-vs-uruguay__11__11-data-gaps-things-to-improve-later",
+      "text": "## 11. Data Gaps / Things To Improve Later\n\n- StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.\n- Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.\n- Tactical prose is restricted to patterns directly measurable in the cited event data.",
+      "metadata": {
+        "document_id": "2018_group_a_russia_vs_uruguay",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-25",
+        "venue": "Cosmos Arena, Samara",
+        "team_a": "Russia",
+        "team_b": "Uruguay",
+        "teams": [
+          "Russia",
+          "Uruguay"
+        ],
+        "score": "0-3",
+        "source_document": "data/processed/match_documents/2018/group-stage/russia_vs_uruguay_2018-group-a-russia-vs-uruguay.md",
+        "section_index": 10,
+        "section_number": "11",
+        "section_heading": "11. Data Gaps / Things To Improve Later"
+      }
+    }
+  ]
+}

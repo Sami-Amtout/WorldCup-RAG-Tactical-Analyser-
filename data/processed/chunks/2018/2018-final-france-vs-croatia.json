@@ -1,0 +1,286 @@
+{
+  "document_id": "2018_final_france_vs_croatia",
+  "chunk_count": 11,
+  "metadata": {
+    "doc_type": "match_document",
+    "year": "2018",
+    "competition": "FIFA World Cup",
+    "stage": "final",
+    "date": "2018-07-15",
+    "venue": "Luzhniki Stadium, Moscow",
+    "team_a": "France",
+    "team_b": "Croatia",
+    "teams": [
+      "France",
+      "Croatia"
+    ],
+    "score": "4-2",
+    "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md"
+  },
+  "chunks": [
+    {
+      "chunk_id": "2018-final-france-vs-croatia__01__1-match-identity",
+      "text": "## 1. Match Identity\n\n- Competition: FIFA World Cup\n- Year: 2018\n- Stage: final\n- Date: 2018-07-15\n- Venue: Luzhniki Stadium, Moscow\n- Match ID: 2018_final_france_vs_croatia\n- Score: 4-2\n- Team A: France\n- Team B: Croatia\n- Team A Formation: 4-4-2\n- Team B Formation: 4-3-3\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 0,
+        "section_number": "1",
+        "section_heading": "1. Match Identity"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__02__2-one-line-tactical-answer",
+      "text": "## 2. One-Line Tactical Answer\n\nFrom starting shapes of 4-4-2 and 4-3-3, France created 8 shots (1.10 xG) to Croatia's 15 (1.48 xG), with counter/set-piece shot splits of 0/3 and 0/9.\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 1,
+        "section_number": "2",
+        "section_heading": "2. One-Line Tactical Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__03__3-tactical-summary",
+      "text": "## 3. Tactical Summary\n\nThe StatsBomb event record shows that Croatia had the higher StatsBomb xG (1.48–1.10); average shot values were 0.137 for France and 0.099 for Croatia. Completed final-third entries were 19–50, while explicitly tagged counterpressures were 27–31. Goal origins were France: 1 from throw in, 1 opponent own goal, 1 penalty, 1 regular play; Croatia: 1 from free kick, 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 2,
+        "section_number": "3",
+        "section_heading": "3. Tactical Summary"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__04__4-france-tactical-profile",
+      "text": "## 4. France Tactical Profile\n\n### 4.1 In Possession\n\nStarted in a 4-4-2. Completed 202 of 292 passes (69.2%), including 19 completed entries from outside into the final third. The passing profile contained 80 attempts of at least 30 yards and 1 completed crosses from 4 attempted. The attack produced 7 open-play shots (0.31 xG) and 8 shots overall (1.10 xG).\n\n### 4.2 Out of Possession\n\nStatsBomb recorded 157 pressures, 11 interceptions, 18 blocks and 43 ball recoveries, with 14 fouls committed. The opponent finished 50 entries into the final third and generated 15 shots (1.48 xG).\n\n### 4.3 Transitions\n\nFrance attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. France defensive transition: recorded 27 pressure event(s) explicitly tagged 'counterpress' and allowed Croatia 0 counterattack shot(s) (0.00 xG).\n\n### 4.4 Set Pieces\n\nFrance took 2 corner(s) and generated 3 shot(s) from corner, free-kick or throw-in play patterns, worth 0.15 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 3,
+        "section_number": "4",
+        "section_heading": "4. France Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__05__5-croatia-tactical-profile",
+      "text": "## 5. Croatia Tactical Profile\n\n### 5.1 In Possession\n\nStarted in a 4-3-3. Completed 448 of 554 passes (80.9%), including 50 completed entries from outside into the final third. The passing profile contained 106 attempts of at least 30 yards and 6 completed crosses from 25 attempted. The attack produced 15 open-play shots (1.48 xG) and 15 shots overall (1.48 xG).\n\n### 5.2 Out of Possession\n\nStatsBomb recorded 97 pressures, 6 interceptions, 15 blocks and 45 ball recoveries, with 14 fouls committed. The opponent finished 19 entries into the final third and generated 8 shots (1.10 xG).\n\n### 5.3 Transitions\n\nCroatia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Croatia defensive transition: recorded 31 pressure event(s) explicitly tagged 'counterpress' and allowed France 0 counterattack shot(s) (0.00 xG).\n\n### 5.4 Set Pieces\n\nCroatia took 6 corner(s) and generated 9 shot(s) from corner, free-kick or throw-in play patterns, worth 0.70 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 4,
+        "section_number": "5",
+        "section_heading": "5. Croatia Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__06__6-key-match-stats",
+      "text": "## 6. Key Match Stats\n\n- Team: France\n- Shots: 8\n- Shots On Target: 6\n- xG: 1.1\n- Average Shot xG: 0.137\n- Open Play Shots: 7\n- Open-Play xG: 0.31\n- Passes Attempted: 292\n- Passes Completed: 202\n- Pass Completion %: 69.2\n- Crosses Attempted: 4\n- Crosses Completed: 1\n- Long Passes Attempted: 80\n- Completed Final Third Entries: 19\n- Corners: 2\n- Counterattack Shots: 0\n- Counterattack xG: 0\n- Set Piece Shots: 3\n- Set-Piece xG: 0.15\n- Pressures: 157\n- Counterpressures: 27\n- Interceptions: 11\n- Blocks: 18\n- Recoveries: 43\n- Fouls Committed: 14\n- Yellow Cards: 1\n- Red Cards: 0\n\n- Team: Croatia\n- Shots: 15\n- Shots On Target: 3\n- xG: 1.48\n- Average Shot xG: 0.099\n- Open Play Shots: 15\n- Open-Play xG: 1.48\n- Passes Attempted: 554\n- Passes Completed: 448\n- Pass Completion %: 80.9\n- Crosses Attempted: 25\n- Crosses Completed: 6\n- Long Passes Attempted: 106\n- Completed Final Third Entries: 50\n- Corners: 6\n- Counterattack Shots: 0\n- Counterattack xG: 0\n- Set Piece Shots: 9\n- Set-Piece xG: 0.7\n- Pressures: 97\n- Counterpressures: 31\n- Interceptions: 6\n- Blocks: 15\n- Recoveries: 45\n- Fouls Committed: 14\n- Yellow Cards: 1\n- Red Cards: 0\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 5,
+        "section_number": "6",
+        "section_heading": "6. Key Match Stats"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__07__7-key-tactical-moments",
+      "text": "## 7. Key Tactical Moments\n\n- Minute: 17\n- Second: 56\n- Event: own_goal_against\n- Team: Croatia\n- Player: Mario Mandžukić\n\n- Minute: 27\n- Second: 53\n- Event: goal\n- Team: Croatia\n- Player: Ivan Perišić\n- Play Pattern: From Free Kick\n- Shot Type: Open Play\n- StatsBomb xG: 0.084\n- Assist: Domagoj Vida\n\n- Minute: 37\n- Second: 56\n- Event: goal\n- Team: France\n- Player: Antoine Griezmann\n- Play Pattern: Other\n- Shot Type: Penalty\n- StatsBomb xG: 0.783\n\n- Minute: 45\n- Second: 17\n- Event: highest_xg_non_goal_chance\n- Team: Croatia\n- Player: Domagoj Vida\n- Outcome: Off T\n- Play Pattern: From Corner\n- StatsBomb xG: 0.141\n\n- Minute: 58\n- Second: 33\n- Event: goal\n- Team: France\n- Player: Paul Pogba\n- Play Pattern: From Throw In\n- Shot Type: Open Play\n- StatsBomb xG: 0.086\n\n- Minute: 60\n- Second: 46\n- Event: highest_xg_non_goal_chance\n- Team: France\n- Player: Olivier Giroud\n- Outcome: Wayward\n- Play Pattern: Regular Play\n- StatsBomb xG: 0.07\n\n- Minute: 64\n- Second: 36\n- Event: goal\n- Team: France\n- Player: Kylian Mbappé Lottin\n- Play Pattern: Regular Play\n- Shot Type: Open Play\n- StatsBomb xG: 0.045\n- Assist: Lucas Hernández Pi\n\n- Minute: 68\n- Second: 8\n- Event: goal\n- Team: Croatia\n- Player: Mario Mandžukić\n- Play Pattern: Regular Play\n- Shot Type: Open Play\n- StatsBomb xG: 0.563\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 6,
+        "section_number": "7",
+        "section_heading": "7. Key Tactical Moments"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__08__8-tactical-patterns-shown-in-this-match",
+      "text": "## 8. Tactical Patterns Shown in This Match\n\n- Pattern: shot_and_chance_profile\n- France:\n  - Shots: 8\n  - xG: 1.1\n- Croatia:\n  - Shots: 15\n  - xG: 1.48\n\n- Pattern: attacking_and_defensive_transition\n- France:\n  - Shots From Counter: 0\n  - Counterattack xG: 0\n  - Counterpressures: 27\n  - Opponent Counter Shots Allowed: 0\n- Croatia:\n  - Shots From Counter: 0\n  - Counterattack xG: 0\n  - Counterpressures: 31\n  - Opponent Counter Shots Allowed: 0\n\n- Pattern: set_piece_attack\n- France:\n  - Set Piece Shots: 3\n  - Set-Piece xG: 0.15\n- Croatia:\n  - Set Piece Shots: 9\n  - Set-Piece xG: 0.7\n\n- Pattern: territory_and_delivery\n- France:\n  - Completed Final Third Entries: 19\n  - Crosses Attempted: 4\n  - Long Passes Attempted: 80\n- Croatia:\n  - Completed Final Third Entries: 50\n  - Crosses Attempted: 25\n  - Long Passes Attempted: 106\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 7,
+        "section_number": "8",
+        "section_heading": "8. Tactical Patterns Shown in This Match"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__09__9-retrieval-questions-this-document-should-answer",
+      "text": "## 9. Retrieval Questions This Document Should Answer\n\n- What formations did France and Croatia start in?\n- How did France and Croatia compare in shots and StatsBomb xG?\n- Which goals, dismissals, transitions and set pieces shaped the match?\n- Did the match require extra time or a penalty shootout, and what happened?\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 8,
+        "section_number": "9",
+        "section_heading": "9. Retrieval Questions This Document Should Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__10__10-data-sources-used",
+      "text": "## 10. Data Sources Used\n\n- Source: StatsBomb Open Data match metadata\n- URL: https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json\n- Match ID: 8658\n- Used For: date, teams, score, stage and stadium cross-check\n\n- Source: StatsBomb Open Data events\n- URL: https://github.com/statsbomb/open-data/blob/master/data/events/8658.json\n- Used For: formations, event counts, xG, goals, cards, extra time, shootouts and tactical evidence\n\n- Source: StatsBomb Open Data lineups\n- URL: https://github.com/statsbomb/open-data/blob/master/data/lineups/8658.json\n- Used For: lineup identity cross-check\n\n- Source: FIFA 2018 World Cup Technical Study Group report\n- URL: https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf\n- Used For: high-level transition and set-piece analysis framework; not match-event counts\n\n---",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 9,
+        "section_number": "10",
+        "section_heading": "10. Data Sources Used"
+      }
+    },
+    {
+      "chunk_id": "2018-final-france-vs-croatia__11__11-data-gaps-things-to-improve-later",
+      "text": "## 11. Data Gaps / Things To Improve Later\n\n- StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.\n- Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.\n- Shootout kicks are listed as key moments but excluded from match shot and xG totals.\n- Tactical prose is restricted to patterns directly measurable in the cited event data.",
+      "metadata": {
+        "document_id": "2018_final_france_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "final",
+        "date": "2018-07-15",
+        "venue": "Luzhniki Stadium, Moscow",
+        "team_a": "France",
+        "team_b": "Croatia",
+        "teams": [
+          "France",
+          "Croatia"
+        ],
+        "score": "4-2",
+        "source_document": "data/processed/match_documents/2018/final/france_vs_croatia_2018-final-france-vs-croatia.md",
+        "section_index": 10,
+        "section_number": "11",
+        "section_heading": "11. Data Gaps / Things To Improve Later"
+      }
+    }
+  ]
+}

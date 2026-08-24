@@ -1,0 +1,286 @@
+{
+  "document_id": "2018_group_g_tunisia_vs_england",
+  "chunk_count": 11,
+  "metadata": {
+    "doc_type": "match_document",
+    "year": "2018",
+    "competition": "FIFA World Cup",
+    "stage": "group_stage",
+    "date": "2018-06-18",
+    "venue": "Volgograd Arena, Volgograd",
+    "team_a": "Tunisia",
+    "team_b": "England",
+    "teams": [
+      "Tunisia",
+      "England"
+    ],
+    "score": "1-2",
+    "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md"
+  },
+  "chunks": [
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__01__1-match-identity",
+      "text": "## 1. Match Identity\n\n- Competition: FIFA World Cup\n- Year: 2018\n- Stage: group_stage\n- Date: 2018-06-18\n- Venue: Volgograd Arena, Volgograd\n- Match ID: 2018_group_g_tunisia_vs_england\n- Score: 1-2\n- Team A: Tunisia\n- Team B: England\n- Team A Formation: 4-1-4-1\n- Team B Formation: 3-5-2\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 0,
+        "section_number": "1",
+        "section_heading": "1. Match Identity"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__02__2-one-line-tactical-answer",
+      "text": "## 2. One-Line Tactical Answer\n\nFrom starting shapes of 4-1-4-1 and 3-5-2, Tunisia created 6 shots (0.95 xG) to England's 18 (2.63 xG), with counter/set-piece shot splits of 0/2 and 0/15.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 1,
+        "section_number": "2",
+        "section_heading": "2. One-Line Tactical Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__03__3-tactical-summary",
+      "text": "## 3. Tactical Summary\n\nThe StatsBomb event record shows that England had the higher StatsBomb xG (2.63–0.95); average shot values were 0.158 for Tunisia and 0.146 for England. Completed final-third entries were 9–47, while explicitly tagged counterpressures were 36–45. Goal origins were Tunisia: 1 penalty; England: 2 from corner. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 2,
+        "section_number": "3",
+        "section_heading": "3. Tactical Summary"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__04__4-tunisia-tactical-profile",
+      "text": "## 4. Tunisia Tactical Profile\n\n### 4.1 In Possession\n\nStarted in a 4-1-4-1. Completed 285 of 368 passes (77.4%), including 9 completed entries from outside into the final third. The passing profile contained 77 attempts of at least 30 yards and 1 completed crosses from 3 attempted. The attack produced 5 open-play shots (0.16 xG) and 6 shots overall (0.95 xG).\n\n### 4.2 Out of Possession\n\nStatsBomb recorded 265 pressures, 13 interceptions, 24 blocks and 34 ball recoveries, with 15 fouls committed. The opponent finished 47 entries into the final third and generated 18 shots (2.63 xG).\n\n### 4.3 Transitions\n\nTunisia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Tunisia defensive transition: recorded 36 pressure event(s) explicitly tagged 'counterpress' and allowed England 0 counterattack shot(s) (0.00 xG).\n\n### 4.4 Set Pieces\n\nTunisia took 2 corner(s) and generated 2 shot(s) from corner, free-kick or throw-in play patterns, worth 0.07 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 3,
+        "section_number": "4",
+        "section_heading": "4. Tunisia Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__05__5-england-tactical-profile",
+      "text": "## 5. England Tactical Profile\n\n### 5.1 In Possession\n\nStarted in a 3-5-2. Completed 484 of 570 passes (84.9%), including 47 completed entries from outside into the final third. The passing profile contained 124 attempts of at least 30 yards and 4 completed crosses from 14 attempted. The attack produced 16 open-play shots (2.51 xG) and 18 shots overall (2.63 xG).\n\n### 5.2 Out of Possession\n\nStatsBomb recorded 188 pressures, 6 interceptions, 11 blocks and 44 ball recoveries, with 9 fouls committed. The opponent finished 9 entries into the final third and generated 6 shots (0.95 xG).\n\n### 5.3 Transitions\n\nEngland attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. England defensive transition: recorded 45 pressure event(s) explicitly tagged 'counterpress' and allowed Tunisia 0 counterattack shot(s) (0.00 xG).\n\n### 5.4 Set Pieces\n\nEngland took 7 corner(s) and generated 15 shot(s) from corner, free-kick or throw-in play patterns, worth 2.32 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 4,
+        "section_number": "5",
+        "section_heading": "5. England Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__06__6-key-match-stats",
+      "text": "## 6. Key Match Stats\n\n- Team: Tunisia\n- Shots: 6\n- Shots On Target: 1\n- xG: 0.95\n- Average Shot xG: 0.158\n- Open Play Shots: 5\n- Open-Play xG: 0.16\n- Passes Attempted: 368\n- Passes Completed: 285\n- Pass Completion %: 77.4\n- Crosses Attempted: 3\n- Crosses Completed: 1\n- Long Passes Attempted: 77\n- Completed Final Third Entries: 9\n- Corners: 2\n- Counterattack Shots: 0\n- Counterattack xG: 0\n- Set Piece Shots: 2\n- Set-Piece xG: 0.07\n- Pressures: 265\n- Counterpressures: 36\n- Interceptions: 13\n- Blocks: 24\n- Recoveries: 34\n- Fouls Committed: 15\n- Yellow Cards: 0\n- Red Cards: 0\n\n- Team: England\n- Shots: 18\n- Shots On Target: 7\n- xG: 2.63\n- Average Shot xG: 0.146\n- Open Play Shots: 16\n- Open-Play xG: 2.51\n- Passes Attempted: 570\n- Passes Completed: 484\n- Pass Completion %: 84.9\n- Crosses Attempted: 14\n- Crosses Completed: 4\n- Long Passes Attempted: 124\n- Completed Final Third Entries: 47\n- Corners: 7\n- Counterattack Shots: 0\n- Counterattack xG: 0\n- Set Piece Shots: 15\n- Set-Piece xG: 2.32\n- Pressures: 188\n- Counterpressures: 45\n- Interceptions: 6\n- Blocks: 11\n- Recoveries: 44\n- Fouls Committed: 9\n- Yellow Cards: 1\n- Red Cards: 0\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 5,
+        "section_number": "6",
+        "section_heading": "6. Key Match Stats"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__07__7-key-tactical-moments",
+      "text": "## 7. Key Tactical Moments\n\n- Minute: 10\n- Second: 37\n- Event: goal\n- Team: England\n- Player: Harry Kane\n- Play Pattern: From Corner\n- Shot Type: Open Play\n- StatsBomb xG: 0.196\n\n- Minute: 27\n- Second: 5\n- Event: highest_xg_non_goal_chance\n- Team: Tunisia\n- Player: Fakhreddine Ben Youssef\n- Outcome: Wayward\n- Play Pattern: From Corner\n- StatsBomb xG: 0.065\n\n- Minute: 34\n- Second: 50\n- Event: goal\n- Team: Tunisia\n- Player: Ferjani Sassi\n- Play Pattern: Other\n- Shot Type: Penalty\n- StatsBomb xG: 0.783\n\n- Minute: 38\n- Second: 47\n- Event: highest_xg_non_goal_chance\n- Team: England\n- Player: John Stones\n- Outcome: Wayward\n- Play Pattern: From Free Kick\n- StatsBomb xG: 0.437\n\n- Minute: 90\n- Second: 31\n- Event: goal\n- Team: England\n- Player: Harry Kane\n- Play Pattern: From Corner\n- Shot Type: Open Play\n- StatsBomb xG: 0.354\n- Assist: Harry Maguire\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 6,
+        "section_number": "7",
+        "section_heading": "7. Key Tactical Moments"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__08__8-tactical-patterns-shown-in-this-match",
+      "text": "## 8. Tactical Patterns Shown in This Match\n\n- Pattern: shot_and_chance_profile\n- Tunisia:\n  - Shots: 6\n  - xG: 0.95\n- England:\n  - Shots: 18\n  - xG: 2.63\n\n- Pattern: attacking_and_defensive_transition\n- Tunisia:\n  - Shots From Counter: 0\n  - Counterattack xG: 0\n  - Counterpressures: 36\n  - Opponent Counter Shots Allowed: 0\n- England:\n  - Shots From Counter: 0\n  - Counterattack xG: 0\n  - Counterpressures: 45\n  - Opponent Counter Shots Allowed: 0\n\n- Pattern: set_piece_attack\n- Tunisia:\n  - Set Piece Shots: 2\n  - Set-Piece xG: 0.07\n- England:\n  - Set Piece Shots: 15\n  - Set-Piece xG: 2.32\n\n- Pattern: territory_and_delivery\n- Tunisia:\n  - Completed Final Third Entries: 9\n  - Crosses Attempted: 3\n  - Long Passes Attempted: 77\n- England:\n  - Completed Final Third Entries: 47\n  - Crosses Attempted: 14\n  - Long Passes Attempted: 124\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 7,
+        "section_number": "8",
+        "section_heading": "8. Tactical Patterns Shown in This Match"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__09__9-retrieval-questions-this-document-should-answer",
+      "text": "## 9. Retrieval Questions This Document Should Answer\n\n- What formations did Tunisia and England start in?\n- How did Tunisia and England compare in shots and StatsBomb xG?\n- Which goals, dismissals, counterattacks and set pieces shaped the match?\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 8,
+        "section_number": "9",
+        "section_heading": "9. Retrieval Questions This Document Should Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__10__10-data-sources-used",
+      "text": "## 10. Data Sources Used\n\n- Source: StatsBomb Open Data match metadata\n- URL: https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json\n- Match ID: 7537\n- Used For: date, teams, score, stage and stadium cross-check\n\n- Source: StatsBomb Open Data events\n- URL: https://github.com/statsbomb/open-data/blob/master/data/events/7537.json\n- Used For: starting formations, event counts, xG, goals, cards and tactical evidence\n\n- Source: StatsBomb Open Data lineups\n- URL: https://github.com/statsbomb/open-data/blob/master/data/lineups/7537.json\n- Used For: lineup identity cross-check\n\n- Source: FIFA 2018 World Cup Technical Study Group report\n- URL: https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf\n- Used For: high-level transition and set-piece analysis framework; not match-event counts\n\n---",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 9,
+        "section_number": "10",
+        "section_heading": "10. Data Sources Used"
+      }
+    },
+    {
+      "chunk_id": "2018-group-g-tunisia-vs-england__11__11-data-gaps-things-to-improve-later",
+      "text": "## 11. Data Gaps / Things To Improve Later\n\n- StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.\n- Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.\n- Tactical prose is restricted to patterns directly measurable in the cited event data.",
+      "metadata": {
+        "document_id": "2018_group_g_tunisia_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-18",
+        "venue": "Volgograd Arena, Volgograd",
+        "team_a": "Tunisia",
+        "team_b": "England",
+        "teams": [
+          "Tunisia",
+          "England"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/tunisia_vs_england_2018-group-g-tunisia-vs-england.md",
+        "section_index": 10,
+        "section_number": "11",
+        "section_heading": "11. Data Gaps / Things To Improve Later"
+      }
+    }
+  ]
+}

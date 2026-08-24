@@ -1,0 +1,286 @@
+{
+  "document_id": "2018_third_place_belgium_vs_england",
+  "chunk_count": 11,
+  "metadata": {
+    "doc_type": "match_document",
+    "year": "2018",
+    "competition": "FIFA World Cup",
+    "stage": "third_place",
+    "date": "2018-07-14",
+    "venue": "Krestovsky Stadium, Saint Petersburg",
+    "team_a": "Belgium",
+    "team_b": "England",
+    "teams": [
+      "Belgium",
+      "England"
+    ],
+    "score": "2-0",
+    "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md"
+  },
+  "chunks": [
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__01__1-match-identity",
+      "text": "## 1. Match Identity\n\n- Competition: FIFA World Cup\n- Year: 2018\n- Stage: third_place\n- Date: 2018-07-14\n- Venue: Krestovsky Stadium, Saint Petersburg\n- Match ID: 2018_third_place_belgium_vs_england\n- Score: 2-0\n- Team A: Belgium\n- Team B: England\n- Team A Formation: 3-4-3\n- Team B Formation: 3-5-2\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 0,
+        "section_number": "1",
+        "section_heading": "1. Match Identity"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__02__2-one-line-tactical-answer",
+      "text": "## 2. One-Line Tactical Answer\n\nFrom starting shapes of 3-4-3 and 3-5-2, Belgium created 11 shots (1.32 xG) to England's 15 (1.34 xG), with counter/set-piece shot splits of 2/3 and 0/9.\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 1,
+        "section_number": "2",
+        "section_heading": "2. One-Line Tactical Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__03__3-tactical-summary",
+      "text": "## 3. Tactical Summary\n\nThe StatsBomb event record shows that England had the higher StatsBomb xG (1.34–1.32); average shot values were 0.120 for Belgium and 0.089 for England. Completed final-third entries were 22–38, while explicitly tagged counterpressures were 25–38. Goal origins were Belgium: 2 regular play; England: no recorded goals. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 2,
+        "section_number": "3",
+        "section_heading": "3. Tactical Summary"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__04__4-belgium-tactical-profile",
+      "text": "## 4. Belgium Tactical Profile\n\n### 4.1 In Possession\n\nStarted in a 3-4-3. Completed 427 of 499 passes (85.6%), including 22 completed entries from outside into the final third. The passing profile contained 83 attempts of at least 30 yards and 1 completed crosses from 9 attempted. The attack produced 11 open-play shots (1.32 xG) and 11 shots overall (1.32 xG).\n\n### 4.2 Out of Possession\n\nStatsBomb recorded 259 pressures, 9 interceptions, 10 blocks and 39 ball recoveries, with 12 fouls committed. The opponent finished 38 entries into the final third and generated 15 shots (1.34 xG).\n\n### 4.3 Transitions\n\nBelgium attacking transition: produced 2 shot(s) and 0.20 xG from possessions StatsBomb tagged 'From Counter'. Belgium defensive transition: recorded 25 pressure event(s) explicitly tagged 'counterpress' and allowed England 0 counterattack shot(s) (0.00 xG).\n\n### 4.4 Set Pieces\n\nBelgium took 4 corner(s) and generated 3 shot(s) from corner, free-kick or throw-in play patterns, worth 0.21 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 3,
+        "section_number": "4",
+        "section_heading": "4. Belgium Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__05__5-england-tactical-profile",
+      "text": "## 5. England Tactical Profile\n\n### 5.1 In Possession\n\nStarted in a 3-5-2. Completed 619 of 685 passes (90.4%), including 38 completed entries from outside into the final third. The passing profile contained 75 attempts of at least 30 yards and 6 completed crosses from 20 attempted. The attack produced 15 open-play shots (1.34 xG) and 15 shots overall (1.34 xG).\n\n### 5.2 Out of Possession\n\nStatsBomb recorded 274 pressures, 13 interceptions, 18 blocks and 34 ball recoveries, with 4 fouls committed. The opponent finished 22 entries into the final third and generated 11 shots (1.32 xG).\n\n### 5.3 Transitions\n\nEngland attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. England defensive transition: recorded 38 pressure event(s) explicitly tagged 'counterpress' and allowed Belgium 2 counterattack shot(s) (0.20 xG).\n\n### 5.4 Set Pieces\n\nEngland took 5 corner(s) and generated 9 shot(s) from corner, free-kick or throw-in play patterns, worth 0.59 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 4,
+        "section_number": "5",
+        "section_heading": "5. England Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__06__6-key-match-stats",
+      "text": "## 6. Key Match Stats\n\n- Team: Belgium\n- Shots: 11\n- Shots On Target: 4\n- xG: 1.32\n- Average Shot xG: 0.12\n- Open Play Shots: 11\n- Open-Play xG: 1.32\n- Passes Attempted: 499\n- Passes Completed: 427\n- Pass Completion %: 85.6\n- Crosses Attempted: 9\n- Crosses Completed: 1\n- Long Passes Attempted: 83\n- Completed Final Third Entries: 22\n- Corners: 4\n- Counterattack Shots: 2\n- Counterattack xG: 0.2\n- Set Piece Shots: 3\n- Set-Piece xG: 0.21\n- Pressures: 259\n- Counterpressures: 25\n- Interceptions: 9\n- Blocks: 10\n- Recoveries: 39\n- Fouls Committed: 12\n- Yellow Cards: 1\n- Red Cards: 0\n\n- Team: England\n- Shots: 15\n- Shots On Target: 5\n- xG: 1.34\n- Average Shot xG: 0.089\n- Open Play Shots: 15\n- Open-Play xG: 1.34\n- Passes Attempted: 685\n- Passes Completed: 619\n- Pass Completion %: 90.4\n- Crosses Attempted: 20\n- Crosses Completed: 6\n- Long Passes Attempted: 75\n- Completed Final Third Entries: 38\n- Corners: 5\n- Counterattack Shots: 0\n- Counterattack xG: 0\n- Set Piece Shots: 9\n- Set-Piece xG: 0.59\n- Pressures: 274\n- Counterpressures: 38\n- Interceptions: 13\n- Blocks: 18\n- Recoveries: 34\n- Fouls Committed: 4\n- Yellow Cards: 2\n- Red Cards: 0\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 5,
+        "section_number": "6",
+        "section_heading": "6. Key Match Stats"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__07__7-key-tactical-moments",
+      "text": "## 7. Key Tactical Moments\n\n- Minute: 3\n- Second: 37\n- Event: goal\n- Team: Belgium\n- Player: Thomas Meunier\n- Play Pattern: Regular Play\n- Shot Type: Open Play\n- StatsBomb xG: 0.317\n- Assist: Nacer Chadli\n\n- Minute: 34\n- Second: 13\n- Event: highest_xg_non_goal_chance\n- Team: Belgium\n- Player: Toby Alderweireld\n- Outcome: Off T\n- Play Pattern: From Corner\n- StatsBomb xG: 0.128\n\n- Minute: 69\n- Second: 24\n- Event: highest_xg_non_goal_chance\n- Team: England\n- Player: Eric Dier\n- Outcome: Blocked\n- Play Pattern: From Goal Kick\n- StatsBomb xG: 0.448\n\n- Minute: 81\n- Second: 27\n- Event: goal\n- Team: Belgium\n- Player: Eden Hazard\n- Play Pattern: Regular Play\n- Shot Type: Open Play\n- StatsBomb xG: 0.359\n- Assist: Kevin De Bruyne\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 6,
+        "section_number": "7",
+        "section_heading": "7. Key Tactical Moments"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__08__8-tactical-patterns-shown-in-this-match",
+      "text": "## 8. Tactical Patterns Shown in This Match\n\n- Pattern: shot_and_chance_profile\n- Belgium:\n  - Shots: 11\n  - xG: 1.32\n- England:\n  - Shots: 15\n  - xG: 1.34\n\n- Pattern: attacking_and_defensive_transition\n- Belgium:\n  - Shots From Counter: 2\n  - Counterattack xG: 0.2\n  - Counterpressures: 25\n  - Opponent Counter Shots Allowed: 0\n- England:\n  - Shots From Counter: 0\n  - Counterattack xG: 0\n  - Counterpressures: 38\n  - Opponent Counter Shots Allowed: 2\n\n- Pattern: set_piece_attack\n- Belgium:\n  - Set Piece Shots: 3\n  - Set-Piece xG: 0.21\n- England:\n  - Set Piece Shots: 9\n  - Set-Piece xG: 0.59\n\n- Pattern: territory_and_delivery\n- Belgium:\n  - Completed Final Third Entries: 22\n  - Crosses Attempted: 9\n  - Long Passes Attempted: 83\n- England:\n  - Completed Final Third Entries: 38\n  - Crosses Attempted: 20\n  - Long Passes Attempted: 75\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 7,
+        "section_number": "8",
+        "section_heading": "8. Tactical Patterns Shown in This Match"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__09__9-retrieval-questions-this-document-should-answer",
+      "text": "## 9. Retrieval Questions This Document Should Answer\n\n- What formations did Belgium and England start in?\n- How did Belgium and England compare in shots and StatsBomb xG?\n- Which goals, dismissals, transitions and set pieces shaped the match?\n- Did the match require extra time or a penalty shootout, and what happened?\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 8,
+        "section_number": "9",
+        "section_heading": "9. Retrieval Questions This Document Should Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__10__10-data-sources-used",
+      "text": "## 10. Data Sources Used\n\n- Source: StatsBomb Open Data match metadata\n- URL: https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json\n- Match ID: 8657\n- Used For: date, teams, score, stage and stadium cross-check\n\n- Source: StatsBomb Open Data events\n- URL: https://github.com/statsbomb/open-data/blob/master/data/events/8657.json\n- Used For: formations, event counts, xG, goals, cards, extra time, shootouts and tactical evidence\n\n- Source: StatsBomb Open Data lineups\n- URL: https://github.com/statsbomb/open-data/blob/master/data/lineups/8657.json\n- Used For: lineup identity cross-check\n\n- Source: FIFA 2018 World Cup Technical Study Group report\n- URL: https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf\n- Used For: high-level transition and set-piece analysis framework; not match-event counts\n\n---",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 9,
+        "section_number": "10",
+        "section_heading": "10. Data Sources Used"
+      }
+    },
+    {
+      "chunk_id": "2018-third-place-belgium-vs-england__11__11-data-gaps-things-to-improve-later",
+      "text": "## 11. Data Gaps / Things To Improve Later\n\n- StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.\n- Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.\n- Shootout kicks are listed as key moments but excluded from match shot and xG totals.\n- Tactical prose is restricted to patterns directly measurable in the cited event data.",
+      "metadata": {
+        "document_id": "2018_third_place_belgium_vs_england",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "third_place",
+        "date": "2018-07-14",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Belgium",
+        "team_b": "England",
+        "teams": [
+          "Belgium",
+          "England"
+        ],
+        "score": "2-0",
+        "source_document": "data/processed/match_documents/2018/third-place/belgium_vs_england_2018-third-place-belgium-vs-england.md",
+        "section_index": 10,
+        "section_number": "11",
+        "section_heading": "11. Data Gaps / Things To Improve Later"
+      }
+    }
+  ]
+}

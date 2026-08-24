@@ -1,0 +1,286 @@
+{
+  "document_id": "2018_group_d_iceland_vs_croatia",
+  "chunk_count": 11,
+  "metadata": {
+    "doc_type": "match_document",
+    "year": "2018",
+    "competition": "FIFA World Cup",
+    "stage": "group_stage",
+    "date": "2018-06-26",
+    "venue": "Rostov Arena, Rostov-on-Don",
+    "team_a": "Iceland",
+    "team_b": "Croatia",
+    "teams": [
+      "Iceland",
+      "Croatia"
+    ],
+    "score": "1-2",
+    "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md"
+  },
+  "chunks": [
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__01__1-match-identity",
+      "text": "## 1. Match Identity\n\n- Competition: FIFA World Cup\n- Year: 2018\n- Stage: group_stage\n- Date: 2018-06-26\n- Venue: Rostov Arena, Rostov-on-Don\n- Match ID: 2018_group_d_iceland_vs_croatia\n- Score: 1-2\n- Team A: Iceland\n- Team B: Croatia\n- Team A Formation: 4-2-3-1\n- Team B Formation: 4-3-2-1\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 0,
+        "section_number": "1",
+        "section_heading": "1. Match Identity"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__02__2-one-line-tactical-answer",
+      "text": "## 2. One-Line Tactical Answer\n\nFrom starting shapes of 4-2-3-1 and 4-3-2-1, Iceland created 17 shots (2.13 xG) to Croatia's 13 (0.67 xG), with counter/set-piece shot splits of 1/10 and 1/4.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 1,
+        "section_number": "2",
+        "section_heading": "2. One-Line Tactical Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__03__3-tactical-summary",
+      "text": "## 3. Tactical Summary\n\nThe StatsBomb event record shows that Iceland had the higher StatsBomb xG (2.13–0.67); average shot values were 0.125 for Iceland and 0.052 for Croatia. Completed final-third entries were 30–36, while explicitly tagged counterpressures were 35–57. Goal origins were Iceland: 1 penalty; Croatia: 1 from throw in, 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 2,
+        "section_number": "3",
+        "section_heading": "3. Tactical Summary"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__04__4-iceland-tactical-profile",
+      "text": "## 4. Iceland Tactical Profile\n\n### 4.1 In Possession\n\nStarted in a 4-2-3-1. Completed 224 of 331 passes (67.7%), including 30 completed entries from outside into the final third. The passing profile contained 84 attempts of at least 30 yards and 4 completed crosses from 12 attempted. The attack produced 15 open-play shots (1.34 xG) and 17 shots overall (2.13 xG).\n\n### 4.2 Out of Possession\n\nStatsBomb recorded 232 pressures, 9 interceptions, 13 blocks and 50 ball recoveries, with 14 fouls committed. The opponent finished 36 entries into the final third and generated 13 shots (0.67 xG).\n\n### 4.3 Transitions\n\nIceland attacking transition: produced 1 shot(s) and 0.01 xG from possessions StatsBomb tagged 'From Counter'. Iceland defensive transition: recorded 35 pressure event(s) explicitly tagged 'counterpress' and allowed Croatia 1 counterattack shot(s) (0.03 xG).\n\n### 4.4 Set Pieces\n\nIceland took 10 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 0.88 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 3,
+        "section_number": "4",
+        "section_heading": "4. Iceland Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__05__5-croatia-tactical-profile",
+      "text": "## 5. Croatia Tactical Profile\n\n### 5.1 In Possession\n\nStarted in a 4-3-2-1. Completed 451 of 535 passes (84.3%), including 36 completed entries from outside into the final third. The passing profile contained 91 attempts of at least 30 yards and 1 completed crosses from 10 attempted. The attack produced 11 open-play shots (0.63 xG) and 13 shots overall (0.67 xG).\n\n### 5.2 Out of Possession\n\nStatsBomb recorded 216 pressures, 7 interceptions, 21 blocks and 37 ball recoveries, with 13 fouls committed. The opponent finished 30 entries into the final third and generated 17 shots (2.13 xG).\n\n### 5.3 Transitions\n\nCroatia attacking transition: produced 1 shot(s) and 0.03 xG from possessions StatsBomb tagged 'From Counter'. Croatia defensive transition: recorded 57 pressure event(s) explicitly tagged 'counterpress' and allowed Iceland 1 counterattack shot(s) (0.01 xG).\n\n### 5.4 Set Pieces\n\nCroatia took 5 corner(s) and generated 4 shot(s) from corner, free-kick or throw-in play patterns, worth 0.27 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 4,
+        "section_number": "5",
+        "section_heading": "5. Croatia Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__06__6-key-match-stats",
+      "text": "## 6. Key Match Stats\n\n- Team: Iceland\n- Shots: 17\n- Shots On Target: 6\n- xG: 2.13\n- Average Shot xG: 0.125\n- Open Play Shots: 15\n- Open-Play xG: 1.34\n- Passes Attempted: 331\n- Passes Completed: 224\n- Pass Completion %: 67.7\n- Crosses Attempted: 12\n- Crosses Completed: 4\n- Long Passes Attempted: 84\n- Completed Final Third Entries: 30\n- Corners: 10\n- Counterattack Shots: 1\n- Counterattack xG: 0.01\n- Set Piece Shots: 10\n- Set-Piece xG: 0.88\n- Pressures: 232\n- Counterpressures: 35\n- Interceptions: 9\n- Blocks: 13\n- Recoveries: 50\n- Fouls Committed: 14\n- Yellow Cards: 3\n- Red Cards: 0\n\n- Team: Croatia\n- Shots: 13\n- Shots On Target: 2\n- xG: 0.67\n- Average Shot xG: 0.052\n- Open Play Shots: 11\n- Open-Play xG: 0.63\n- Passes Attempted: 535\n- Passes Completed: 451\n- Pass Completion %: 84.3\n- Crosses Attempted: 10\n- Crosses Completed: 1\n- Long Passes Attempted: 91\n- Completed Final Third Entries: 36\n- Corners: 5\n- Counterattack Shots: 1\n- Counterattack xG: 0.03\n- Set Piece Shots: 4\n- Set-Piece xG: 0.27\n- Pressures: 216\n- Counterpressures: 57\n- Interceptions: 7\n- Blocks: 21\n- Recoveries: 37\n- Fouls Committed: 13\n- Yellow Cards: 1\n- Red Cards: 0\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 5,
+        "section_number": "6",
+        "section_heading": "6. Key Match Stats"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__07__7-key-tactical-moments",
+      "text": "## 7. Key Tactical Moments\n\n- Minute: 52\n- Second: 32\n- Event: goal\n- Team: Croatia\n- Player: Milan Badelj\n- Play Pattern: From Throw In\n- Shot Type: Open Play\n- StatsBomb xG: 0.157\n\n- Minute: 72\n- Second: 3\n- Event: highest_xg_non_goal_chance\n- Team: Iceland\n- Player: Birkir Bjarnason\n- Outcome: Off T\n- Play Pattern: Regular Play\n- StatsBomb xG: 0.275\n\n- Minute: 75\n- Second: 9\n- Event: goal\n- Team: Iceland\n- Player: Gylfi Þór Sigurðsson\n- Play Pattern: Other\n- Shot Type: Penalty\n- StatsBomb xG: 0.783\n\n- Minute: 88\n- Second: 6\n- Event: highest_xg_non_goal_chance\n- Team: Croatia\n- Player: Andrej Kramarić\n- Outcome: Off T\n- Play Pattern: Regular Play\n- StatsBomb xG: 0.072\n\n- Minute: 89\n- Second: 43\n- Event: goal\n- Team: Croatia\n- Player: Ivan Perišić\n- Play Pattern: Regular Play\n- Shot Type: Open Play\n- StatsBomb xG: 0.125\n- Assist: Milan Badelj\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 6,
+        "section_number": "7",
+        "section_heading": "7. Key Tactical Moments"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__08__8-tactical-patterns-shown-in-this-match",
+      "text": "## 8. Tactical Patterns Shown in This Match\n\n- Pattern: shot_and_chance_profile\n- Iceland:\n  - Shots: 17\n  - xG: 2.13\n- Croatia:\n  - Shots: 13\n  - xG: 0.67\n\n- Pattern: attacking_and_defensive_transition\n- Iceland:\n  - Shots From Counter: 1\n  - Counterattack xG: 0.01\n  - Counterpressures: 35\n  - Opponent Counter Shots Allowed: 1\n- Croatia:\n  - Shots From Counter: 1\n  - Counterattack xG: 0.03\n  - Counterpressures: 57\n  - Opponent Counter Shots Allowed: 1\n\n- Pattern: set_piece_attack\n- Iceland:\n  - Set Piece Shots: 10\n  - Set-Piece xG: 0.88\n- Croatia:\n  - Set Piece Shots: 4\n  - Set-Piece xG: 0.27\n\n- Pattern: territory_and_delivery\n- Iceland:\n  - Completed Final Third Entries: 30\n  - Crosses Attempted: 12\n  - Long Passes Attempted: 84\n- Croatia:\n  - Completed Final Third Entries: 36\n  - Crosses Attempted: 10\n  - Long Passes Attempted: 91\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 7,
+        "section_number": "8",
+        "section_heading": "8. Tactical Patterns Shown in This Match"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__09__9-retrieval-questions-this-document-should-answer",
+      "text": "## 9. Retrieval Questions This Document Should Answer\n\n- What formations did Iceland and Croatia start in?\n- How did Iceland and Croatia compare in shots and StatsBomb xG?\n- Which goals, dismissals, counterattacks and set pieces shaped the match?\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 8,
+        "section_number": "9",
+        "section_heading": "9. Retrieval Questions This Document Should Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__10__10-data-sources-used",
+      "text": "## 10. Data Sources Used\n\n- Source: StatsBomb Open Data match metadata\n- URL: https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json\n- Match ID: 7561\n- Used For: date, teams, score, stage and stadium cross-check\n\n- Source: StatsBomb Open Data events\n- URL: https://github.com/statsbomb/open-data/blob/master/data/events/7561.json\n- Used For: starting formations, event counts, xG, goals, cards and tactical evidence\n\n- Source: StatsBomb Open Data lineups\n- URL: https://github.com/statsbomb/open-data/blob/master/data/lineups/7561.json\n- Used For: lineup identity cross-check\n\n- Source: FIFA 2018 World Cup Technical Study Group report\n- URL: https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf\n- Used For: high-level transition and set-piece analysis framework; not match-event counts\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 9,
+        "section_number": "10",
+        "section_heading": "10. Data Sources Used"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-iceland-vs-croatia__11__11-data-gaps-things-to-improve-later",
+      "text": "## 11. Data Gaps / Things To Improve Later\n\n- StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.\n- Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.\n- Tactical prose is restricted to patterns directly measurable in the cited event data.",
+      "metadata": {
+        "document_id": "2018_group_d_iceland_vs_croatia",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Rostov Arena, Rostov-on-Don",
+        "team_a": "Iceland",
+        "team_b": "Croatia",
+        "teams": [
+          "Iceland",
+          "Croatia"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/iceland_vs_croatia_2018-group-d-iceland-vs-croatia.md",
+        "section_index": 10,
+        "section_number": "11",
+        "section_heading": "11. Data Gaps / Things To Improve Later"
+      }
+    }
+  ]
+}

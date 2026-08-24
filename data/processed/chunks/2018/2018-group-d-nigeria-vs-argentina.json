@@ -1,0 +1,286 @@
+{
+  "document_id": "2018_group_d_nigeria_vs_argentina",
+  "chunk_count": 11,
+  "metadata": {
+    "doc_type": "match_document",
+    "year": "2018",
+    "competition": "FIFA World Cup",
+    "stage": "group_stage",
+    "date": "2018-06-26",
+    "venue": "Krestovsky Stadium, Saint Petersburg",
+    "team_a": "Nigeria",
+    "team_b": "Argentina",
+    "teams": [
+      "Nigeria",
+      "Argentina"
+    ],
+    "score": "1-2",
+    "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md"
+  },
+  "chunks": [
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__01__1-match-identity",
+      "text": "## 1. Match Identity\n\n- Competition: FIFA World Cup\n- Year: 2018\n- Stage: group_stage\n- Date: 2018-06-26\n- Venue: Krestovsky Stadium, Saint Petersburg\n- Match ID: 2018_group_d_nigeria_vs_argentina\n- Score: 1-2\n- Team A: Nigeria\n- Team B: Argentina\n- Team A Formation: 3-5-2\n- Team B Formation: 4-4-2\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 0,
+        "section_number": "1",
+        "section_heading": "1. Match Identity"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__02__2-one-line-tactical-answer",
+      "text": "## 2. One-Line Tactical Answer\n\nFrom starting shapes of 3-5-2 and 4-4-2, Nigeria created 9 shots (1.31 xG) to Argentina's 8 (0.85 xG), with counter/set-piece shot splits of 1/6 and 0/3.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 1,
+        "section_number": "2",
+        "section_heading": "2. One-Line Tactical Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__03__3-tactical-summary",
+      "text": "## 3. Tactical Summary\n\nThe StatsBomb event record shows that Nigeria had the higher StatsBomb xG (1.31–0.85); average shot values were 0.145 for Nigeria and 0.106 for Argentina. Completed final-third entries were 15–29, while explicitly tagged counterpressures were 28–39. Goal origins were Nigeria: 1 penalty; Argentina: 2 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 2,
+        "section_number": "3",
+        "section_heading": "3. Tactical Summary"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__04__4-nigeria-tactical-profile",
+      "text": "## 4. Nigeria Tactical Profile\n\n### 4.1 In Possession\n\nStarted in a 3-5-2. Completed 210 of 322 passes (65.2%), including 15 completed entries from outside into the final third. The passing profile contained 78 attempts of at least 30 yards and 1 completed crosses from 6 attempted. The attack produced 7 open-play shots (0.48 xG) and 9 shots overall (1.31 xG).\n\n### 4.2 Out of Possession\n\nStatsBomb recorded 302 pressures, 27 interceptions, 17 blocks and 46 ball recoveries, with 21 fouls committed. The opponent finished 29 entries into the final third and generated 8 shots (0.85 xG).\n\n### 4.3 Transitions\n\nNigeria attacking transition: produced 1 shot(s) and 0.13 xG from possessions StatsBomb tagged 'From Counter'. Nigeria defensive transition: recorded 28 pressure event(s) explicitly tagged 'counterpress' and allowed Argentina 0 counterattack shot(s) (0.00 xG).\n\n### 4.4 Set Pieces\n\nNigeria took 3 corner(s) and generated 6 shot(s) from corner, free-kick or throw-in play patterns, worth 0.35 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 3,
+        "section_number": "4",
+        "section_heading": "4. Nigeria Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__05__5-argentina-tactical-profile",
+      "text": "## 5. Argentina Tactical Profile\n\n### 5.1 In Possession\n\nStarted in a 4-4-2. Completed 479 of 595 passes (80.5%), including 29 completed entries from outside into the final third. The passing profile contained 104 attempts of at least 30 yards and 2 completed crosses from 10 attempted. The attack produced 7 open-play shots (0.76 xG) and 8 shots overall (0.85 xG).\n\n### 5.2 Out of Possession\n\nStatsBomb recorded 134 pressures, 13 interceptions, 10 blocks and 52 ball recoveries, with 17 fouls committed. The opponent finished 15 entries into the final third and generated 9 shots (1.31 xG).\n\n### 5.3 Transitions\n\nArgentina attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Argentina defensive transition: recorded 39 pressure event(s) explicitly tagged 'counterpress' and allowed Nigeria 1 counterattack shot(s) (0.13 xG).\n\n### 5.4 Set Pieces\n\nArgentina took 5 corner(s) and generated 3 shot(s) from corner, free-kick or throw-in play patterns, worth 0.33 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 4,
+        "section_number": "5",
+        "section_heading": "5. Argentina Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__06__6-key-match-stats",
+      "text": "## 6. Key Match Stats\n\n- Team: Nigeria\n- Shots: 9\n- Shots On Target: 3\n- xG: 1.31\n- Average Shot xG: 0.145\n- Open Play Shots: 7\n- Open-Play xG: 0.48\n- Passes Attempted: 322\n- Passes Completed: 210\n- Pass Completion %: 65.2\n- Crosses Attempted: 6\n- Crosses Completed: 1\n- Long Passes Attempted: 78\n- Completed Final Third Entries: 15\n- Corners: 3\n- Counterattack Shots: 1\n- Counterattack xG: 0.13\n- Set Piece Shots: 6\n- Set-Piece xG: 0.35\n- Pressures: 302\n- Counterpressures: 28\n- Interceptions: 27\n- Blocks: 17\n- Recoveries: 46\n- Fouls Committed: 21\n- Yellow Cards: 2\n- Red Cards: 0\n\n- Team: Argentina\n- Shots: 8\n- Shots On Target: 3\n- xG: 0.85\n- Average Shot xG: 0.106\n- Open Play Shots: 7\n- Open-Play xG: 0.76\n- Passes Attempted: 595\n- Passes Completed: 479\n- Pass Completion %: 80.5\n- Crosses Attempted: 10\n- Crosses Completed: 2\n- Long Passes Attempted: 104\n- Completed Final Third Entries: 29\n- Corners: 5\n- Counterattack Shots: 0\n- Counterattack xG: 0\n- Set Piece Shots: 3\n- Set-Piece xG: 0.33\n- Pressures: 134\n- Counterpressures: 39\n- Interceptions: 13\n- Blocks: 10\n- Recoveries: 52\n- Fouls Committed: 17\n- Yellow Cards: 3\n- Red Cards: 0\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 5,
+        "section_number": "6",
+        "section_heading": "6. Key Match Stats"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__07__7-key-tactical-moments",
+      "text": "## 7. Key Tactical Moments\n\n- Minute: 13\n- Second: 52\n- Event: goal\n- Team: Argentina\n- Player: Lionel Andrés Messi Cuccittini\n- Play Pattern: Regular Play\n- Shot Type: Open Play\n- StatsBomb xG: 0.207\n- Assist: Éver Maximiliano David Banega\n\n- Minute: 26\n- Second: 39\n- Event: highest_xg_non_goal_chance\n- Team: Argentina\n- Player: Gonzalo Gerardo Higuaín\n- Outcome: Saved\n- Play Pattern: From Throw In\n- StatsBomb xG: 0.135\n\n- Minute: 50\n- Second: 24\n- Event: goal\n- Team: Nigeria\n- Player: Victor Moses\n- Play Pattern: Other\n- Shot Type: Penalty\n- StatsBomb xG: 0.783\n\n- Minute: 74\n- Second: 51\n- Event: highest_xg_non_goal_chance\n- Team: Nigeria\n- Player: Odion Jude Ighalo\n- Outcome: Off T\n- Play Pattern: From Counter\n- StatsBomb xG: 0.132\n\n- Minute: 85\n- Second: 48\n- Event: goal\n- Team: Argentina\n- Player: Faustino Marcos Alberto Rojo\n- Play Pattern: Regular Play\n- Shot Type: Open Play\n- StatsBomb xG: 0.087\n- Assist: Gabriel Iván Mercado\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 6,
+        "section_number": "7",
+        "section_heading": "7. Key Tactical Moments"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__08__8-tactical-patterns-shown-in-this-match",
+      "text": "## 8. Tactical Patterns Shown in This Match\n\n- Pattern: shot_and_chance_profile\n- Nigeria:\n  - Shots: 9\n  - xG: 1.31\n- Argentina:\n  - Shots: 8\n  - xG: 0.85\n\n- Pattern: attacking_and_defensive_transition\n- Nigeria:\n  - Shots From Counter: 1\n  - Counterattack xG: 0.13\n  - Counterpressures: 28\n  - Opponent Counter Shots Allowed: 0\n- Argentina:\n  - Shots From Counter: 0\n  - Counterattack xG: 0\n  - Counterpressures: 39\n  - Opponent Counter Shots Allowed: 1\n\n- Pattern: set_piece_attack\n- Nigeria:\n  - Set Piece Shots: 6\n  - Set-Piece xG: 0.35\n- Argentina:\n  - Set Piece Shots: 3\n  - Set-Piece xG: 0.33\n\n- Pattern: territory_and_delivery\n- Nigeria:\n  - Completed Final Third Entries: 15\n  - Crosses Attempted: 6\n  - Long Passes Attempted: 78\n- Argentina:\n  - Completed Final Third Entries: 29\n  - Crosses Attempted: 10\n  - Long Passes Attempted: 104\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 7,
+        "section_number": "8",
+        "section_heading": "8. Tactical Patterns Shown in This Match"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__09__9-retrieval-questions-this-document-should-answer",
+      "text": "## 9. Retrieval Questions This Document Should Answer\n\n- What formations did Nigeria and Argentina start in?\n- How did Nigeria and Argentina compare in shots and StatsBomb xG?\n- Which goals, dismissals, counterattacks and set pieces shaped the match?\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 8,
+        "section_number": "9",
+        "section_heading": "9. Retrieval Questions This Document Should Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__10__10-data-sources-used",
+      "text": "## 10. Data Sources Used\n\n- Source: StatsBomb Open Data match metadata\n- URL: https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json\n- Match ID: 7564\n- Used For: date, teams, score, stage and stadium cross-check\n\n- Source: StatsBomb Open Data events\n- URL: https://github.com/statsbomb/open-data/blob/master/data/events/7564.json\n- Used For: starting formations, event counts, xG, goals, cards and tactical evidence\n\n- Source: StatsBomb Open Data lineups\n- URL: https://github.com/statsbomb/open-data/blob/master/data/lineups/7564.json\n- Used For: lineup identity cross-check\n\n- Source: FIFA 2018 World Cup Technical Study Group report\n- URL: https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf\n- Used For: high-level transition and set-piece analysis framework; not match-event counts\n\n---",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 9,
+        "section_number": "10",
+        "section_heading": "10. Data Sources Used"
+      }
+    },
+    {
+      "chunk_id": "2018-group-d-nigeria-vs-argentina__11__11-data-gaps-things-to-improve-later",
+      "text": "## 11. Data Gaps / Things To Improve Later\n\n- StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.\n- Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.\n- Tactical prose is restricted to patterns directly measurable in the cited event data.",
+      "metadata": {
+        "document_id": "2018_group_d_nigeria_vs_argentina",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-26",
+        "venue": "Krestovsky Stadium, Saint Petersburg",
+        "team_a": "Nigeria",
+        "team_b": "Argentina",
+        "teams": [
+          "Nigeria",
+          "Argentina"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/nigeria_vs_argentina_2018-group-d-nigeria-vs-argentina.md",
+        "section_index": 10,
+        "section_number": "11",
+        "section_heading": "11. Data Gaps / Things To Improve Later"
+      }
+    }
+  ]
+}

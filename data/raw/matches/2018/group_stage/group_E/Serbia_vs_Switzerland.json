@@ -1,0 +1,222 @@
+{
+  "match_id": "2018_group_e_serbia_vs_switzerland",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-22",
+  "venue": "Kaliningrad Stadium, Kaliningrad",
+  "team_a": "Serbia",
+  "team_b": "Switzerland",
+  "score": "1-2",
+  "team_a_formation": "4-2-3-1",
+  "team_b_formation": "4-2-3-1",
+  "one_line_tactical_answer": "From starting shapes of 4-2-3-1 and 4-2-3-1, Serbia created 12 shots (1.15 xG) to Switzerland's 19 (1.56 xG), with counter/set-piece shot splits of 0/10 and 2/10.",
+  "tactical_summary": "The StatsBomb event record shows that Switzerland had the higher StatsBomb xG (1.56–1.15); average shot values were 0.096 for Serbia and 0.082 for Switzerland. Completed final-third entries were 35–31, while explicitly tagged counterpressures were 45–37. Goal origins were Serbia: 1 from throw in; Switzerland: 1 from counter, 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-2-3-1. Completed 263 of 347 passes (75.8%), including 35 completed entries from outside into the final third. The passing profile contained 108 attempts of at least 30 yards and 7 completed crosses from 15 attempted. The attack produced 12 open-play shots (1.15 xG) and 12 shots overall (1.15 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 296 pressures, 13 interceptions, 10 blocks and 39 ball recoveries, with 20 fouls committed. The opponent finished 31 entries into the final third and generated 19 shots (1.56 xG).",
+  "team_a_transition": "Serbia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Serbia defensive transition: recorded 45 pressure event(s) explicitly tagged 'counterpress' and allowed Switzerland 2 counterattack shot(s) (0.42 xG).",
+  "team_a_set_pieces": "Serbia took 3 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 0.82 xG.",
+  "team_b_in_possession": "Started in a 4-2-3-1. Completed 467 of 554 passes (84.3%), including 31 completed entries from outside into the final third. The passing profile contained 131 attempts of at least 30 yards and 3 completed crosses from 13 attempted. The attack produced 18 open-play shots (1.50 xG) and 19 shots overall (1.56 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 147 pressures, 8 interceptions, 10 blocks and 53 ball recoveries, with 13 fouls committed. The opponent finished 35 entries into the final third and generated 12 shots (1.15 xG).",
+  "team_b_transition": "Switzerland attacking transition: produced 2 shot(s) and 0.42 xG from possessions StatsBomb tagged 'From Counter'. Switzerland defensive transition: recorded 37 pressure event(s) explicitly tagged 'counterpress' and allowed Serbia 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Switzerland took 7 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 0.56 xG.",
+  "key_stats": [
+    {
+      "team": "Serbia",
+      "shots": 12,
+      "shots_on_target": 3,
+      "xg": 1.15,
+      "average_shot_xg": 0.096,
+      "open_play_shots": 12,
+      "open_play_xg": 1.15,
+      "passes_attempted": 347,
+      "passes_completed": 263,
+      "pass_completion_pct": 75.8,
+      "crosses_attempted": 15,
+      "crosses_completed": 7,
+      "long_passes_attempted": 108,
+      "completed_final_third_entries": 35,
+      "corners": 3,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 10,
+      "set_piece_xg": 0.82,
+      "pressures": 296,
+      "counterpressures": 45,
+      "interceptions": 13,
+      "blocks": 10,
+      "recoveries": 39,
+      "fouls_committed": 20,
+      "yellow_cards": 4,
+      "red_cards": 0
+    },
+    {
+      "team": "Switzerland",
+      "shots": 19,
+      "shots_on_target": 5,
+      "xg": 1.56,
+      "average_shot_xg": 0.082,
+      "open_play_shots": 18,
+      "open_play_xg": 1.5,
+      "passes_attempted": 554,
+      "passes_completed": 467,
+      "pass_completion_pct": 84.3,
+      "crosses_attempted": 13,
+      "crosses_completed": 3,
+      "long_passes_attempted": 131,
+      "completed_final_third_entries": 31,
+      "corners": 7,
+      "counterattack_shots": 2,
+      "counterattack_xg": 0.42,
+      "set_piece_shots": 10,
+      "set_piece_xg": 0.56,
+      "pressures": 147,
+      "counterpressures": 37,
+      "interceptions": 8,
+      "blocks": 10,
+      "recoveries": 53,
+      "fouls_committed": 13,
+      "yellow_cards": 1,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 4,
+      "second": 14,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Serbia",
+      "player": "Aleksandar Mitrović",
+      "outcome": "Saved",
+      "play_pattern": "From Goal Kick",
+      "statsbomb_xg": 0.241
+    },
+    {
+      "minute": 4,
+      "second": 48,
+      "event": "goal",
+      "team": "Serbia",
+      "player": "Aleksandar Mitrović",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.298,
+      "assist": "Dušan Tadić"
+    },
+    {
+      "minute": 29,
+      "second": 34,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Switzerland",
+      "player": "Blerim Džemaili",
+      "outcome": "Saved",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.24
+    },
+    {
+      "minute": 51,
+      "second": 55,
+      "event": "goal",
+      "team": "Switzerland",
+      "player": "Granit Xhaka",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.01
+    },
+    {
+      "minute": 89,
+      "second": 37,
+      "event": "goal",
+      "team": "Switzerland",
+      "player": "Xherdan Shaqiri",
+      "play_pattern": "From Counter",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.369,
+      "assist": "Mario Gavranović"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Serbia": {
+        "shots": 12,
+        "xg": 1.15
+      },
+      "Switzerland": {
+        "shots": 19,
+        "xg": 1.56
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Serbia": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 45,
+        "opponent_counter_shots_allowed": 2
+      },
+      "Switzerland": {
+        "shots_from_counter": 2,
+        "counterattack_xg": 0.42,
+        "counterpressures": 37,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Serbia": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 0.82
+      },
+      "Switzerland": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 0.56
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Serbia": {
+        "completed_final_third_entries": 35,
+        "crosses_attempted": 15,
+        "long_passes_attempted": 108
+      },
+      "Switzerland": {
+        "completed_final_third_entries": 31,
+        "crosses_attempted": 13,
+        "long_passes_attempted": 131
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Serbia and Switzerland start in?",
+    "How did Serbia and Switzerland compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7550,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7550.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7550.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

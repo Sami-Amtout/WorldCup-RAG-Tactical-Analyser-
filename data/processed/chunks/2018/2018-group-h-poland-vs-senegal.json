@@ -1,0 +1,286 @@
+{
+  "document_id": "2018_group_h_poland_vs_senegal",
+  "chunk_count": 11,
+  "metadata": {
+    "doc_type": "match_document",
+    "year": "2018",
+    "competition": "FIFA World Cup",
+    "stage": "group_stage",
+    "date": "2018-06-19",
+    "venue": "Spartak Stadium, Moscow",
+    "team_a": "Poland",
+    "team_b": "Senegal",
+    "teams": [
+      "Poland",
+      "Senegal"
+    ],
+    "score": "1-2",
+    "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md"
+  },
+  "chunks": [
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__01__1-match-identity",
+      "text": "## 1. Match Identity\n\n- Competition: FIFA World Cup\n- Year: 2018\n- Stage: group_stage\n- Date: 2018-06-19\n- Venue: Spartak Stadium, Moscow\n- Match ID: 2018_group_h_poland_vs_senegal\n- Score: 1-2\n- Team A: Poland\n- Team B: Senegal\n- Team A Formation: 4-2-3-1\n- Team B Formation: 4-4-2\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 0,
+        "section_number": "1",
+        "section_heading": "1. Match Identity"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__02__2-one-line-tactical-answer",
+      "text": "## 2. One-Line Tactical Answer\n\nFrom starting shapes of 4-2-3-1 and 4-4-2, Poland created 10 shots (1.04 xG) to Senegal's 7 (1.43 xG), with counter/set-piece shot splits of 1/7 and 0/3.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 1,
+        "section_number": "2",
+        "section_heading": "2. One-Line Tactical Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__03__3-tactical-summary",
+      "text": "## 3. Tactical Summary\n\nThe StatsBomb event record shows that Senegal had the higher StatsBomb xG (1.43–1.04); average shot values were 0.104 for Poland and 0.204 for Senegal. Completed final-third entries were 32–28, while explicitly tagged counterpressures were 40–29. Goal origins were Poland: 1 from free kick; Senegal: 1 opponent own goal, 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 2,
+        "section_number": "3",
+        "section_heading": "3. Tactical Summary"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__04__4-poland-tactical-profile",
+      "text": "## 4. Poland Tactical Profile\n\n### 4.1 In Possession\n\nStarted in a 4-2-3-1. Completed 482 of 585 passes (82.4%), including 32 completed entries from outside into the final third. The passing profile contained 126 attempts of at least 30 yards and 3 completed crosses from 8 attempted. The attack produced 9 open-play shots (0.97 xG) and 10 shots overall (1.04 xG).\n\n### 4.2 Out of Possession\n\nStatsBomb recorded 148 pressures, 11 interceptions, 8 blocks and 34 ball recoveries, with 7 fouls committed. The opponent finished 28 entries into the final third and generated 7 shots (1.43 xG).\n\n### 4.3 Transitions\n\nPoland attacking transition: produced 1 shot(s) and 0.02 xG from possessions StatsBomb tagged 'From Counter'. Poland defensive transition: recorded 40 pressure event(s) explicitly tagged 'counterpress' and allowed Senegal 0 counterattack shot(s) (0.00 xG).\n\n### 4.4 Set Pieces\n\nPoland took 3 corner(s) and generated 7 shot(s) from corner, free-kick or throw-in play patterns, worth 0.92 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 3,
+        "section_number": "4",
+        "section_heading": "4. Poland Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__05__5-senegal-tactical-profile",
+      "text": "## 5. Senegal Tactical Profile\n\n### 5.1 In Possession\n\nStarted in a 4-4-2. Completed 286 of 382 passes (74.9%), including 28 completed entries from outside into the final third. The passing profile contained 110 attempts of at least 30 yards and 3 completed crosses from 12 attempted. The attack produced 6 open-play shots (1.42 xG) and 7 shots overall (1.43 xG).\n\n### 5.2 Out of Possession\n\nStatsBomb recorded 221 pressures, 18 interceptions, 16 blocks and 45 ball recoveries, with 17 fouls committed. The opponent finished 32 entries into the final third and generated 10 shots (1.04 xG).\n\n### 5.3 Transitions\n\nSenegal attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Senegal defensive transition: recorded 29 pressure event(s) explicitly tagged 'counterpress' and allowed Poland 1 counterattack shot(s) (0.02 xG).\n\n### 5.4 Set Pieces\n\nSenegal took 3 corner(s) and generated 3 shot(s) from corner, free-kick or throw-in play patterns, worth 0.25 xG.\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 4,
+        "section_number": "5",
+        "section_heading": "5. Senegal Tactical Profile"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__06__6-key-match-stats",
+      "text": "## 6. Key Match Stats\n\n- Team: Poland\n- Shots: 10\n- Shots On Target: 3\n- xG: 1.04\n- Average Shot xG: 0.104\n- Open Play Shots: 9\n- Open-Play xG: 0.97\n- Passes Attempted: 585\n- Passes Completed: 482\n- Pass Completion %: 82.4\n- Crosses Attempted: 8\n- Crosses Completed: 3\n- Long Passes Attempted: 126\n- Completed Final Third Entries: 32\n- Corners: 3\n- Counterattack Shots: 1\n- Counterattack xG: 0.02\n- Set Piece Shots: 7\n- Set-Piece xG: 0.92\n- Pressures: 148\n- Counterpressures: 40\n- Interceptions: 11\n- Blocks: 8\n- Recoveries: 34\n- Fouls Committed: 7\n- Yellow Cards: 1\n- Red Cards: 0\n\n- Team: Senegal\n- Shots: 7\n- Shots On Target: 1\n- xG: 1.43\n- Average Shot xG: 0.204\n- Open Play Shots: 6\n- Open-Play xG: 1.42\n- Passes Attempted: 382\n- Passes Completed: 286\n- Pass Completion %: 74.9\n- Crosses Attempted: 12\n- Crosses Completed: 3\n- Long Passes Attempted: 110\n- Completed Final Third Entries: 28\n- Corners: 3\n- Counterattack Shots: 0\n- Counterattack xG: 0\n- Set Piece Shots: 3\n- Set-Piece xG: 0.25\n- Pressures: 221\n- Counterpressures: 29\n- Interceptions: 18\n- Blocks: 16\n- Recoveries: 45\n- Fouls Committed: 17\n- Yellow Cards: 1\n- Red Cards: 0\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 5,
+        "section_number": "6",
+        "section_heading": "6. Key Match Stats"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__07__7-key-tactical-moments",
+      "text": "## 7. Key Tactical Moments\n\n- Minute: 19\n- Second: 11\n- Event: highest_xg_non_goal_chance\n- Team: Poland\n- Player: Kamil Grosicki\n- Outcome: Off T\n- Play Pattern: From Throw In\n- StatsBomb xG: 0.245\n\n- Minute: 36\n- Second: 57\n- Event: own_goal_against\n- Team: Poland\n- Player: Thiago Rangel Cionek\n\n- Minute: 41\n- Second: 37\n- Event: highest_xg_non_goal_chance\n- Team: Senegal\n- Player: Salif Sané\n- Outcome: Off T\n- Play Pattern: From Corner\n- StatsBomb xG: 0.142\n\n- Minute: 59\n- Second: 58\n- Event: goal\n- Team: Senegal\n- Player: M'Baye Babacar Niang\n- Play Pattern: Regular Play\n- Shot Type: Open Play\n- StatsBomb xG: 0.991\n\n- Minute: 85\n- Second: 41\n- Event: goal\n- Team: Poland\n- Player: Grzegorz Krychowiak\n- Play Pattern: From Free Kick\n- Shot Type: Open Play\n- StatsBomb xG: 0.365\n- Assist: Kamil Grosicki\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 6,
+        "section_number": "7",
+        "section_heading": "7. Key Tactical Moments"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__08__8-tactical-patterns-shown-in-this-match",
+      "text": "## 8. Tactical Patterns Shown in This Match\n\n- Pattern: shot_and_chance_profile\n- Poland:\n  - Shots: 10\n  - xG: 1.04\n- Senegal:\n  - Shots: 7\n  - xG: 1.43\n\n- Pattern: attacking_and_defensive_transition\n- Poland:\n  - Shots From Counter: 1\n  - Counterattack xG: 0.02\n  - Counterpressures: 40\n  - Opponent Counter Shots Allowed: 0\n- Senegal:\n  - Shots From Counter: 0\n  - Counterattack xG: 0\n  - Counterpressures: 29\n  - Opponent Counter Shots Allowed: 1\n\n- Pattern: set_piece_attack\n- Poland:\n  - Set Piece Shots: 7\n  - Set-Piece xG: 0.92\n- Senegal:\n  - Set Piece Shots: 3\n  - Set-Piece xG: 0.25\n\n- Pattern: territory_and_delivery\n- Poland:\n  - Completed Final Third Entries: 32\n  - Crosses Attempted: 8\n  - Long Passes Attempted: 126\n- Senegal:\n  - Completed Final Third Entries: 28\n  - Crosses Attempted: 12\n  - Long Passes Attempted: 110\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 7,
+        "section_number": "8",
+        "section_heading": "8. Tactical Patterns Shown in This Match"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__09__9-retrieval-questions-this-document-should-answer",
+      "text": "## 9. Retrieval Questions This Document Should Answer\n\n- What formations did Poland and Senegal start in?\n- How did Poland and Senegal compare in shots and StatsBomb xG?\n- Which goals, dismissals, counterattacks and set pieces shaped the match?\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 8,
+        "section_number": "9",
+        "section_heading": "9. Retrieval Questions This Document Should Answer"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__10__10-data-sources-used",
+      "text": "## 10. Data Sources Used\n\n- Source: StatsBomb Open Data match metadata\n- URL: https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json\n- Match ID: 7539\n- Used For: date, teams, score, stage and stadium cross-check\n\n- Source: StatsBomb Open Data events\n- URL: https://github.com/statsbomb/open-data/blob/master/data/events/7539.json\n- Used For: starting formations, event counts, xG, goals, cards and tactical evidence\n\n- Source: StatsBomb Open Data lineups\n- URL: https://github.com/statsbomb/open-data/blob/master/data/lineups/7539.json\n- Used For: lineup identity cross-check\n\n- Source: FIFA 2018 World Cup Technical Study Group report\n- URL: https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf\n- Used For: high-level transition and set-piece analysis framework; not match-event counts\n\n---",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 9,
+        "section_number": "10",
+        "section_heading": "10. Data Sources Used"
+      }
+    },
+    {
+      "chunk_id": "2018-group-h-poland-vs-senegal__11__11-data-gaps-things-to-improve-later",
+      "text": "## 11. Data Gaps / Things To Improve Later\n\n- StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.\n- Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.\n- Tactical prose is restricted to patterns directly measurable in the cited event data.",
+      "metadata": {
+        "document_id": "2018_group_h_poland_vs_senegal",
+        "doc_type": "match_document",
+        "year": "2018",
+        "competition": "FIFA World Cup",
+        "stage": "group_stage",
+        "date": "2018-06-19",
+        "venue": "Spartak Stadium, Moscow",
+        "team_a": "Poland",
+        "team_b": "Senegal",
+        "teams": [
+          "Poland",
+          "Senegal"
+        ],
+        "score": "1-2",
+        "source_document": "data/processed/match_documents/2018/group-stage/poland_vs_senegal_2018-group-h-poland-vs-senegal.md",
+        "section_index": 10,
+        "section_number": "11",
+        "section_heading": "11. Data Gaps / Things To Improve Later"
+      }
+    }
+  ]
+}

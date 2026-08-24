@@ -1,0 +1,117 @@
+---
+doc_type: "match_document"
+match_id: "{{match_id}}"
+year: "{{year}}"
+competition: "{{competition}}"
+stage: "{{stage}}"
+date: "{{date}}"
+venue: "{{venue}}"
+team_a: "{{team_a}}"
+team_b: "{{team_b}}"
+score: "{{score}}"
+teams: ["{{team_a}}", "{{team_b}}"]
+---
+
+# {{team_a}} vs {{team_b}} — {{year}} {{competition}}
+
+## 1. Match Identity
+
+- Competition: {{competition}}
+- Year: {{year}}
+- Stage: {{stage}}
+- Date: {{date}}
+- Venue: {{venue}}
+- Match ID: {{match_id}}
+- Score: {{score}}
+- Team A: {{team_a}}
+- Team B: {{team_b}}
+- Team A Formation: {{team_a_formation}}
+- Team B Formation: {{team_b_formation}}
+
+---
+
+## 2. One-Line Tactical Answer
+
+{{one_line_tactical_answer}}
+
+---
+
+## 3. Tactical Summary
+
+{{tactical_summary}}
+
+---
+
+## 4. {{team_a}} Tactical Profile
+
+### 4.1 In Possession
+
+{{team_a_in_possession}}
+
+### 4.2 Out of Possession
+
+{{team_a_out_of_possession}}
+
+### 4.3 Transitions
+
+{{team_a_transition}}
+
+### 4.4 Set Pieces
+
+{{team_a_set_pieces}}
+
+---
+
+## 5. {{team_b}} Tactical Profile
+
+### 5.1 In Possession
+
+{{team_b_in_possession}}
+
+### 5.2 Out of Possession
+
+{{team_b_out_of_possession}}
+
+### 5.3 Transitions
+
+{{team_b_transition}}
+
+### 5.4 Set Pieces
+
+{{team_b_set_pieces}}
+
+---
+
+## 6. Key Match Stats
+
+{{key_stats}}
+
+---
+
+## 7. Key Tactical Moments
+
+{{key_moments}}
+
+---
+
+## 8. Tactical Patterns Shown in This Match
+
+{{tactical_patterns}}
+
+---
+
+## 9. Retrieval Questions This Document Should Answer
+
+{{retrieval_questions}}
+
+---
+
+## 10. Data Sources Used
+
+{{data_sources}}
+
+---
+
+## 11. Data Gaps / Things To Improve Later
+
+{{data_gaps}}

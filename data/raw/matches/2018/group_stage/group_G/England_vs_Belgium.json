@@ -1,0 +1,201 @@
+{
+  "match_id": "2018_group_g_england_vs_belgium",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-28",
+  "venue": "Kaliningrad Stadium, Kaliningrad",
+  "team_a": "England",
+  "team_b": "Belgium",
+  "score": "0-1",
+  "team_a_formation": "3-5-2",
+  "team_b_formation": "3-4-3",
+  "one_line_tactical_answer": "From starting shapes of 3-5-2 and 3-4-3, England created 12 shots (1.20 xG) to Belgium's 14 (0.97 xG), with counter/set-piece shot splits of 0/10 and 0/4.",
+  "tactical_summary": "The StatsBomb event record shows that England had the higher StatsBomb xG (1.20–0.97); average shot values were 0.100 for England and 0.069 for Belgium. Completed final-third entries were 27–25, while explicitly tagged counterpressures were 24–41. Goal origins were England: no recorded goals; Belgium: 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 3-5-2. Completed 432 of 514 passes (84.0%), including 27 completed entries from outside into the final third. The passing profile contained 117 attempts of at least 30 yards and 3 completed crosses from 14 attempted. The attack produced 10 open-play shots (1.12 xG) and 12 shots overall (1.20 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 149 pressures, 6 interceptions, 15 blocks and 49 ball recoveries, with 14 fouls committed. The opponent finished 25 entries into the final third and generated 14 shots (0.97 xG).",
+  "team_a_transition": "England attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. England defensive transition: recorded 24 pressure event(s) explicitly tagged 'counterpress' and allowed Belgium 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "England took 7 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 0.96 xG.",
+  "team_b_in_possession": "Started in a 3-4-3. Completed 487 of 569 passes (85.6%), including 25 completed entries from outside into the final third. The passing profile contained 88 attempts of at least 30 yards and 6 completed crosses from 8 attempted. The attack produced 14 open-play shots (0.97 xG) and 14 shots overall (0.97 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 254 pressures, 7 interceptions, 15 blocks and 45 ball recoveries, with 16 fouls committed. The opponent finished 27 entries into the final third and generated 12 shots (1.20 xG).",
+  "team_b_transition": "Belgium attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Belgium defensive transition: recorded 41 pressure event(s) explicitly tagged 'counterpress' and allowed England 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Belgium took 2 corner(s) and generated 4 shot(s) from corner, free-kick or throw-in play patterns, worth 0.24 xG.",
+  "key_stats": [
+    {
+      "team": "England",
+      "shots": 12,
+      "shots_on_target": 1,
+      "xg": 1.2,
+      "average_shot_xg": 0.1,
+      "open_play_shots": 10,
+      "open_play_xg": 1.12,
+      "passes_attempted": 514,
+      "passes_completed": 432,
+      "pass_completion_pct": 84.0,
+      "crosses_attempted": 14,
+      "crosses_completed": 3,
+      "long_passes_attempted": 117,
+      "completed_final_third_entries": 27,
+      "corners": 7,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 10,
+      "set_piece_xg": 0.96,
+      "pressures": 149,
+      "counterpressures": 24,
+      "interceptions": 6,
+      "blocks": 15,
+      "recoveries": 49,
+      "fouls_committed": 14,
+      "yellow_cards": 0,
+      "red_cards": 0
+    },
+    {
+      "team": "Belgium",
+      "shots": 14,
+      "shots_on_target": 3,
+      "xg": 0.97,
+      "average_shot_xg": 0.069,
+      "open_play_shots": 14,
+      "open_play_xg": 0.97,
+      "passes_attempted": 569,
+      "passes_completed": 487,
+      "pass_completion_pct": 85.6,
+      "crosses_attempted": 8,
+      "crosses_completed": 6,
+      "long_passes_attempted": 88,
+      "completed_final_third_entries": 25,
+      "corners": 2,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 4,
+      "set_piece_xg": 0.24,
+      "pressures": 254,
+      "counterpressures": 41,
+      "interceptions": 7,
+      "blocks": 15,
+      "recoveries": 45,
+      "fouls_committed": 16,
+      "yellow_cards": 2,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 9,
+      "second": 2,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Belgium",
+      "player": "Michy Batshuayi Tunga",
+      "outcome": "Blocked",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.257
+    },
+    {
+      "minute": 50,
+      "second": 3,
+      "event": "goal",
+      "team": "Belgium",
+      "player": "Adnan Januzaj",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.078,
+      "assist": "Youri Tielemans"
+    },
+    {
+      "minute": 65,
+      "second": 35,
+      "event": "highest_xg_non_goal_chance",
+      "team": "England",
+      "player": "Marcus Rashford",
+      "outcome": "Saved",
+      "play_pattern": "From Throw In",
+      "statsbomb_xg": 0.46
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "England": {
+        "shots": 12,
+        "xg": 1.2
+      },
+      "Belgium": {
+        "shots": 14,
+        "xg": 0.97
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "England": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 24,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Belgium": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 41,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "England": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 0.96
+      },
+      "Belgium": {
+        "set_piece_shots": 4,
+        "set_piece_xg": 0.24
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "England": {
+        "completed_final_third_entries": 27,
+        "crosses_attempted": 14,
+        "long_passes_attempted": 117
+      },
+      "Belgium": {
+        "completed_final_third_entries": 25,
+        "crosses_attempted": 8,
+        "long_passes_attempted": 88
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did England and Belgium start in?",
+    "How did England and Belgium compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7570,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7570.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7570.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

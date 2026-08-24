@@ -1,0 +1,266 @@
+{
+  "match_id": "2018_round_of_16_france_vs_argentina",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "round_of_16",
+  "date": "2018-06-30",
+  "venue": "Kazan Arena, Kazan",
+  "team_a": "France",
+  "team_b": "Argentina",
+  "score": "4-3",
+  "team_a_formation": "4-2-3-1",
+  "team_b_formation": "4-3-3",
+  "one_line_tactical_answer": "From starting shapes of 4-2-3-1 and 4-3-3, France created 9 shots (1.64 xG) to Argentina's 12 (1.45 xG), with counter/set-piece shot splits of 0/2 and 0/7.",
+  "tactical_summary": "The StatsBomb event record shows that France had the higher StatsBomb xG (1.64–1.45); average shot values were 0.182 for France and 0.121 for Argentina. Completed final-third entries were 22–42, while explicitly tagged counterpressures were 17–39. Goal origins were France: 1 penalty, 3 regular play; Argentina: 1 from free kick, 1 from throw in, 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-2-3-1. Completed 283 of 350 passes (80.9%), including 22 completed entries from outside into the final third. The passing profile contained 67 attempts of at least 30 yards and 3 completed crosses from 6 attempted. The attack produced 6 open-play shots (0.70 xG) and 9 shots overall (1.64 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 281 pressures, 8 interceptions, 18 blocks and 47 ball recoveries, with 23 fouls committed. The opponent finished 42 entries into the final third and generated 12 shots (1.45 xG).",
+  "team_a_transition": "France attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. France defensive transition: recorded 17 pressure event(s) explicitly tagged 'counterpress' and allowed Argentina 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "France took 0 corner(s) and generated 2 shot(s) from corner, free-kick or throw-in play patterns, worth 0.16 xG.",
+  "team_b_in_possession": "Started in a 4-3-3. Completed 448 of 535 passes (83.7%), including 42 completed entries from outside into the final third. The passing profile contained 86 attempts of at least 30 yards and 3 completed crosses from 14 attempted. The attack produced 11 open-play shots (1.42 xG) and 12 shots overall (1.45 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 180 pressures, 7 interceptions, 12 blocks and 42 ball recoveries, with 14 fouls committed. The opponent finished 22 entries into the final third and generated 9 shots (1.64 xG).",
+  "team_b_transition": "Argentina attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Argentina defensive transition: recorded 39 pressure event(s) explicitly tagged 'counterpress' and allowed France 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Argentina took 4 corner(s) and generated 7 shot(s) from corner, free-kick or throw-in play patterns, worth 0.74 xG.",
+  "key_stats": [
+    {
+      "team": "France",
+      "shots": 9,
+      "shots_on_target": 4,
+      "xg": 1.64,
+      "average_shot_xg": 0.182,
+      "open_play_shots": 6,
+      "open_play_xg": 0.7,
+      "passes_attempted": 350,
+      "passes_completed": 283,
+      "pass_completion_pct": 80.9,
+      "crosses_attempted": 6,
+      "crosses_completed": 3,
+      "long_passes_attempted": 67,
+      "completed_final_third_entries": 22,
+      "corners": 0,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 2,
+      "set_piece_xg": 0.16,
+      "pressures": 281,
+      "counterpressures": 17,
+      "interceptions": 8,
+      "blocks": 18,
+      "recoveries": 47,
+      "fouls_committed": 23,
+      "yellow_cards": 2,
+      "red_cards": 0
+    },
+    {
+      "team": "Argentina",
+      "shots": 12,
+      "shots_on_target": 4,
+      "xg": 1.45,
+      "average_shot_xg": 0.121,
+      "open_play_shots": 11,
+      "open_play_xg": 1.42,
+      "passes_attempted": 535,
+      "passes_completed": 448,
+      "pass_completion_pct": 83.7,
+      "crosses_attempted": 14,
+      "crosses_completed": 3,
+      "long_passes_attempted": 86,
+      "completed_final_third_entries": 42,
+      "corners": 4,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 7,
+      "set_piece_xg": 0.74,
+      "pressures": 180,
+      "counterpressures": 39,
+      "interceptions": 7,
+      "blocks": 12,
+      "recoveries": 42,
+      "fouls_committed": 14,
+      "yellow_cards": 4,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 12,
+      "second": 42,
+      "event": "goal",
+      "team": "France",
+      "player": "Antoine Griezmann",
+      "play_pattern": "Other",
+      "shot_type": "Penalty",
+      "statsbomb_xg": 0.783
+    },
+    {
+      "minute": 40,
+      "second": 43,
+      "event": "goal",
+      "team": "Argentina",
+      "player": "Ángel Fabián Di María Hernández",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.024,
+      "assist": "Éver Maximiliano David Banega"
+    },
+    {
+      "minute": 47,
+      "second": 35,
+      "event": "goal",
+      "team": "Argentina",
+      "player": "Gabriel Iván Mercado",
+      "play_pattern": "From Free Kick",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.28
+    },
+    {
+      "minute": 55,
+      "second": 12,
+      "event": "highest_xg_non_goal_chance",
+      "team": "France",
+      "player": "Antoine Griezmann",
+      "outcome": "Off T",
+      "play_pattern": "From Goal Kick",
+      "statsbomb_xg": 0.18
+    },
+    {
+      "minute": 56,
+      "second": 48,
+      "event": "goal",
+      "team": "France",
+      "player": "Benjamin Pavard",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.024,
+      "assist": "Lucas Hernández Pi"
+    },
+    {
+      "minute": 63,
+      "second": 8,
+      "event": "goal",
+      "team": "France",
+      "player": "Kylian Mbappé Lottin",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.118
+    },
+    {
+      "minute": 67,
+      "second": 49,
+      "event": "goal",
+      "team": "France",
+      "player": "Kylian Mbappé Lottin",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.221,
+      "assist": "Olivier Giroud"
+    },
+    {
+      "minute": 92,
+      "second": 2,
+      "event": "goal",
+      "team": "Argentina",
+      "player": "Sergio Leonel Agüero del Castillo",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.194,
+      "assist": "Lionel Andrés Messi Cuccittini"
+    },
+    {
+      "minute": 94,
+      "second": 54,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Argentina",
+      "player": "Ángel Fabián Di María Hernández",
+      "outcome": "Wayward",
+      "play_pattern": "From Goal Kick",
+      "statsbomb_xg": 0.32
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "France": {
+        "shots": 9,
+        "xg": 1.64
+      },
+      "Argentina": {
+        "shots": 12,
+        "xg": 1.45
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "France": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 17,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Argentina": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 39,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "France": {
+        "set_piece_shots": 2,
+        "set_piece_xg": 0.16
+      },
+      "Argentina": {
+        "set_piece_shots": 7,
+        "set_piece_xg": 0.74
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "France": {
+        "completed_final_third_entries": 22,
+        "crosses_attempted": 6,
+        "long_passes_attempted": 67
+      },
+      "Argentina": {
+        "completed_final_third_entries": 42,
+        "crosses_attempted": 14,
+        "long_passes_attempted": 86
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did France and Argentina start in?",
+    "How did France and Argentina compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, transitions and set pieces shaped the match?",
+    "Did the match require extra time or a penalty shootout, and what happened?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7580,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7580.json",
+      "used_for": "formations, event counts, xG, goals, cards, extra time, shootouts and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7580.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Shootout kicks are listed as key moments but excluded from match shot and xG totals.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

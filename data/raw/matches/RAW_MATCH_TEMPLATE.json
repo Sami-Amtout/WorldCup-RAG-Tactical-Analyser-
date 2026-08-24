@@ -1,0 +1,34 @@
+{
+  "match_id": "",
+  "year": 0,
+  "competition": "FIFA World Cup",
+  "stage": "",
+  "date": "",
+  "venue": "",
+  "team_a": "",
+  "team_b": "",
+  "score": "",
+
+  "team_a_formation": "",
+  "team_b_formation": "",
+
+  "one_line_tactical_answer": "",
+  "tactical_summary": "",
+
+  "team_a_in_possession": "",
+  "team_a_out_of_possession": "",
+  "team_a_transition": "",
+  "team_a_set_pieces": "",
+
+  "team_b_in_possession": "",
+  "team_b_out_of_possession": "",
+  "team_b_transition": "",
+  "team_b_set_pieces": "",
+
+  "key_stats": [],
+  "key_moments": [],
+  "tactical_patterns": [],
+  "retrieval_questions": [],
+  "data_sources": [],
+  "data_gaps": []
+}

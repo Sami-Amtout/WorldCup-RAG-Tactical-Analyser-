@@ -1,0 +1,224 @@
+{
+  "match_id": "2018_semifinal_croatia_vs_england",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "semifinal",
+  "date": "2018-07-11",
+  "venue": "Luzhniki Stadium, Moscow",
+  "team_a": "Croatia",
+  "team_b": "England",
+  "score": "2-1 after extra time",
+  "team_a_formation": "4-1-4-1",
+  "team_b_formation": "3-5-2",
+  "one_line_tactical_answer": "From starting shapes of 4-1-4-1 and 3-5-2, Croatia created 22 shots (2.14 xG) to England's 11 (0.55 xG), with counter/set-piece shot splits of 0/11 and 0/8.",
+  "tactical_summary": "The StatsBomb event record shows that Croatia had the higher StatsBomb xG (2.14–0.55); average shot values were 0.097 for Croatia and 0.050 for England. Completed final-third entries were 43–30, while explicitly tagged counterpressures were 35–55. Goal origins were Croatia: 2 from throw in; England: 1 from free kick. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-1-4-1. Completed 492 of 656 passes (75.0%), including 43 completed entries from outside into the final third. The passing profile contained 163 attempts of at least 30 yards and 4 completed crosses from 27 attempted. The attack produced 22 open-play shots (2.14 xG) and 22 shots overall (2.14 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 177 pressures, 6 interceptions, 14 blocks and 55 ball recoveries, with 26 fouls committed. The opponent finished 30 entries into the final third and generated 11 shots (0.55 xG).",
+  "team_a_transition": "Croatia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Croatia defensive transition: recorded 35 pressure event(s) explicitly tagged 'counterpress' and allowed England 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "Croatia took 8 corner(s) and generated 11 shot(s) from corner, free-kick or throw-in play patterns, worth 0.74 xG.",
+  "team_b_in_possession": "Started in a 3-5-2. Completed 403 of 537 passes (75.0%), including 30 completed entries from outside into the final third. The passing profile contained 160 attempts of at least 30 yards and 2 completed crosses from 12 attempted. The attack produced 10 open-play shots (0.46 xG) and 11 shots overall (0.55 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 326 pressures, 5 interceptions, 31 blocks and 56 ball recoveries, with 13 fouls committed. The opponent finished 43 entries into the final third and generated 22 shots (2.14 xG).",
+  "team_b_transition": "England attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. England defensive transition: recorded 55 pressure event(s) explicitly tagged 'counterpress' and allowed Croatia 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "England took 4 corner(s) and generated 8 shot(s) from corner, free-kick or throw-in play patterns, worth 0.42 xG.",
+  "key_stats": [
+    {
+      "team": "Croatia",
+      "shots": 22,
+      "shots_on_target": 7,
+      "xg": 2.14,
+      "average_shot_xg": 0.097,
+      "open_play_shots": 22,
+      "open_play_xg": 2.14,
+      "passes_attempted": 656,
+      "passes_completed": 492,
+      "pass_completion_pct": 75.0,
+      "crosses_attempted": 27,
+      "crosses_completed": 4,
+      "long_passes_attempted": 163,
+      "completed_final_third_entries": 43,
+      "corners": 8,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 11,
+      "set_piece_xg": 0.74,
+      "pressures": 177,
+      "counterpressures": 35,
+      "interceptions": 6,
+      "blocks": 14,
+      "recoveries": 55,
+      "fouls_committed": 26,
+      "yellow_cards": 2,
+      "red_cards": 0
+    },
+    {
+      "team": "England",
+      "shots": 11,
+      "shots_on_target": 1,
+      "xg": 0.55,
+      "average_shot_xg": 0.05,
+      "open_play_shots": 10,
+      "open_play_xg": 0.46,
+      "passes_attempted": 537,
+      "passes_completed": 403,
+      "pass_completion_pct": 75.0,
+      "crosses_attempted": 12,
+      "crosses_completed": 2,
+      "long_passes_attempted": 160,
+      "completed_final_third_entries": 30,
+      "corners": 4,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 8,
+      "set_piece_xg": 0.42,
+      "pressures": 326,
+      "counterpressures": 55,
+      "interceptions": 5,
+      "blocks": 31,
+      "recoveries": 56,
+      "fouls_committed": 13,
+      "yellow_cards": 1,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 4,
+      "second": 46,
+      "event": "goal",
+      "team": "England",
+      "player": "Kieran Trippier",
+      "play_pattern": "From Free Kick",
+      "shot_type": "Free Kick",
+      "statsbomb_xg": 0.088
+    },
+    {
+      "minute": 55,
+      "second": 18,
+      "event": "highest_xg_non_goal_chance",
+      "team": "England",
+      "player": "Jesse Lingard",
+      "outcome": "Blocked",
+      "play_pattern": "From Free Kick",
+      "statsbomb_xg": 0.076
+    },
+    {
+      "minute": 67,
+      "second": 44,
+      "event": "goal",
+      "team": "Croatia",
+      "player": "Ivan Perišić",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.209,
+      "assist": "Šime Vrsaljko"
+    },
+    {
+      "minute": 106,
+      "second": 26,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Croatia",
+      "player": "Mario Mandžukić",
+      "outcome": "Saved",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.416
+    },
+    {
+      "minute": 108,
+      "second": 3,
+      "event": "goal",
+      "team": "Croatia",
+      "player": "Mario Mandžukić",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.251,
+      "assist": "Ivan Perišić"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Croatia": {
+        "shots": 22,
+        "xg": 2.14
+      },
+      "England": {
+        "shots": 11,
+        "xg": 0.55
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Croatia": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 35,
+        "opponent_counter_shots_allowed": 0
+      },
+      "England": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 55,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Croatia": {
+        "set_piece_shots": 11,
+        "set_piece_xg": 0.74
+      },
+      "England": {
+        "set_piece_shots": 8,
+        "set_piece_xg": 0.42
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Croatia": {
+        "completed_final_third_entries": 43,
+        "crosses_attempted": 27,
+        "long_passes_attempted": 163
+      },
+      "England": {
+        "completed_final_third_entries": 30,
+        "crosses_attempted": 12,
+        "long_passes_attempted": 160
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Croatia and England start in?",
+    "How did Croatia and England compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, transitions and set pieces shaped the match?",
+    "Did the match require extra time or a penalty shootout, and what happened?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 8656,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/8656.json",
+      "used_for": "formations, event counts, xG, goals, cards, extra time, shootouts and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/8656.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Shootout kicks are listed as key moments but excluded from match shot and xG totals.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "match_id": "2018_group_b_morocco_vs_ir_iran",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-15",
+  "venue": "Krestovsky Stadium, Saint Petersburg",
+  "team_a": "Morocco",
+  "team_b": "IR Iran",
+  "score": "0-1",
+  "team_a_formation": "4-2-3-1",
+  "team_b_formation": "4-1-4-1",
+  "one_line_tactical_answer": "From starting shapes of 4-2-3-1 and 4-1-4-1, Morocco created 14 shots (1.06 xG) to IR Iran's 8 (0.70 xG), with counter/set-piece shot splits of 0/9 and 0/6.",
+  "tactical_summary": "The StatsBomb event record shows that Morocco had the higher StatsBomb xG (1.06–0.70); average shot values were 0.076 for Morocco and 0.087 for IR Iran. Completed final-third entries were 32–13, while explicitly tagged counterpressures were 40–42. Goal origins were Morocco: no recorded goals; IR Iran: 1 opponent own goal. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-2-3-1. Completed 397 of 492 passes (80.7%), including 32 completed entries from outside into the final third. The passing profile contained 115 attempts of at least 30 yards and 4 completed crosses from 13 attempted. The attack produced 14 open-play shots (1.06 xG) and 14 shots overall (1.06 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 149 pressures, 9 interceptions, 18 blocks and 37 ball recoveries, with 22 fouls committed. The opponent finished 13 entries into the final third and generated 8 shots (0.70 xG).",
+  "team_a_transition": "Morocco attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Morocco defensive transition: recorded 40 pressure event(s) explicitly tagged 'counterpress' and allowed IR Iran 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "Morocco took 5 corner(s) and generated 9 shot(s) from corner, free-kick or throw-in play patterns, worth 0.86 xG.",
+  "team_b_in_possession": "Started in a 4-1-4-1. Completed 144 of 267 passes (53.9%), including 13 completed entries from outside into the final third. The passing profile contained 88 attempts of at least 30 yards and 0 completed crosses from 6 attempted. The attack produced 6 open-play shots (0.68 xG) and 8 shots overall (0.70 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 208 pressures, 9 interceptions, 9 blocks and 50 ball recoveries, with 16 fouls committed. The opponent finished 32 entries into the final third and generated 14 shots (1.06 xG).",
+  "team_b_transition": "IR Iran attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. IR Iran defensive transition: recorded 42 pressure event(s) explicitly tagged 'counterpress' and allowed Morocco 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "IR Iran took 2 corner(s) and generated 6 shot(s) from corner, free-kick or throw-in play patterns, worth 0.34 xG.",
+  "key_stats": [
+    {
+      "team": "Morocco",
+      "shots": 14,
+      "shots_on_target": 3,
+      "xg": 1.06,
+      "average_shot_xg": 0.076,
+      "open_play_shots": 14,
+      "open_play_xg": 1.06,
+      "passes_attempted": 492,
+      "passes_completed": 397,
+      "pass_completion_pct": 80.7,
+      "crosses_attempted": 13,
+      "crosses_completed": 4,
+      "long_passes_attempted": 115,
+      "completed_final_third_entries": 32,
+      "corners": 5,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 9,
+      "set_piece_xg": 0.86,
+      "pressures": 149,
+      "counterpressures": 40,
+      "interceptions": 9,
+      "blocks": 18,
+      "recoveries": 37,
+      "fouls_committed": 22,
+      "yellow_cards": 1,
+      "red_cards": 0
+    },
+    {
+      "team": "IR Iran",
+      "shots": 8,
+      "shots_on_target": 2,
+      "xg": 0.7,
+      "average_shot_xg": 0.087,
+      "open_play_shots": 6,
+      "open_play_xg": 0.68,
+      "passes_attempted": 267,
+      "passes_completed": 144,
+      "pass_completion_pct": 53.9,
+      "crosses_attempted": 6,
+      "crosses_completed": 0,
+      "long_passes_attempted": 88,
+      "completed_final_third_entries": 13,
+      "corners": 2,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 6,
+      "set_piece_xg": 0.34,
+      "pressures": 208,
+      "counterpressures": 42,
+      "interceptions": 9,
+      "blocks": 9,
+      "recoveries": 50,
+      "fouls_committed": 16,
+      "yellow_cards": 3,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 18,
+      "second": 16,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Morocco",
+      "player": "Younès Belhanda",
+      "outcome": "Blocked",
+      "play_pattern": "From Free Kick",
+      "statsbomb_xg": 0.234
+    },
+    {
+      "minute": 42,
+      "second": 19,
+      "event": "highest_xg_non_goal_chance",
+      "team": "IR Iran",
+      "player": "Sardar Azmoun",
+      "outcome": "Saved",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.283
+    },
+    {
+      "minute": 94,
+      "second": 9,
+      "event": "own_goal_against",
+      "team": "Morocco",
+      "player": "Aziz Bouhaddouz"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Morocco": {
+        "shots": 14,
+        "xg": 1.06
+      },
+      "IR Iran": {
+        "shots": 8,
+        "xg": 0.7
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Morocco": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 40,
+        "opponent_counter_shots_allowed": 0
+      },
+      "IR Iran": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 42,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Morocco": {
+        "set_piece_shots": 9,
+        "set_piece_xg": 0.86
+      },
+      "IR Iran": {
+        "set_piece_shots": 6,
+        "set_piece_xg": 0.34
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Morocco": {
+        "completed_final_third_entries": 32,
+        "crosses_attempted": 13,
+        "long_passes_attempted": 115
+      },
+      "IR Iran": {
+        "completed_final_third_entries": 13,
+        "crosses_attempted": 6,
+        "long_passes_attempted": 88
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Morocco and IR Iran start in?",
+    "How did Morocco and IR Iran compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7577,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7577.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7577.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

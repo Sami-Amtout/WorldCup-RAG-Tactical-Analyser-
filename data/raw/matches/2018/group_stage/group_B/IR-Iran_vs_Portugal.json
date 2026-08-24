@@ -1,0 +1,211 @@
+{
+  "match_id": "2018_group_b_ir_iran_vs_portugal",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-25",
+  "venue": "Mordovia Arena, Saransk",
+  "team_a": "IR Iran",
+  "team_b": "Portugal",
+  "score": "1-1",
+  "team_a_formation": "4-1-4-1",
+  "team_b_formation": "4-4-2",
+  "one_line_tactical_answer": "From starting shapes of 4-1-4-1 and 4-4-2, IR Iran created 9 shots (1.58 xG) to Portugal's 15 (1.52 xG), with counter/set-piece shot splits of 0/6 and 0/10.",
+  "tactical_summary": "The StatsBomb event record shows that IR Iran had the higher StatsBomb xG (1.58–1.52); average shot values were 0.175 for IR Iran and 0.101 for Portugal. Completed final-third entries were 20–50, while explicitly tagged counterpressures were 14–54. Goal origins were IR Iran: 1 penalty; Portugal: 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-1-4-1. Completed 154 of 239 passes (64.4%), including 20 completed entries from outside into the final third. The passing profile contained 77 attempts of at least 30 yards and 2 completed crosses from 8 attempted. The attack produced 7 open-play shots (0.78 xG) and 9 shots overall (1.58 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 141 pressures, 18 interceptions, 18 blocks and 38 ball recoveries, with 16 fouls committed. The opponent finished 50 entries into the final third and generated 15 shots (1.52 xG).",
+  "team_a_transition": "IR Iran attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. IR Iran defensive transition: recorded 14 pressure event(s) explicitly tagged 'counterpress' and allowed Portugal 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "IR Iran took 0 corner(s) and generated 6 shot(s) from corner, free-kick or throw-in play patterns, worth 0.69 xG.",
+  "team_b_in_possession": "Started in a 4-4-2. Completed 534 of 630 passes (84.8%), including 50 completed entries from outside into the final third. The passing profile contained 111 attempts of at least 30 yards and 3 completed crosses from 17 attempted. The attack produced 13 open-play shots (0.70 xG) and 15 shots overall (1.52 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 163 pressures, 7 interceptions, 15 blocks and 49 ball recoveries, with 9 fouls committed. The opponent finished 20 entries into the final third and generated 9 shots (1.58 xG).",
+  "team_b_transition": "Portugal attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Portugal defensive transition: recorded 54 pressure event(s) explicitly tagged 'counterpress' and allowed IR Iran 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Portugal took 5 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 0.57 xG.",
+  "key_stats": [
+    {
+      "team": "IR Iran",
+      "shots": 9,
+      "shots_on_target": 2,
+      "xg": 1.58,
+      "average_shot_xg": 0.175,
+      "open_play_shots": 7,
+      "open_play_xg": 0.78,
+      "passes_attempted": 239,
+      "passes_completed": 154,
+      "pass_completion_pct": 64.4,
+      "crosses_attempted": 8,
+      "crosses_completed": 2,
+      "long_passes_attempted": 77,
+      "completed_final_third_entries": 20,
+      "corners": 0,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 6,
+      "set_piece_xg": 0.69,
+      "pressures": 141,
+      "counterpressures": 14,
+      "interceptions": 18,
+      "blocks": 18,
+      "recoveries": 38,
+      "fouls_committed": 16,
+      "yellow_cards": 1,
+      "red_cards": 0
+    },
+    {
+      "team": "Portugal",
+      "shots": 15,
+      "shots_on_target": 4,
+      "xg": 1.52,
+      "average_shot_xg": 0.101,
+      "open_play_shots": 13,
+      "open_play_xg": 0.7,
+      "passes_attempted": 630,
+      "passes_completed": 534,
+      "pass_completion_pct": 84.8,
+      "crosses_attempted": 17,
+      "crosses_completed": 3,
+      "long_passes_attempted": 111,
+      "completed_final_third_entries": 50,
+      "corners": 5,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 10,
+      "set_piece_xg": 0.57,
+      "pressures": 163,
+      "counterpressures": 54,
+      "interceptions": 7,
+      "blocks": 15,
+      "recoveries": 49,
+      "fouls_committed": 9,
+      "yellow_cards": 2,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 44,
+      "second": 19,
+      "event": "goal",
+      "team": "Portugal",
+      "player": "Ricardo Andrade Quaresma Bernardo",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.02,
+      "assist": "Adrien Sebastian Perruchet Silva"
+    },
+    {
+      "minute": 52,
+      "second": 22,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Portugal",
+      "player": "Cristiano Ronaldo dos Santos Aveiro",
+      "outcome": "Saved",
+      "play_pattern": "Other",
+      "statsbomb_xg": 0.783
+    },
+    {
+      "minute": 92,
+      "second": 47,
+      "event": "goal",
+      "team": "IR Iran",
+      "player": "Karim Ansarifard",
+      "play_pattern": "Other",
+      "shot_type": "Penalty",
+      "statsbomb_xg": 0.783
+    },
+    {
+      "minute": 93,
+      "second": 53,
+      "event": "highest_xg_non_goal_chance",
+      "team": "IR Iran",
+      "player": "Mehdi Taremi",
+      "outcome": "Off T",
+      "play_pattern": "From Free Kick",
+      "statsbomb_xg": 0.252
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "IR Iran": {
+        "shots": 9,
+        "xg": 1.58
+      },
+      "Portugal": {
+        "shots": 15,
+        "xg": 1.52
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "IR Iran": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 14,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Portugal": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 54,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "IR Iran": {
+        "set_piece_shots": 6,
+        "set_piece_xg": 0.69
+      },
+      "Portugal": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 0.57
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "IR Iran": {
+        "completed_final_third_entries": 20,
+        "crosses_attempted": 8,
+        "long_passes_attempted": 77
+      },
+      "Portugal": {
+        "completed_final_third_entries": 50,
+        "crosses_attempted": 17,
+        "long_passes_attempted": 111
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did IR Iran and Portugal start in?",
+    "How did IR Iran and Portugal compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7557,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7557.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7557.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

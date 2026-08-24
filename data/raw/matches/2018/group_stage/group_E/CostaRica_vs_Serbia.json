@@ -1,0 +1,200 @@
+{
+  "match_id": "2018_group_e_costa_rica_vs_serbia",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-17",
+  "venue": "Samara Arena, Samara",
+  "team_a": "Costa Rica",
+  "team_b": "Serbia",
+  "score": "0-1",
+  "team_a_formation": "3-4-3",
+  "team_b_formation": "4-5-1",
+  "one_line_tactical_answer": "From starting shapes of 3-4-3 and 4-5-1, Costa Rica created 10 shots (0.60 xG) to Serbia's 12 (1.99 xG), with counter/set-piece shot splits of 0/6 and 0/6.",
+  "tactical_summary": "The StatsBomb event record shows that Serbia had the higher StatsBomb xG (1.99–0.60); average shot values were 0.060 for Costa Rica and 0.166 for Serbia. Completed final-third entries were 30–34, while explicitly tagged counterpressures were 19–23. Goal origins were Costa Rica: no recorded goals; Serbia: 1 from free kick. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 3-4-3. Completed 376 of 481 passes (78.2%), including 30 completed entries from outside into the final third. The passing profile contained 105 attempts of at least 30 yards and 4 completed crosses from 11 attempted. The attack produced 10 open-play shots (0.60 xG) and 10 shots overall (0.60 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 97 pressures, 9 interceptions, 17 blocks and 49 ball recoveries, with 18 fouls committed. The opponent finished 34 entries into the final third and generated 12 shots (1.99 xG).",
+  "team_a_transition": "Costa Rica attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Costa Rica defensive transition: recorded 19 pressure event(s) explicitly tagged 'counterpress' and allowed Serbia 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "Costa Rica took 5 corner(s) and generated 6 shot(s) from corner, free-kick or throw-in play patterns, worth 0.38 xG.",
+  "team_b_in_possession": "Started in a 4-5-1. Completed 335 of 439 passes (76.3%), including 34 completed entries from outside into the final third. The passing profile contained 96 attempts of at least 30 yards and 3 completed crosses from 14 attempted. The attack produced 11 open-play shots (1.98 xG) and 12 shots overall (1.99 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 126 pressures, 6 interceptions, 19 blocks and 41 ball recoveries, with 13 fouls committed. The opponent finished 30 entries into the final third and generated 10 shots (0.60 xG).",
+  "team_b_transition": "Serbia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Serbia defensive transition: recorded 23 pressure event(s) explicitly tagged 'counterpress' and allowed Costa Rica 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Serbia took 4 corner(s) and generated 6 shot(s) from corner, free-kick or throw-in play patterns, worth 0.51 xG.",
+  "key_stats": [
+    {
+      "team": "Costa Rica",
+      "shots": 10,
+      "shots_on_target": 3,
+      "xg": 0.6,
+      "average_shot_xg": 0.06,
+      "open_play_shots": 10,
+      "open_play_xg": 0.6,
+      "passes_attempted": 481,
+      "passes_completed": 376,
+      "pass_completion_pct": 78.2,
+      "crosses_attempted": 11,
+      "crosses_completed": 4,
+      "long_passes_attempted": 105,
+      "completed_final_third_entries": 30,
+      "corners": 5,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 6,
+      "set_piece_xg": 0.38,
+      "pressures": 97,
+      "counterpressures": 19,
+      "interceptions": 9,
+      "blocks": 17,
+      "recoveries": 49,
+      "fouls_committed": 18,
+      "yellow_cards": 2,
+      "red_cards": 0
+    },
+    {
+      "team": "Serbia",
+      "shots": 12,
+      "shots_on_target": 2,
+      "xg": 1.99,
+      "average_shot_xg": 0.166,
+      "open_play_shots": 11,
+      "open_play_xg": 1.98,
+      "passes_attempted": 439,
+      "passes_completed": 335,
+      "pass_completion_pct": 76.3,
+      "crosses_attempted": 14,
+      "crosses_completed": 3,
+      "long_passes_attempted": 96,
+      "completed_final_third_entries": 34,
+      "corners": 4,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 6,
+      "set_piece_xg": 0.51,
+      "pressures": 126,
+      "counterpressures": 23,
+      "interceptions": 6,
+      "blocks": 19,
+      "recoveries": 41,
+      "fouls_committed": 13,
+      "yellow_cards": 2,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 2,
+      "second": 24,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Costa Rica",
+      "player": "Giancarlo González Castro",
+      "outcome": "Saved",
+      "play_pattern": "From Corner",
+      "statsbomb_xg": 0.123
+    },
+    {
+      "minute": 55,
+      "second": 59,
+      "event": "goal",
+      "team": "Serbia",
+      "player": "Aleksandar Kolarov",
+      "play_pattern": "From Free Kick",
+      "shot_type": "Free Kick",
+      "statsbomb_xg": 0.009
+    },
+    {
+      "minute": 75,
+      "second": 45,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Serbia",
+      "player": "Filip Kostić",
+      "outcome": "Wayward",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.895
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Costa Rica": {
+        "shots": 10,
+        "xg": 0.6
+      },
+      "Serbia": {
+        "shots": 12,
+        "xg": 1.99
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Costa Rica": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 19,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Serbia": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 23,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Costa Rica": {
+        "set_piece_shots": 6,
+        "set_piece_xg": 0.38
+      },
+      "Serbia": {
+        "set_piece_shots": 6,
+        "set_piece_xg": 0.51
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Costa Rica": {
+        "completed_final_third_entries": 30,
+        "crosses_attempted": 11,
+        "long_passes_attempted": 105
+      },
+      "Serbia": {
+        "completed_final_third_entries": 34,
+        "crosses_attempted": 14,
+        "long_passes_attempted": 96
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Costa Rica and Serbia start in?",
+    "How did Costa Rica and Serbia compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7535,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7535.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7535.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

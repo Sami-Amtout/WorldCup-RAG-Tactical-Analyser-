@@ -1,0 +1,232 @@
+{
+  "match_id": "2018_group_h_japan_vs_senegal",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-24",
+  "venue": "Central Stadium, Yekaterinburg",
+  "team_a": "Japan",
+  "team_b": "Senegal",
+  "score": "2-2",
+  "team_a_formation": "4-2-3-1",
+  "team_b_formation": "4-1-4-1",
+  "one_line_tactical_answer": "From starting shapes of 4-2-3-1 and 4-1-4-1, Japan created 7 shots (0.98 xG) to Senegal's 15 (1.88 xG), with counter/set-piece shot splits of 1/2 and 0/10.",
+  "tactical_summary": "The StatsBomb event record shows that Senegal had the higher StatsBomb xG (1.88–0.98); average shot values were 0.140 for Japan and 0.125 for Senegal. Completed final-third entries were 30–33, while explicitly tagged counterpressures were 31–20. Goal origins were Japan: 2 regular play; Senegal: 2 from throw in. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-2-3-1. Completed 368 of 476 passes (77.3%), including 30 completed entries from outside into the final third. The passing profile contained 92 attempts of at least 30 yards and 1 completed crosses from 9 attempted. The attack produced 7 open-play shots (0.98 xG) and 7 shots overall (0.98 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 146 pressures, 8 interceptions, 10 blocks and 44 ball recoveries, with 9 fouls committed. The opponent finished 33 entries into the final third and generated 15 shots (1.88 xG).",
+  "team_a_transition": "Japan attacking transition: produced 1 shot(s) and 0.04 xG from possessions StatsBomb tagged 'From Counter'. Japan defensive transition: recorded 31 pressure event(s) explicitly tagged 'counterpress' and allowed Senegal 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "Japan took 2 corner(s) and generated 2 shot(s) from corner, free-kick or throw-in play patterns, worth 0.13 xG.",
+  "team_b_in_possession": "Started in a 4-1-4-1. Completed 285 of 392 passes (72.7%), including 33 completed entries from outside into the final third. The passing profile contained 108 attempts of at least 30 yards and 6 completed crosses from 21 attempted. The attack produced 15 open-play shots (1.88 xG) and 15 shots overall (1.88 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 139 pressures, 9 interceptions, 10 blocks and 46 ball recoveries, with 15 fouls committed. The opponent finished 30 entries into the final third and generated 7 shots (0.98 xG).",
+  "team_b_transition": "Senegal attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Senegal defensive transition: recorded 20 pressure event(s) explicitly tagged 'counterpress' and allowed Japan 1 counterattack shot(s) (0.04 xG).",
+  "team_b_set_pieces": "Senegal took 5 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 1.48 xG.",
+  "key_stats": [
+    {
+      "team": "Japan",
+      "shots": 7,
+      "shots_on_target": 3,
+      "xg": 0.98,
+      "average_shot_xg": 0.14,
+      "open_play_shots": 7,
+      "open_play_xg": 0.98,
+      "passes_attempted": 476,
+      "passes_completed": 368,
+      "pass_completion_pct": 77.3,
+      "crosses_attempted": 9,
+      "crosses_completed": 1,
+      "long_passes_attempted": 92,
+      "completed_final_third_entries": 30,
+      "corners": 2,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.04,
+      "set_piece_shots": 2,
+      "set_piece_xg": 0.13,
+      "pressures": 146,
+      "counterpressures": 31,
+      "interceptions": 8,
+      "blocks": 10,
+      "recoveries": 44,
+      "fouls_committed": 9,
+      "yellow_cards": 2,
+      "red_cards": 0
+    },
+    {
+      "team": "Senegal",
+      "shots": 15,
+      "shots_on_target": 7,
+      "xg": 1.88,
+      "average_shot_xg": 0.125,
+      "open_play_shots": 15,
+      "open_play_xg": 1.88,
+      "passes_attempted": 392,
+      "passes_completed": 285,
+      "pass_completion_pct": 72.7,
+      "crosses_attempted": 21,
+      "crosses_completed": 6,
+      "long_passes_attempted": 108,
+      "completed_final_third_entries": 33,
+      "corners": 5,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 10,
+      "set_piece_xg": 1.48,
+      "pressures": 139,
+      "counterpressures": 20,
+      "interceptions": 9,
+      "blocks": 10,
+      "recoveries": 46,
+      "fouls_committed": 15,
+      "yellow_cards": 3,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 10,
+      "second": 55,
+      "event": "goal",
+      "team": "Senegal",
+      "player": "Sadio Mané",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.574
+    },
+    {
+      "minute": 33,
+      "second": 20,
+      "event": "goal",
+      "team": "Japan",
+      "player": "Takashi Inui",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.039,
+      "assist": "Yuto Nagatomo"
+    },
+    {
+      "minute": 48,
+      "second": 55,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Japan",
+      "player": "Yūya Ōsako",
+      "outcome": "Saved",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.26
+    },
+    {
+      "minute": 70,
+      "second": 21,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Senegal",
+      "player": "M'Baye Babacar Niang",
+      "outcome": "Wayward",
+      "play_pattern": "From Throw In",
+      "statsbomb_xg": 0.408
+    },
+    {
+      "minute": 70,
+      "second": 23,
+      "event": "goal",
+      "team": "Senegal",
+      "player": "Moussa Wagué",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.075
+    },
+    {
+      "minute": 77,
+      "second": 30,
+      "event": "goal",
+      "team": "Japan",
+      "player": "Keisuke Honda",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.489,
+      "assist": "Takashi Inui"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Japan": {
+        "shots": 7,
+        "xg": 0.98
+      },
+      "Senegal": {
+        "shots": 15,
+        "xg": 1.88
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Japan": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.04,
+        "counterpressures": 31,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Senegal": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 20,
+        "opponent_counter_shots_allowed": 1
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Japan": {
+        "set_piece_shots": 2,
+        "set_piece_xg": 0.13
+      },
+      "Senegal": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 1.48
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Japan": {
+        "completed_final_third_entries": 30,
+        "crosses_attempted": 9,
+        "long_passes_attempted": 92
+      },
+      "Senegal": {
+        "completed_final_third_entries": 33,
+        "crosses_attempted": 21,
+        "long_passes_attempted": 108
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Japan and Senegal start in?",
+    "How did Japan and Senegal compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7556,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7556.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7556.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "match_id": "2018_group_b_ir_iran_vs_spain",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-20",
+  "venue": "Kazan Arena, Kazan",
+  "team_a": "IR Iran",
+  "team_b": "Spain",
+  "score": "0-1",
+  "team_a_formation": "4-1-4-1",
+  "team_b_formation": "4-1-4-1",
+  "one_line_tactical_answer": "From starting shapes of 4-1-4-1 and 4-1-4-1, IR Iran created 6 shots (0.43 xG) to Spain's 18 (2.20 xG), with counter/set-piece shot splits of 0/2 and 0/17.",
+  "tactical_summary": "The StatsBomb event record shows that Spain had the higher StatsBomb xG (2.20–0.43); average shot values were 0.071 for IR Iran and 0.122 for Spain. Completed final-third entries were 17–45, while explicitly tagged counterpressures were 22–47. Goal origins were IR Iran: no recorded goals; Spain: 1 from corner. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-1-4-1. Completed 158 of 262 passes (60.3%), including 17 completed entries from outside into the final third. The passing profile contained 88 attempts of at least 30 yards and 3 completed crosses from 10 attempted. The attack produced 6 open-play shots (0.43 xG) and 6 shots overall (0.43 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 255 pressures, 12 interceptions, 27 blocks and 49 ball recoveries, with 14 fouls committed. The opponent finished 45 entries into the final third and generated 18 shots (2.20 xG).",
+  "team_a_transition": "IR Iran attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. IR Iran defensive transition: recorded 22 pressure event(s) explicitly tagged 'counterpress' and allowed Spain 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "IR Iran took 2 corner(s) and generated 2 shot(s) from corner, free-kick or throw-in play patterns, worth 0.06 xG.",
+  "team_b_in_possession": "Started in a 4-1-4-1. Completed 719 of 816 passes (88.1%), including 45 completed entries from outside into the final third. The passing profile contained 99 attempts of at least 30 yards and 8 completed crosses from 21 attempted. The attack produced 15 open-play shots (2.07 xG) and 18 shots overall (2.20 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 139 pressures, 6 interceptions, 4 blocks and 50 ball recoveries, with 15 fouls committed. The opponent finished 17 entries into the final third and generated 6 shots (0.43 xG).",
+  "team_b_transition": "Spain attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Spain defensive transition: recorded 47 pressure event(s) explicitly tagged 'counterpress' and allowed IR Iran 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Spain took 6 corner(s) and generated 17 shot(s) from corner, free-kick or throw-in play patterns, worth 2.19 xG.",
+  "key_stats": [
+    {
+      "team": "IR Iran",
+      "shots": 6,
+      "shots_on_target": 0,
+      "xg": 0.43,
+      "average_shot_xg": 0.071,
+      "open_play_shots": 6,
+      "open_play_xg": 0.43,
+      "passes_attempted": 262,
+      "passes_completed": 158,
+      "pass_completion_pct": 60.3,
+      "crosses_attempted": 10,
+      "crosses_completed": 3,
+      "long_passes_attempted": 88,
+      "completed_final_third_entries": 17,
+      "corners": 2,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 2,
+      "set_piece_xg": 0.06,
+      "pressures": 255,
+      "counterpressures": 22,
+      "interceptions": 12,
+      "blocks": 27,
+      "recoveries": 49,
+      "fouls_committed": 14,
+      "yellow_cards": 2,
+      "red_cards": 0
+    },
+    {
+      "team": "Spain",
+      "shots": 18,
+      "shots_on_target": 3,
+      "xg": 2.2,
+      "average_shot_xg": 0.122,
+      "open_play_shots": 15,
+      "open_play_xg": 2.07,
+      "passes_attempted": 816,
+      "passes_completed": 719,
+      "pass_completion_pct": 88.1,
+      "crosses_attempted": 21,
+      "crosses_completed": 8,
+      "long_passes_attempted": 99,
+      "completed_final_third_entries": 45,
+      "corners": 6,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 17,
+      "set_piece_xg": 2.19,
+      "pressures": 139,
+      "counterpressures": 47,
+      "interceptions": 6,
+      "blocks": 4,
+      "recoveries": 50,
+      "fouls_committed": 15,
+      "yellow_cards": 0,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 53,
+      "second": 34,
+      "event": "goal",
+      "team": "Spain",
+      "player": "Diego da Silva Costa",
+      "play_pattern": "From Corner",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.259
+    },
+    {
+      "minute": 69,
+      "second": 13,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Spain",
+      "player": "Gerard Piqué Bernabéu",
+      "outcome": "Blocked",
+      "play_pattern": "From Corner",
+      "statsbomb_xg": 0.693
+    },
+    {
+      "minute": 81,
+      "second": 38,
+      "event": "highest_xg_non_goal_chance",
+      "team": "IR Iran",
+      "player": "Mehdi Taremi",
+      "outcome": "Off T",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.137
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "IR Iran": {
+        "shots": 6,
+        "xg": 0.43
+      },
+      "Spain": {
+        "shots": 18,
+        "xg": 2.2
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "IR Iran": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 22,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Spain": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 47,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "IR Iran": {
+        "set_piece_shots": 2,
+        "set_piece_xg": 0.06
+      },
+      "Spain": {
+        "set_piece_shots": 17,
+        "set_piece_xg": 2.19
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "IR Iran": {
+        "completed_final_third_entries": 17,
+        "crosses_attempted": 10,
+        "long_passes_attempted": 88
+      },
+      "Spain": {
+        "completed_final_third_entries": 45,
+        "crosses_attempted": 21,
+        "long_passes_attempted": 99
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did IR Iran and Spain start in?",
+    "How did IR Iran and Spain compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7543,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7543.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7543.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

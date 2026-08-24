@@ -1,0 +1,306 @@
+{
+  "match_id": "2018_quarterfinal_russia_vs_croatia",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "quarterfinal",
+  "date": "2018-07-07",
+  "venue": "Fisht Olympic Stadium, Sochi",
+  "team_a": "Russia",
+  "team_b": "Croatia",
+  "score": "2-2 after extra time, Croatia won 4-3 on penalties",
+  "team_a_formation": "4-2-3-1",
+  "team_b_formation": "4-2-3-1",
+  "one_line_tactical_answer": "From starting shapes of 4-2-3-1 and 4-2-3-1, Russia created 13 shots (1.07 xG) to Croatia's 18 (1.65 xG), with counter/set-piece shot splits of 0/10 and 0/9.",
+  "tactical_summary": "The StatsBomb event record shows that Croatia had the higher StatsBomb xG (1.65–1.07); average shot values were 0.082 for Russia and 0.092 for Croatia. Completed final-third entries were 32–59, while explicitly tagged counterpressures were 22–36. Goal origins were Russia: 1 from free kick, 1 regular play; Croatia: 1 from corner, 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-2-3-1. Completed 266 of 417 passes (63.8%), including 32 completed entries from outside into the final third. The passing profile contained 121 attempts of at least 30 yards and 5 completed crosses from 14 attempted. The attack produced 13 open-play shots (1.07 xG) and 13 shots overall (1.07 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 201 pressures, 9 interceptions, 30 blocks and 50 ball recoveries, with 24 fouls committed. The opponent finished 59 entries into the final third and generated 18 shots (1.65 xG).",
+  "team_a_transition": "Russia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Russia defensive transition: recorded 22 pressure event(s) explicitly tagged 'counterpress' and allowed Croatia 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "Russia took 6 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 0.94 xG.",
+  "team_b_in_possession": "Started in a 4-2-3-1. Completed 607 of 771 passes (78.7%), including 59 completed entries from outside into the final third. The passing profile contained 185 attempts of at least 30 yards and 9 completed crosses from 30 attempted. The attack produced 17 open-play shots (1.60 xG) and 18 shots overall (1.65 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 122 pressures, 7 interceptions, 16 blocks and 64 ball recoveries, with 18 fouls committed. The opponent finished 32 entries into the final third and generated 13 shots (1.07 xG).",
+  "team_b_transition": "Croatia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Croatia defensive transition: recorded 36 pressure event(s) explicitly tagged 'counterpress' and allowed Russia 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Croatia took 8 corner(s) and generated 9 shot(s) from corner, free-kick or throw-in play patterns, worth 0.91 xG.",
+  "key_stats": [
+    {
+      "team": "Russia",
+      "shots": 13,
+      "shots_on_target": 6,
+      "xg": 1.07,
+      "average_shot_xg": 0.082,
+      "open_play_shots": 13,
+      "open_play_xg": 1.07,
+      "passes_attempted": 417,
+      "passes_completed": 266,
+      "pass_completion_pct": 63.8,
+      "crosses_attempted": 14,
+      "crosses_completed": 5,
+      "long_passes_attempted": 121,
+      "completed_final_third_entries": 32,
+      "corners": 6,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 10,
+      "set_piece_xg": 0.94,
+      "pressures": 201,
+      "counterpressures": 22,
+      "interceptions": 9,
+      "blocks": 30,
+      "recoveries": 50,
+      "fouls_committed": 24,
+      "yellow_cards": 1,
+      "red_cards": 0
+    },
+    {
+      "team": "Croatia",
+      "shots": 18,
+      "shots_on_target": 4,
+      "xg": 1.65,
+      "average_shot_xg": 0.092,
+      "open_play_shots": 17,
+      "open_play_xg": 1.6,
+      "passes_attempted": 771,
+      "passes_completed": 607,
+      "pass_completion_pct": 78.7,
+      "crosses_attempted": 30,
+      "crosses_completed": 9,
+      "long_passes_attempted": 185,
+      "completed_final_third_entries": 59,
+      "corners": 8,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 9,
+      "set_piece_xg": 0.91,
+      "pressures": 122,
+      "counterpressures": 36,
+      "interceptions": 7,
+      "blocks": 16,
+      "recoveries": 64,
+      "fouls_committed": 18,
+      "yellow_cards": 4,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 6,
+      "second": 14,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Croatia",
+      "player": "Ante Rebić",
+      "outcome": "Off T",
+      "play_pattern": "From Corner",
+      "statsbomb_xg": 0.264
+    },
+    {
+      "minute": 30,
+      "second": 48,
+      "event": "goal",
+      "team": "Russia",
+      "player": "Denis Cheryshev",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.054,
+      "assist": "Artem Dzyuba"
+    },
+    {
+      "minute": 38,
+      "second": 58,
+      "event": "goal",
+      "team": "Croatia",
+      "player": "Andrej Kramarić",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.273,
+      "assist": "Mario Mandžukić"
+    },
+    {
+      "minute": 71,
+      "second": 29,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Russia",
+      "player": "Aleksandr Erokhin",
+      "outcome": "Off T",
+      "play_pattern": "From Free Kick",
+      "statsbomb_xg": 0.189
+    },
+    {
+      "minute": 100,
+      "second": 2,
+      "event": "goal",
+      "team": "Croatia",
+      "player": "Domagoj Vida",
+      "play_pattern": "From Corner",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.109,
+      "assist": "Luka Modrić"
+    },
+    {
+      "minute": 114,
+      "second": 11,
+      "event": "goal",
+      "team": "Russia",
+      "player": "Mário Figueira Fernandes",
+      "play_pattern": "From Free Kick",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.241,
+      "assist": "Alan Dzagoev"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 1,
+      "team": "Russia",
+      "player": "Fyodor Smolov",
+      "outcome": "Saved"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 2,
+      "team": "Croatia",
+      "player": "Marcelo Brozović",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 3,
+      "team": "Russia",
+      "player": "Alan Dzagoev",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 4,
+      "team": "Croatia",
+      "player": "Mateo Kovačić",
+      "outcome": "Saved"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 5,
+      "team": "Russia",
+      "player": "Mário Figueira Fernandes",
+      "outcome": "Off T"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 6,
+      "team": "Croatia",
+      "player": "Luka Modrić",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 7,
+      "team": "Russia",
+      "player": "Sergei Ignashevich",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 8,
+      "team": "Croatia",
+      "player": "Domagoj Vida",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 9,
+      "team": "Russia",
+      "player": "Daler Kuzyaev",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 10,
+      "team": "Croatia",
+      "player": "Ivan Rakitić",
+      "outcome": "Goal"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Russia": {
+        "shots": 13,
+        "xg": 1.07
+      },
+      "Croatia": {
+        "shots": 18,
+        "xg": 1.65
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Russia": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 22,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Croatia": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 36,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Russia": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 0.94
+      },
+      "Croatia": {
+        "set_piece_shots": 9,
+        "set_piece_xg": 0.91
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Russia": {
+        "completed_final_third_entries": 32,
+        "crosses_attempted": 14,
+        "long_passes_attempted": 121
+      },
+      "Croatia": {
+        "completed_final_third_entries": 59,
+        "crosses_attempted": 30,
+        "long_passes_attempted": 185
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Russia and Croatia start in?",
+    "How did Russia and Croatia compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, transitions and set pieces shaped the match?",
+    "Did the match require extra time or a penalty shootout, and what happened?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 8652,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/8652.json",
+      "used_for": "formations, event counts, xG, goals, cards, extra time, shootouts and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/8652.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Shootout kicks are listed as key moments but excluded from match shot and xG totals.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "match_id": "2018_group_g_belgium_vs_tunisia",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-23",
+  "venue": "Spartak Stadium, Moscow",
+  "team_a": "Belgium",
+  "team_b": "Tunisia",
+  "score": "5-2",
+  "team_a_formation": "3-4-3",
+  "team_b_formation": "4-3-3",
+  "one_line_tactical_answer": "From starting shapes of 3-4-3 and 4-3-3, Belgium created 23 shots (5.34 xG) to Tunisia's 17 (1.19 xG), with counter/set-piece shot splits of 1/10 and 0/8.",
+  "tactical_summary": "The StatsBomb event record shows that Belgium had the higher StatsBomb xG (5.34–1.19); average shot values were 0.232 for Belgium and 0.070 for Tunisia. Completed final-third entries were 30–34, while explicitly tagged counterpressures were 29–46. Goal origins were Belgium: 1 from counter, 1 from throw in, 1 penalty, 2 regular play; Tunisia: 1 from free kick, 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 3-4-3. Completed 392 of 475 passes (82.5%), including 30 completed entries from outside into the final third. The passing profile contained 83 attempts of at least 30 yards and 6 completed crosses from 10 attempted. The attack produced 22 open-play shots (4.55 xG) and 23 shots overall (5.34 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 160 pressures, 16 interceptions, 8 blocks and 50 ball recoveries, with 13 fouls committed. The opponent finished 34 entries into the final third and generated 17 shots (1.19 xG).",
+  "team_a_transition": "Belgium attacking transition: produced 1 shot(s) and 0.14 xG from possessions StatsBomb tagged 'From Counter'. Belgium defensive transition: recorded 29 pressure event(s) explicitly tagged 'counterpress' and allowed Tunisia 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "Belgium took 3 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 1.67 xG.",
+  "team_b_in_possession": "Started in a 4-3-3. Completed 374 of 467 passes (80.1%), including 34 completed entries from outside into the final third. The passing profile contained 93 attempts of at least 30 yards and 7 completed crosses from 16 attempted. The attack produced 17 open-play shots (1.19 xG) and 17 shots overall (1.19 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 272 pressures, 9 interceptions, 17 blocks and 37 ball recoveries, with 15 fouls committed. The opponent finished 30 entries into the final third and generated 23 shots (5.34 xG).",
+  "team_b_transition": "Tunisia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Tunisia defensive transition: recorded 46 pressure event(s) explicitly tagged 'counterpress' and allowed Belgium 1 counterattack shot(s) (0.14 xG).",
+  "team_b_set_pieces": "Tunisia took 2 corner(s) and generated 8 shot(s) from corner, free-kick or throw-in play patterns, worth 0.52 xG.",
+  "key_stats": [
+    {
+      "team": "Belgium",
+      "shots": 23,
+      "shots_on_target": 11,
+      "xg": 5.34,
+      "average_shot_xg": 0.232,
+      "open_play_shots": 22,
+      "open_play_xg": 4.55,
+      "passes_attempted": 475,
+      "passes_completed": 392,
+      "pass_completion_pct": 82.5,
+      "crosses_attempted": 10,
+      "crosses_completed": 6,
+      "long_passes_attempted": 83,
+      "completed_final_third_entries": 30,
+      "corners": 3,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.14,
+      "set_piece_shots": 10,
+      "set_piece_xg": 1.67,
+      "pressures": 160,
+      "counterpressures": 29,
+      "interceptions": 16,
+      "blocks": 8,
+      "recoveries": 50,
+      "fouls_committed": 13,
+      "yellow_cards": 0,
+      "red_cards": 0
+    },
+    {
+      "team": "Tunisia",
+      "shots": 17,
+      "shots_on_target": 5,
+      "xg": 1.19,
+      "average_shot_xg": 0.07,
+      "open_play_shots": 17,
+      "open_play_xg": 1.19,
+      "passes_attempted": 467,
+      "passes_completed": 374,
+      "pass_completion_pct": 80.1,
+      "crosses_attempted": 16,
+      "crosses_completed": 7,
+      "long_passes_attempted": 93,
+      "completed_final_third_entries": 34,
+      "corners": 2,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 8,
+      "set_piece_xg": 0.52,
+      "pressures": 272,
+      "counterpressures": 46,
+      "interceptions": 9,
+      "blocks": 17,
+      "recoveries": 37,
+      "fouls_committed": 15,
+      "yellow_cards": 1,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 6,
+      "second": 0,
+      "event": "goal",
+      "team": "Belgium",
+      "player": "Eden Hazard",
+      "play_pattern": "Other",
+      "shot_type": "Penalty",
+      "statsbomb_xg": 0.783
+    },
+    {
+      "minute": 15,
+      "second": 19,
+      "event": "goal",
+      "team": "Belgium",
+      "player": "Romelu Lukaku Menama",
+      "play_pattern": "From Counter",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.138,
+      "assist": "Dries Mertens"
+    },
+    {
+      "minute": 17,
+      "second": 7,
+      "event": "goal",
+      "team": "Tunisia",
+      "player": "Dylan Daniel Mahmoud Bronn",
+      "play_pattern": "From Free Kick",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.159,
+      "assist": "Wahbi Khazri"
+    },
+    {
+      "minute": 47,
+      "second": 57,
+      "event": "goal",
+      "team": "Belgium",
+      "player": "Romelu Lukaku Menama",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.395,
+      "assist": "Thomas Meunier"
+    },
+    {
+      "minute": 49,
+      "second": 0,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Tunisia",
+      "player": "Wahbi Khazri",
+      "outcome": "Wayward",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.206
+    },
+    {
+      "minute": 50,
+      "second": 36,
+      "event": "goal",
+      "team": "Belgium",
+      "player": "Eden Hazard",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.979,
+      "assist": "Toby Alderweireld"
+    },
+    {
+      "minute": 79,
+      "second": 0,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Belgium",
+      "player": "Michy Batshuayi Tunga",
+      "outcome": "Post",
+      "play_pattern": "From Free Kick",
+      "statsbomb_xg": 0.61
+    },
+    {
+      "minute": 89,
+      "second": 16,
+      "event": "goal",
+      "team": "Belgium",
+      "player": "Michy Batshuayi Tunga",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.467,
+      "assist": "Youri Tielemans"
+    },
+    {
+      "minute": 92,
+      "second": 24,
+      "event": "goal",
+      "team": "Tunisia",
+      "player": "Wahbi Khazri",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.275,
+      "assist": "Hamdi Nagguez"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Belgium": {
+        "shots": 23,
+        "xg": 5.34
+      },
+      "Tunisia": {
+        "shots": 17,
+        "xg": 1.19
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Belgium": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.14,
+        "counterpressures": 29,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Tunisia": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 46,
+        "opponent_counter_shots_allowed": 1
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Belgium": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 1.67
+      },
+      "Tunisia": {
+        "set_piece_shots": 8,
+        "set_piece_xg": 0.52
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Belgium": {
+        "completed_final_third_entries": 30,
+        "crosses_attempted": 10,
+        "long_passes_attempted": 83
+      },
+      "Tunisia": {
+        "completed_final_third_entries": 34,
+        "crosses_attempted": 16,
+        "long_passes_attempted": 93
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Belgium and Tunisia start in?",
+    "How did Belgium and Tunisia compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7552,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7552.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7552.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

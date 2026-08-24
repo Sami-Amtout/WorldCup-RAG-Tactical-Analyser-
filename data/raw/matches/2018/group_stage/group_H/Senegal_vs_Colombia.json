@@ -1,0 +1,201 @@
+{
+  "match_id": "2018_group_h_senegal_vs_colombia",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-28",
+  "venue": "Samara Arena, Samara",
+  "team_a": "Senegal",
+  "team_b": "Colombia",
+  "score": "0-1",
+  "team_a_formation": "4-4-2",
+  "team_b_formation": "4-2-3-1",
+  "one_line_tactical_answer": "From starting shapes of 4-4-2 and 4-2-3-1, Senegal created 7 shots (0.36 xG) to Colombia's 4 (0.28 xG), with counter/set-piece shot splits of 0/2 and 0/4.",
+  "tactical_summary": "The StatsBomb event record shows that Senegal had the higher StatsBomb xG (0.36–0.28); average shot values were 0.052 for Senegal and 0.071 for Colombia. Completed final-third entries were 23–26, while explicitly tagged counterpressures were 24–31. Goal origins were Senegal: no recorded goals; Colombia: 1 from corner. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-4-2. Completed 234 of 328 passes (71.3%), including 23 completed entries from outside into the final third. The passing profile contained 74 attempts of at least 30 yards and 1 completed crosses from 4 attempted. The attack produced 6 open-play shots (0.31 xG) and 7 shots overall (0.36 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 217 pressures, 16 interceptions, 15 blocks and 40 ball recoveries, with 15 fouls committed. The opponent finished 26 entries into the final third and generated 4 shots (0.28 xG).",
+  "team_a_transition": "Senegal attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Senegal defensive transition: recorded 24 pressure event(s) explicitly tagged 'counterpress' and allowed Colombia 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "Senegal took 1 corner(s) and generated 2 shot(s) from corner, free-kick or throw-in play patterns, worth 0.07 xG.",
+  "team_b_in_possession": "Started in a 4-2-3-1. Completed 358 of 466 passes (76.8%), including 26 completed entries from outside into the final third. The passing profile contained 112 attempts of at least 30 yards and 3 completed crosses from 9 attempted. The attack produced 3 open-play shots (0.24 xG) and 4 shots overall (0.28 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 96 pressures, 5 interceptions, 14 blocks and 39 ball recoveries, with 16 fouls committed. The opponent finished 23 entries into the final third and generated 7 shots (0.36 xG).",
+  "team_b_transition": "Colombia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Colombia defensive transition: recorded 31 pressure event(s) explicitly tagged 'counterpress' and allowed Senegal 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Colombia took 3 corner(s) and generated 4 shot(s) from corner, free-kick or throw-in play patterns, worth 0.28 xG.",
+  "key_stats": [
+    {
+      "team": "Senegal",
+      "shots": 7,
+      "shots_on_target": 3,
+      "xg": 0.36,
+      "average_shot_xg": 0.052,
+      "open_play_shots": 6,
+      "open_play_xg": 0.31,
+      "passes_attempted": 328,
+      "passes_completed": 234,
+      "pass_completion_pct": 71.3,
+      "crosses_attempted": 4,
+      "crosses_completed": 1,
+      "long_passes_attempted": 74,
+      "completed_final_third_entries": 23,
+      "corners": 1,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 2,
+      "set_piece_xg": 0.07,
+      "pressures": 217,
+      "counterpressures": 24,
+      "interceptions": 16,
+      "blocks": 15,
+      "recoveries": 40,
+      "fouls_committed": 15,
+      "yellow_cards": 1,
+      "red_cards": 0
+    },
+    {
+      "team": "Colombia",
+      "shots": 4,
+      "shots_on_target": 2,
+      "xg": 0.28,
+      "average_shot_xg": 0.071,
+      "open_play_shots": 3,
+      "open_play_xg": 0.24,
+      "passes_attempted": 466,
+      "passes_completed": 358,
+      "pass_completion_pct": 76.8,
+      "crosses_attempted": 9,
+      "crosses_completed": 3,
+      "long_passes_attempted": 112,
+      "completed_final_third_entries": 26,
+      "corners": 3,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 4,
+      "set_piece_xg": 0.28,
+      "pressures": 96,
+      "counterpressures": 31,
+      "interceptions": 5,
+      "blocks": 14,
+      "recoveries": 39,
+      "fouls_committed": 16,
+      "yellow_cards": 1,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 65,
+      "second": 26,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Colombia",
+      "player": "Radamel Falcao García Zárate",
+      "outcome": "Off T",
+      "play_pattern": "From Corner",
+      "statsbomb_xg": 0.113
+    },
+    {
+      "minute": 73,
+      "second": 29,
+      "event": "goal",
+      "team": "Colombia",
+      "player": "Yerry Fernando Mina González",
+      "play_pattern": "From Corner",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.058,
+      "assist": "Juan Fernando Quintero Paniagua"
+    },
+    {
+      "minute": 76,
+      "second": 3,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Senegal",
+      "player": "M'Baye Babacar Niang",
+      "outcome": "Saved",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.12
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Senegal": {
+        "shots": 7,
+        "xg": 0.36
+      },
+      "Colombia": {
+        "shots": 4,
+        "xg": 0.28
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Senegal": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 24,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Colombia": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 31,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Senegal": {
+        "set_piece_shots": 2,
+        "set_piece_xg": 0.07
+      },
+      "Colombia": {
+        "set_piece_shots": 4,
+        "set_piece_xg": 0.28
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Senegal": {
+        "completed_final_third_entries": 23,
+        "crosses_attempted": 4,
+        "long_passes_attempted": 74
+      },
+      "Colombia": {
+        "completed_final_third_entries": 26,
+        "crosses_attempted": 9,
+        "long_passes_attempted": 112
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Senegal and Colombia start in?",
+    "How did Senegal and Colombia compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7571,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7571.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7571.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

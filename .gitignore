@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Reproducible ML/RAG artifacts
+data/vector_db/
+models/
+artifacts/
+runs/
+wandb/
+mlruns/
+
+# Corrupt zero-byte duplicate; the valid Poland_vs_Colombia.json is versioned.
+data/raw/matches/2018/group_stage/group_H/Poland_Colombia.json

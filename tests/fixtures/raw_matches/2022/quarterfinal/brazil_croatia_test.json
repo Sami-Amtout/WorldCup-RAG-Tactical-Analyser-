@@ -1,0 +1,56 @@
+{
+  "match_id": "2022_qf_brazil_croatia_test",
+  "year": 2022,
+  "competition": "FIFA World Cup",
+  "stage": "quarterfinal",
+  "date": "2022-12-09",
+  "venue": "Education City Stadium",
+  "team_a": "Brazil",
+  "team_b": "Croatia",
+  "score": "1-1 after extra time, Croatia won on penalties",
+  "team_a_formation": "4-2-3-1",
+  "team_b_formation": "4-3-3",
+  "one_line_tactical_answer": "Brazil tried to dominate through individual attacking quality and central combinations, while Croatia slowed the match down with midfield control, compact defending, and patient possession.",
+  "tactical_summary": "This is placeholder tactical text. Later, this section will be built from real match reports, event data, stats, and tactical notes.",
+  "team_a_in_possession": "Brazil looked to progress through midfield and attack through combinations between the attacking midfielders and wide players.",
+  "team_a_out_of_possession": "Brazil pressed higher at times but also left space when the midfield and attacking line became disconnected.",
+  "team_a_transition": "Brazil tried to attack quickly after regaining the ball, especially through forward runs and dribbling.",
+  "team_a_set_pieces": "Placeholder set-piece information for Brazil.",
+  "team_b_in_possession": "Croatia used patient circulation and midfield control to reduce the speed of the game.",
+  "team_b_out_of_possession": "Croatia defended compactly and tried to limit central access around the box.",
+  "team_b_transition": "Croatia looked for controlled counters rather than constant direct attacks.",
+  "team_b_set_pieces": "Placeholder set-piece information for Croatia.",
+  "key_stats": [
+    "Possession: placeholder",
+    "Shots: placeholder",
+    "Expected goals: placeholder",
+    "Pass completion: placeholder"
+  ],
+  "key_moments": [
+    "Brazil created danger through attacking combinations.",
+    "Croatia stayed compact and kept the match close.",
+    "The match was decided after extra time and penalties."
+  ],
+  "tactical_patterns": [
+    "Midfield control",
+    "Compact defensive block",
+    "Central combination play",
+    "Game tempo management"
+  ],
+  "retrieval_questions": [
+    "What was Brazil's tactic against Croatia?",
+    "How did Croatia defend against Brazil?",
+    "Why was Croatia able to slow the game down?",
+    "What tactical patterns appeared in Brazil vs Croatia?"
+  ],
+  "data_sources": [
+    "Manual test file",
+    "Placeholder data only"
+  ],
+  "data_gaps": [
+    "Need real event data",
+    "Need verified match stats",
+    "Need real tactical notes",
+    "Need source citations"
+  ]
+}

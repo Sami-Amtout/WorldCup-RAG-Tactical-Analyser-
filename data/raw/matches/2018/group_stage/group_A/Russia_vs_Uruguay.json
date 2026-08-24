@@ -1,0 +1,225 @@
+{
+  "match_id": "2018_group_a_russia_vs_uruguay",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-25",
+  "venue": "Cosmos Arena, Samara",
+  "team_a": "Russia",
+  "team_b": "Uruguay",
+  "score": "0-3",
+  "team_a_formation": "4-2-3-1",
+  "team_b_formation": "4-4-2",
+  "one_line_tactical_answer": "From starting shapes of 4-2-3-1 and 4-4-2, Russia created 3 shots (0.18 xG) to Uruguay's 16 (2.48 xG), with counter/set-piece shot splits of 0/1 and 1/7.",
+  "tactical_summary": "The StatsBomb event record shows that Uruguay had the higher StatsBomb xG (2.48–0.18); average shot values were 0.060 for Russia and 0.155 for Uruguay. Completed final-third entries were 35–39, while explicitly tagged counterpressures were 27–35. Goal origins were Russia: no recorded goals; Uruguay: 1 from corner, 1 from free kick, 1 opponent own goal. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-2-3-1. Completed 290 of 380 passes (76.3%), including 35 completed entries from outside into the final third. The passing profile contained 100 attempts of at least 30 yards and 3 completed crosses from 8 attempted. The attack produced 3 open-play shots (0.18 xG) and 3 shots overall (0.18 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 218 pressures, 7 interceptions, 18 blocks and 31 ball recoveries, with 19 fouls committed. The opponent finished 39 entries into the final third and generated 16 shots (2.48 xG).",
+  "team_a_transition": "Russia attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Russia defensive transition: recorded 27 pressure event(s) explicitly tagged 'counterpress' and allowed Uruguay 1 counterattack shot(s) (0.12 xG).",
+  "team_a_set_pieces": "Russia took 2 corner(s) and generated 1 shot(s) from corner, free-kick or throw-in play patterns, worth 0.09 xG.",
+  "team_b_in_possession": "Started in a 4-4-2. Completed 436 of 526 passes (82.9%), including 39 completed entries from outside into the final third. The passing profile contained 126 attempts of at least 30 yards and 4 completed crosses from 9 attempted. The attack produced 14 open-play shots (2.30 xG) and 16 shots overall (2.48 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 146 pressures, 6 interceptions, 12 blocks and 37 ball recoveries, with 19 fouls committed. The opponent finished 35 entries into the final third and generated 3 shots (0.18 xG).",
+  "team_b_transition": "Uruguay attacking transition: produced 1 shot(s) and 0.12 xG from possessions StatsBomb tagged 'From Counter'. Uruguay defensive transition: recorded 35 pressure event(s) explicitly tagged 'counterpress' and allowed Russia 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Uruguay took 4 corner(s) and generated 7 shot(s) from corner, free-kick or throw-in play patterns, worth 1.37 xG.",
+  "key_stats": [
+    {
+      "team": "Russia",
+      "shots": 3,
+      "shots_on_target": 1,
+      "xg": 0.18,
+      "average_shot_xg": 0.06,
+      "open_play_shots": 3,
+      "open_play_xg": 0.18,
+      "passes_attempted": 380,
+      "passes_completed": 290,
+      "pass_completion_pct": 76.3,
+      "crosses_attempted": 8,
+      "crosses_completed": 3,
+      "long_passes_attempted": 100,
+      "completed_final_third_entries": 35,
+      "corners": 2,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 1,
+      "set_piece_xg": 0.09,
+      "pressures": 218,
+      "counterpressures": 27,
+      "interceptions": 7,
+      "blocks": 18,
+      "recoveries": 31,
+      "fouls_committed": 19,
+      "yellow_cards": 2,
+      "red_cards": 1
+    },
+    {
+      "team": "Uruguay",
+      "shots": 16,
+      "shots_on_target": 6,
+      "xg": 2.48,
+      "average_shot_xg": 0.155,
+      "open_play_shots": 14,
+      "open_play_xg": 2.3,
+      "passes_attempted": 526,
+      "passes_completed": 436,
+      "pass_completion_pct": 82.9,
+      "crosses_attempted": 9,
+      "crosses_completed": 4,
+      "long_passes_attempted": 126,
+      "completed_final_third_entries": 39,
+      "corners": 4,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.12,
+      "set_piece_shots": 7,
+      "set_piece_xg": 1.37,
+      "pressures": 146,
+      "counterpressures": 35,
+      "interceptions": 6,
+      "blocks": 12,
+      "recoveries": 37,
+      "fouls_committed": 19,
+      "yellow_cards": 1,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 9,
+      "second": 28,
+      "event": "goal",
+      "team": "Uruguay",
+      "player": "Luis Alberto Suárez Díaz",
+      "play_pattern": "From Free Kick",
+      "shot_type": "Free Kick",
+      "statsbomb_xg": 0.122
+    },
+    {
+      "minute": 11,
+      "second": 51,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Russia",
+      "player": "Denis Cheryshev",
+      "outcome": "Saved",
+      "play_pattern": "From Free Kick",
+      "statsbomb_xg": 0.086
+    },
+    {
+      "minute": 22,
+      "second": 42,
+      "event": "own_goal_against",
+      "team": "Russia",
+      "player": "Denis Cheryshev"
+    },
+    {
+      "minute": 27,
+      "second": 45,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Uruguay",
+      "player": "Rodrigo Bentancur Colmán",
+      "outcome": "Saved",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.433
+    },
+    {
+      "minute": 35,
+      "second": 28,
+      "event": "dismissal",
+      "team": "Russia",
+      "player": "Igor Smolnikov",
+      "card": "Second Yellow"
+    },
+    {
+      "minute": 89,
+      "second": 48,
+      "event": "goal",
+      "team": "Uruguay",
+      "player": "Edinson Roberto Cavani Gómez",
+      "play_pattern": "From Corner",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.708
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Russia": {
+        "shots": 3,
+        "xg": 0.18
+      },
+      "Uruguay": {
+        "shots": 16,
+        "xg": 2.48
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Russia": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 27,
+        "opponent_counter_shots_allowed": 1
+      },
+      "Uruguay": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.12,
+        "counterpressures": 35,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Russia": {
+        "set_piece_shots": 1,
+        "set_piece_xg": 0.09
+      },
+      "Uruguay": {
+        "set_piece_shots": 7,
+        "set_piece_xg": 1.37
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Russia": {
+        "completed_final_third_entries": 35,
+        "crosses_attempted": 8,
+        "long_passes_attempted": 100
+      },
+      "Uruguay": {
+        "completed_final_third_entries": 39,
+        "crosses_attempted": 9,
+        "long_passes_attempted": 126
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Russia and Uruguay start in?",
+    "How did Russia and Uruguay compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7558,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7558.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7558.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

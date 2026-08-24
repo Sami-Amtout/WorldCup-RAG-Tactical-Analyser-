@@ -1,0 +1,230 @@
+{
+  "match_id": "2018_group_e_switzerland_vs_costa_rica",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-27",
+  "venue": "Nizhny Novgorod Stadium, Nizhny Novgorod",
+  "team_a": "Switzerland",
+  "team_b": "Costa Rica",
+  "score": "2-2",
+  "team_a_formation": "4-2-3-1",
+  "team_b_formation": "3-4-3",
+  "one_line_tactical_answer": "From starting shapes of 4-2-3-1 and 3-4-3, Switzerland created 13 shots (1.22 xG) to Costa Rica's 14 (1.58 xG), with counter/set-piece shot splits of 0/7 and 1/4.",
+  "tactical_summary": "The StatsBomb event record shows that Costa Rica had the higher StatsBomb xG (1.58–1.22); average shot values were 0.094 for Switzerland and 0.113 for Costa Rica. Completed final-third entries were 29–25, while explicitly tagged counterpressures were 45–13. Goal origins were Switzerland: 1 from throw in, 1 regular play; Costa Rica: 1 from corner, 1 opponent own goal. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-2-3-1. Completed 502 of 595 passes (84.4%), including 29 completed entries from outside into the final third. The passing profile contained 117 attempts of at least 30 yards and 8 completed crosses from 17 attempted. The attack produced 13 open-play shots (1.22 xG) and 13 shots overall (1.22 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 172 pressures, 7 interceptions, 16 blocks and 36 ball recoveries, with 10 fouls committed. The opponent finished 25 entries into the final third and generated 14 shots (1.58 xG).",
+  "team_a_transition": "Switzerland attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Switzerland defensive transition: recorded 45 pressure event(s) explicitly tagged 'counterpress' and allowed Costa Rica 1 counterattack shot(s) (0.08 xG).",
+  "team_a_set_pieces": "Switzerland took 6 corner(s) and generated 7 shot(s) from corner, free-kick or throw-in play patterns, worth 0.50 xG.",
+  "team_b_in_possession": "Started in a 3-4-3. Completed 280 of 362 passes (77.3%), including 25 completed entries from outside into the final third. The passing profile contained 89 attempts of at least 30 yards and 4 completed crosses from 8 attempted. The attack produced 13 open-play shots (0.79 xG) and 14 shots overall (1.58 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 118 pressures, 13 interceptions, 19 blocks and 42 ball recoveries, with 15 fouls committed. The opponent finished 29 entries into the final third and generated 13 shots (1.22 xG).",
+  "team_b_transition": "Costa Rica attacking transition: produced 1 shot(s) and 0.08 xG from possessions StatsBomb tagged 'From Counter'. Costa Rica defensive transition: recorded 13 pressure event(s) explicitly tagged 'counterpress' and allowed Switzerland 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Costa Rica took 3 corner(s) and generated 4 shot(s) from corner, free-kick or throw-in play patterns, worth 0.37 xG.",
+  "key_stats": [
+    {
+      "team": "Switzerland",
+      "shots": 13,
+      "shots_on_target": 3,
+      "xg": 1.22,
+      "average_shot_xg": 0.094,
+      "open_play_shots": 13,
+      "open_play_xg": 1.22,
+      "passes_attempted": 595,
+      "passes_completed": 502,
+      "pass_completion_pct": 84.4,
+      "crosses_attempted": 17,
+      "crosses_completed": 8,
+      "long_passes_attempted": 117,
+      "completed_final_third_entries": 29,
+      "corners": 6,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 7,
+      "set_piece_xg": 0.5,
+      "pressures": 172,
+      "counterpressures": 45,
+      "interceptions": 7,
+      "blocks": 16,
+      "recoveries": 36,
+      "fouls_committed": 10,
+      "yellow_cards": 2,
+      "red_cards": 0
+    },
+    {
+      "team": "Costa Rica",
+      "shots": 14,
+      "shots_on_target": 6,
+      "xg": 1.58,
+      "average_shot_xg": 0.113,
+      "open_play_shots": 13,
+      "open_play_xg": 0.79,
+      "passes_attempted": 362,
+      "passes_completed": 280,
+      "pass_completion_pct": 77.3,
+      "crosses_attempted": 8,
+      "crosses_completed": 4,
+      "long_passes_attempted": 89,
+      "completed_final_third_entries": 25,
+      "corners": 3,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.08,
+      "set_piece_shots": 4,
+      "set_piece_xg": 0.37,
+      "pressures": 118,
+      "counterpressures": 13,
+      "interceptions": 13,
+      "blocks": 19,
+      "recoveries": 42,
+      "fouls_committed": 15,
+      "yellow_cards": 2,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 30,
+      "second": 24,
+      "event": "goal",
+      "team": "Switzerland",
+      "player": "Blerim Džemaili",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.403,
+      "assist": "Breel-Donald Embolo"
+    },
+    {
+      "minute": 55,
+      "second": 25,
+      "event": "goal",
+      "team": "Costa Rica",
+      "player": "Kendall Jamaal Waston Manley",
+      "play_pattern": "From Corner",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.131,
+      "assist": "Joel Nathaniel Campbell Samuels"
+    },
+    {
+      "minute": 77,
+      "second": 14,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Switzerland",
+      "player": "Josip Drmic",
+      "outcome": "Post",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.217
+    },
+    {
+      "minute": 87,
+      "second": 0,
+      "event": "goal",
+      "team": "Switzerland",
+      "player": "Josip Drmic",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.116,
+      "assist": "Denis Lemi Zakaria Lako Lado"
+    },
+    {
+      "minute": 92,
+      "second": 52,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Costa Rica",
+      "player": "Bryan Ruiz González",
+      "outcome": "Post",
+      "play_pattern": "Other",
+      "statsbomb_xg": 0.783
+    },
+    {
+      "minute": 92,
+      "second": 54,
+      "event": "own_goal_against",
+      "team": "Switzerland",
+      "player": "Yann Sommer"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Switzerland": {
+        "shots": 13,
+        "xg": 1.22
+      },
+      "Costa Rica": {
+        "shots": 14,
+        "xg": 1.58
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Switzerland": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 45,
+        "opponent_counter_shots_allowed": 1
+      },
+      "Costa Rica": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.08,
+        "counterpressures": 13,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Switzerland": {
+        "set_piece_shots": 7,
+        "set_piece_xg": 0.5
+      },
+      "Costa Rica": {
+        "set_piece_shots": 4,
+        "set_piece_xg": 0.37
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Switzerland": {
+        "completed_final_third_entries": 29,
+        "crosses_attempted": 17,
+        "long_passes_attempted": 117
+      },
+      "Costa Rica": {
+        "completed_final_third_entries": 25,
+        "crosses_attempted": 8,
+        "long_passes_attempted": 89
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Switzerland and Costa Rica start in?",
+    "How did Switzerland and Costa Rica compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7568,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7568.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7568.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

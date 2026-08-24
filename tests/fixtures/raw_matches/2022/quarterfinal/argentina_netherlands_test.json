@@ -1,0 +1,67 @@
+{
+  "match_id": "2022_qf_argentina_netherlands_test",
+  "year": 2022,
+  "competition": "FIFA World Cup",
+  "stage": "quarterfinal",
+  "date": "2022-12-09",
+  "venue": "Lusail Stadium",
+  "team_a": "Argentina",
+  "team_b": "Netherlands",
+  "score": "2-2 after extra time, Argentina won on penalties",
+
+  "team_a_formation": "4-3-3",
+  "team_b_formation": "3-4-1-2",
+
+  "one_line_tactical_answer": "Argentina used controlled possession, Messi-centered chance creation, and aggressive emotional momentum, while the Netherlands shifted toward direct aerial pressure late in the match.",
+
+  "tactical_summary": "This is placeholder tactical text for testing. Later, this section will be built from real match reports, event data, stats, and tactical notes.",
+
+  "team_a_in_possession": "Argentina tried to progress through midfield control and create chances through Messi receiving between the lines.",
+  "team_a_out_of_possession": "Argentina defended with intensity and tried to stop the Netherlands from building rhythm through midfield.",
+  "team_a_transition": "Argentina looked to attack quickly after regaining possession, especially when Messi or the forwards had space.",
+  "team_a_set_pieces": "Placeholder set-piece information for Argentina.",
+
+  "team_b_in_possession": "The Netherlands initially tried to build through structure but later became more direct.",
+  "team_b_out_of_possession": "The Netherlands defended in a compact shape and tried to limit central combinations.",
+  "team_b_transition": "The Netherlands looked for direct attacks and late pressure, especially through crosses and aerial duels.",
+  "team_b_set_pieces": "Placeholder set-piece information for the Netherlands.",
+
+  "key_stats": [
+    "Possession: placeholder",
+    "Shots: placeholder",
+    "Expected goals: placeholder",
+    "Pass completion: placeholder"
+  ],
+
+  "key_moments": [
+    "Argentina created danger through Messi's central influence.",
+    "The Netherlands changed the game through more direct late attacking pressure.",
+    "The match was decided by penalties."
+  ],
+
+  "tactical_patterns": [
+    "Central creator between the lines",
+    "Direct aerial pressure",
+    "Compact defensive block",
+    "Late-game tactical shift"
+  ],
+
+  "retrieval_questions": [
+    "What was Argentina's tactic against the Netherlands?",
+    "How did the Netherlands change their approach late in the match?",
+    "Why did the match become more direct?",
+    "What tactical patterns appeared in Argentina vs Netherlands?"
+  ],
+
+  "data_sources": [
+    "Manual test file",
+    "Placeholder data only"
+  ],
+
+  "data_gaps": [
+    "Need real event data",
+    "Need verified match stats",
+    "Need real tactical notes",
+    "Need source citations"
+  ]
+}

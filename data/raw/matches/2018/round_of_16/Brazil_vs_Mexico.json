@@ -1,0 +1,213 @@
+{
+  "match_id": "2018_round_of_16_brazil_vs_mexico",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "round_of_16",
+  "date": "2018-07-02",
+  "venue": "Samara Arena, Samara",
+  "team_a": "Brazil",
+  "team_b": "Mexico",
+  "score": "2-0",
+  "team_a_formation": "4-4-2",
+  "team_b_formation": "4-3-3",
+  "one_line_tactical_answer": "From starting shapes of 4-4-2 and 4-3-3, Brazil created 19 shots (3.32 xG) to Mexico's 14 (0.58 xG), with counter/set-piece shot splits of 2/6 and 2/3.",
+  "tactical_summary": "The StatsBomb event record shows that Brazil had the higher StatsBomb xG (3.32–0.58); average shot values were 0.175 for Brazil and 0.042 for Mexico. Completed final-third entries were 27–41, while explicitly tagged counterpressures were 41–21. Goal origins were Brazil: 1 from counter, 1 regular play; Mexico: no recorded goals. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-4-2. Completed 330 of 410 passes (80.5%), including 27 completed entries from outside into the final third. The passing profile contained 59 attempts of at least 30 yards and 8 completed crosses from 16 attempted. The attack produced 18 open-play shots (3.30 xG) and 19 shots overall (3.32 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 257 pressures, 9 interceptions, 21 blocks and 35 ball recoveries, with 8 fouls committed. The opponent finished 41 entries into the final third and generated 14 shots (0.58 xG).",
+  "team_a_transition": "Brazil attacking transition: produced 2 shot(s) and 1.21 xG from possessions StatsBomb tagged 'From Counter'. Brazil defensive transition: recorded 41 pressure event(s) explicitly tagged 'counterpress' and allowed Mexico 2 counterattack shot(s) (0.11 xG).",
+  "team_a_set_pieces": "Brazil took 8 corner(s) and generated 6 shot(s) from corner, free-kick or throw-in play patterns, worth 0.38 xG.",
+  "team_b_in_possession": "Started in a 4-3-3. Completed 353 of 429 passes (82.3%), including 41 completed entries from outside into the final third. The passing profile contained 100 attempts of at least 30 yards and 3 completed crosses from 16 attempted. The attack produced 14 open-play shots (0.58 xG) and 14 shots overall (0.58 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 153 pressures, 4 interceptions, 25 blocks and 55 ball recoveries, with 19 fouls committed. The opponent finished 27 entries into the final third and generated 19 shots (3.32 xG).",
+  "team_b_transition": "Mexico attacking transition: produced 2 shot(s) and 0.11 xG from possessions StatsBomb tagged 'From Counter'. Mexico defensive transition: recorded 21 pressure event(s) explicitly tagged 'counterpress' and allowed Brazil 2 counterattack shot(s) (1.21 xG).",
+  "team_b_set_pieces": "Mexico took 7 corner(s) and generated 3 shot(s) from corner, free-kick or throw-in play patterns, worth 0.13 xG.",
+  "key_stats": [
+    {
+      "team": "Brazil",
+      "shots": 19,
+      "shots_on_target": 10,
+      "xg": 3.32,
+      "average_shot_xg": 0.175,
+      "open_play_shots": 18,
+      "open_play_xg": 3.3,
+      "passes_attempted": 410,
+      "passes_completed": 330,
+      "pass_completion_pct": 80.5,
+      "crosses_attempted": 16,
+      "crosses_completed": 8,
+      "long_passes_attempted": 59,
+      "completed_final_third_entries": 27,
+      "corners": 8,
+      "counterattack_shots": 2,
+      "counterattack_xg": 1.21,
+      "set_piece_shots": 6,
+      "set_piece_xg": 0.38,
+      "pressures": 257,
+      "counterpressures": 41,
+      "interceptions": 9,
+      "blocks": 21,
+      "recoveries": 35,
+      "fouls_committed": 8,
+      "yellow_cards": 2,
+      "red_cards": 0
+    },
+    {
+      "team": "Mexico",
+      "shots": 14,
+      "shots_on_target": 1,
+      "xg": 0.58,
+      "average_shot_xg": 0.042,
+      "open_play_shots": 14,
+      "open_play_xg": 0.58,
+      "passes_attempted": 429,
+      "passes_completed": 353,
+      "pass_completion_pct": 82.3,
+      "crosses_attempted": 16,
+      "crosses_completed": 3,
+      "long_passes_attempted": 100,
+      "completed_final_third_entries": 41,
+      "corners": 7,
+      "counterattack_shots": 2,
+      "counterattack_xg": 0.11,
+      "set_piece_shots": 3,
+      "set_piece_xg": 0.13,
+      "pressures": 153,
+      "counterpressures": 21,
+      "interceptions": 4,
+      "blocks": 25,
+      "recoveries": 55,
+      "fouls_committed": 19,
+      "yellow_cards": 4,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 21,
+      "second": 16,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Mexico",
+      "player": "Héctor Miguel Herrera López",
+      "outcome": "Blocked",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.076
+    },
+    {
+      "minute": 50,
+      "second": 18,
+      "event": "goal",
+      "team": "Brazil",
+      "player": "Neymar da Silva Santos Junior",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.926,
+      "assist": "Willian Borges da Silva"
+    },
+    {
+      "minute": 87,
+      "second": 54,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Brazil",
+      "player": "Neymar da Silva Santos Junior",
+      "outcome": "Saved",
+      "play_pattern": "From Counter",
+      "statsbomb_xg": 0.288
+    },
+    {
+      "minute": 87,
+      "second": 55,
+      "event": "goal",
+      "team": "Brazil",
+      "player": "Roberto Firmino Barbosa de Oliveira",
+      "play_pattern": "From Counter",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.922
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Brazil": {
+        "shots": 19,
+        "xg": 3.32
+      },
+      "Mexico": {
+        "shots": 14,
+        "xg": 0.58
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Brazil": {
+        "shots_from_counter": 2,
+        "counterattack_xg": 1.21,
+        "counterpressures": 41,
+        "opponent_counter_shots_allowed": 2
+      },
+      "Mexico": {
+        "shots_from_counter": 2,
+        "counterattack_xg": 0.11,
+        "counterpressures": 21,
+        "opponent_counter_shots_allowed": 2
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Brazil": {
+        "set_piece_shots": 6,
+        "set_piece_xg": 0.38
+      },
+      "Mexico": {
+        "set_piece_shots": 3,
+        "set_piece_xg": 0.13
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Brazil": {
+        "completed_final_third_entries": 27,
+        "crosses_attempted": 16,
+        "long_passes_attempted": 59
+      },
+      "Mexico": {
+        "completed_final_third_entries": 41,
+        "crosses_attempted": 16,
+        "long_passes_attempted": 100
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Brazil and Mexico start in?",
+    "How did Brazil and Mexico compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, transitions and set pieces shaped the match?",
+    "Did the match require extra time or a penalty shootout, and what happened?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7583,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7583.json",
+      "used_for": "formations, event counts, xG, goals, cards, extra time, shootouts and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7583.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Shootout kicks are listed as key moments but excluded from match shot and xG totals.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

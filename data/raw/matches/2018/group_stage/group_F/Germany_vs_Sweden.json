@@ -1,0 +1,230 @@
+{
+  "match_id": "2018_group_f_germany_vs_sweden",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-23",
+  "venue": "Fisht Olympic Stadium, Sochi",
+  "team_a": "Germany",
+  "team_b": "Sweden",
+  "score": "2-1",
+  "team_a_formation": "4-3-2-1",
+  "team_b_formation": "4-4-2",
+  "one_line_tactical_answer": "From starting shapes of 4-3-2-1 and 4-4-2, Germany created 18 shots (1.32 xG) to Sweden's 7 (0.82 xG), with counter/set-piece shot splits of 1/7 and 0/4.",
+  "tactical_summary": "The StatsBomb event record shows that Germany had the higher StatsBomb xG (1.32–0.82); average shot values were 0.073 for Germany and 0.116 for Sweden. Completed final-third entries were 63–20, while explicitly tagged counterpressures were 42–24. Goal origins were Germany: 1 from free kick, 1 from throw in; Sweden: 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-3-2-1. Completed 619 of 718 passes (86.2%), including 63 completed entries from outside into the final third. The passing profile contained 139 attempts of at least 30 yards and 10 completed crosses from 40 attempted. The attack produced 18 open-play shots (1.32 xG) and 18 shots overall (1.32 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 169 pressures, 3 interceptions, 15 blocks and 44 ball recoveries, with 12 fouls committed. The opponent finished 20 entries into the final third and generated 7 shots (0.82 xG).",
+  "team_a_transition": "Germany attacking transition: produced 1 shot(s) and 0.04 xG from possessions StatsBomb tagged 'From Counter'. Germany defensive transition: recorded 42 pressure event(s) explicitly tagged 'counterpress' and allowed Sweden 0 counterattack shot(s) (0.00 xG).",
+  "team_a_set_pieces": "Germany took 5 corner(s) and generated 7 shot(s) from corner, free-kick or throw-in play patterns, worth 0.37 xG.",
+  "team_b_in_possession": "Started in a 4-4-2. Completed 164 of 234 passes (70.1%), including 20 completed entries from outside into the final third. The passing profile contained 74 attempts of at least 30 yards and 5 completed crosses from 14 attempted. The attack produced 7 open-play shots (0.82 xG) and 7 shots overall (0.82 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 194 pressures, 9 interceptions, 27 blocks and 25 ball recoveries, with 17 fouls committed. The opponent finished 63 entries into the final third and generated 18 shots (1.32 xG).",
+  "team_b_transition": "Sweden attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Sweden defensive transition: recorded 24 pressure event(s) explicitly tagged 'counterpress' and allowed Germany 1 counterattack shot(s) (0.04 xG).",
+  "team_b_set_pieces": "Sweden took 3 corner(s) and generated 4 shot(s) from corner, free-kick or throw-in play patterns, worth 0.33 xG.",
+  "key_stats": [
+    {
+      "team": "Germany",
+      "shots": 18,
+      "shots_on_target": 5,
+      "xg": 1.32,
+      "average_shot_xg": 0.073,
+      "open_play_shots": 18,
+      "open_play_xg": 1.32,
+      "passes_attempted": 718,
+      "passes_completed": 619,
+      "pass_completion_pct": 86.2,
+      "crosses_attempted": 40,
+      "crosses_completed": 10,
+      "long_passes_attempted": 139,
+      "completed_final_third_entries": 63,
+      "corners": 5,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.04,
+      "set_piece_shots": 7,
+      "set_piece_xg": 0.37,
+      "pressures": 169,
+      "counterpressures": 42,
+      "interceptions": 3,
+      "blocks": 15,
+      "recoveries": 44,
+      "fouls_committed": 12,
+      "yellow_cards": 2,
+      "red_cards": 1
+    },
+    {
+      "team": "Sweden",
+      "shots": 7,
+      "shots_on_target": 6,
+      "xg": 0.82,
+      "average_shot_xg": 0.116,
+      "open_play_shots": 7,
+      "open_play_xg": 0.82,
+      "passes_attempted": 234,
+      "passes_completed": 164,
+      "pass_completion_pct": 70.1,
+      "crosses_attempted": 14,
+      "crosses_completed": 5,
+      "long_passes_attempted": 74,
+      "completed_final_third_entries": 20,
+      "corners": 3,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 4,
+      "set_piece_xg": 0.33,
+      "pressures": 194,
+      "counterpressures": 24,
+      "interceptions": 9,
+      "blocks": 27,
+      "recoveries": 25,
+      "fouls_committed": 17,
+      "yellow_cards": 2,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 2,
+      "second": 0,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Germany",
+      "player": "Julian Draxler",
+      "outcome": "Blocked",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.266
+    },
+    {
+      "minute": 11,
+      "second": 57,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Sweden",
+      "player": "Marcus Berg",
+      "outcome": "Saved",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.364
+    },
+    {
+      "minute": 31,
+      "second": 44,
+      "event": "goal",
+      "team": "Sweden",
+      "player": "Ola Toivonen",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.104,
+      "assist": "Viktor Claesson"
+    },
+    {
+      "minute": 47,
+      "second": 28,
+      "event": "goal",
+      "team": "Germany",
+      "player": "Marco Reus",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.167
+    },
+    {
+      "minute": 80,
+      "second": 50,
+      "event": "dismissal",
+      "team": "Germany",
+      "player": "Jérôme Boateng",
+      "card": "Second Yellow"
+    },
+    {
+      "minute": 94,
+      "second": 42,
+      "event": "goal",
+      "team": "Germany",
+      "player": "Toni Kroos",
+      "play_pattern": "From Free Kick",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.01,
+      "assist": "Marco Reus"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Germany": {
+        "shots": 18,
+        "xg": 1.32
+      },
+      "Sweden": {
+        "shots": 7,
+        "xg": 0.82
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Germany": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.04,
+        "counterpressures": 42,
+        "opponent_counter_shots_allowed": 0
+      },
+      "Sweden": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 24,
+        "opponent_counter_shots_allowed": 1
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Germany": {
+        "set_piece_shots": 7,
+        "set_piece_xg": 0.37
+      },
+      "Sweden": {
+        "set_piece_shots": 4,
+        "set_piece_xg": 0.33
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Germany": {
+        "completed_final_third_entries": 63,
+        "crosses_attempted": 40,
+        "long_passes_attempted": 139
+      },
+      "Sweden": {
+        "completed_final_third_entries": 20,
+        "crosses_attempted": 14,
+        "long_passes_attempted": 74
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Germany and Sweden start in?",
+    "How did Germany and Sweden compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7551,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7551.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7551.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "match_id": "2018_group_d_iceland_vs_croatia",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-26",
+  "venue": "Rostov Arena, Rostov-on-Don",
+  "team_a": "Iceland",
+  "team_b": "Croatia",
+  "score": "1-2",
+  "team_a_formation": "4-2-3-1",
+  "team_b_formation": "4-3-2-1",
+  "one_line_tactical_answer": "From starting shapes of 4-2-3-1 and 4-3-2-1, Iceland created 17 shots (2.13 xG) to Croatia's 13 (0.67 xG), with counter/set-piece shot splits of 1/10 and 1/4.",
+  "tactical_summary": "The StatsBomb event record shows that Iceland had the higher StatsBomb xG (2.13–0.67); average shot values were 0.125 for Iceland and 0.052 for Croatia. Completed final-third entries were 30–36, while explicitly tagged counterpressures were 35–57. Goal origins were Iceland: 1 penalty; Croatia: 1 from throw in, 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-2-3-1. Completed 224 of 331 passes (67.7%), including 30 completed entries from outside into the final third. The passing profile contained 84 attempts of at least 30 yards and 4 completed crosses from 12 attempted. The attack produced 15 open-play shots (1.34 xG) and 17 shots overall (2.13 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 232 pressures, 9 interceptions, 13 blocks and 50 ball recoveries, with 14 fouls committed. The opponent finished 36 entries into the final third and generated 13 shots (0.67 xG).",
+  "team_a_transition": "Iceland attacking transition: produced 1 shot(s) and 0.01 xG from possessions StatsBomb tagged 'From Counter'. Iceland defensive transition: recorded 35 pressure event(s) explicitly tagged 'counterpress' and allowed Croatia 1 counterattack shot(s) (0.03 xG).",
+  "team_a_set_pieces": "Iceland took 10 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 0.88 xG.",
+  "team_b_in_possession": "Started in a 4-3-2-1. Completed 451 of 535 passes (84.3%), including 36 completed entries from outside into the final third. The passing profile contained 91 attempts of at least 30 yards and 1 completed crosses from 10 attempted. The attack produced 11 open-play shots (0.63 xG) and 13 shots overall (0.67 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 216 pressures, 7 interceptions, 21 blocks and 37 ball recoveries, with 13 fouls committed. The opponent finished 30 entries into the final third and generated 17 shots (2.13 xG).",
+  "team_b_transition": "Croatia attacking transition: produced 1 shot(s) and 0.03 xG from possessions StatsBomb tagged 'From Counter'. Croatia defensive transition: recorded 57 pressure event(s) explicitly tagged 'counterpress' and allowed Iceland 1 counterattack shot(s) (0.01 xG).",
+  "team_b_set_pieces": "Croatia took 5 corner(s) and generated 4 shot(s) from corner, free-kick or throw-in play patterns, worth 0.27 xG.",
+  "key_stats": [
+    {
+      "team": "Iceland",
+      "shots": 17,
+      "shots_on_target": 6,
+      "xg": 2.13,
+      "average_shot_xg": 0.125,
+      "open_play_shots": 15,
+      "open_play_xg": 1.34,
+      "passes_attempted": 331,
+      "passes_completed": 224,
+      "pass_completion_pct": 67.7,
+      "crosses_attempted": 12,
+      "crosses_completed": 4,
+      "long_passes_attempted": 84,
+      "completed_final_third_entries": 30,
+      "corners": 10,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.01,
+      "set_piece_shots": 10,
+      "set_piece_xg": 0.88,
+      "pressures": 232,
+      "counterpressures": 35,
+      "interceptions": 9,
+      "blocks": 13,
+      "recoveries": 50,
+      "fouls_committed": 14,
+      "yellow_cards": 3,
+      "red_cards": 0
+    },
+    {
+      "team": "Croatia",
+      "shots": 13,
+      "shots_on_target": 2,
+      "xg": 0.67,
+      "average_shot_xg": 0.052,
+      "open_play_shots": 11,
+      "open_play_xg": 0.63,
+      "passes_attempted": 535,
+      "passes_completed": 451,
+      "pass_completion_pct": 84.3,
+      "crosses_attempted": 10,
+      "crosses_completed": 1,
+      "long_passes_attempted": 91,
+      "completed_final_third_entries": 36,
+      "corners": 5,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.03,
+      "set_piece_shots": 4,
+      "set_piece_xg": 0.27,
+      "pressures": 216,
+      "counterpressures": 57,
+      "interceptions": 7,
+      "blocks": 21,
+      "recoveries": 37,
+      "fouls_committed": 13,
+      "yellow_cards": 1,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 52,
+      "second": 32,
+      "event": "goal",
+      "team": "Croatia",
+      "player": "Milan Badelj",
+      "play_pattern": "From Throw In",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.157
+    },
+    {
+      "minute": 72,
+      "second": 3,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Iceland",
+      "player": "Birkir Bjarnason",
+      "outcome": "Off T",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.275
+    },
+    {
+      "minute": 75,
+      "second": 9,
+      "event": "goal",
+      "team": "Iceland",
+      "player": "Gylfi Þór Sigurðsson",
+      "play_pattern": "Other",
+      "shot_type": "Penalty",
+      "statsbomb_xg": 0.783
+    },
+    {
+      "minute": 88,
+      "second": 6,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Croatia",
+      "player": "Andrej Kramarić",
+      "outcome": "Off T",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.072
+    },
+    {
+      "minute": 89,
+      "second": 43,
+      "event": "goal",
+      "team": "Croatia",
+      "player": "Ivan Perišić",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.125,
+      "assist": "Milan Badelj"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Iceland": {
+        "shots": 17,
+        "xg": 2.13
+      },
+      "Croatia": {
+        "shots": 13,
+        "xg": 0.67
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Iceland": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.01,
+        "counterpressures": 35,
+        "opponent_counter_shots_allowed": 1
+      },
+      "Croatia": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.03,
+        "counterpressures": 57,
+        "opponent_counter_shots_allowed": 1
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Iceland": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 0.88
+      },
+      "Croatia": {
+        "set_piece_shots": 4,
+        "set_piece_xg": 0.27
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Iceland": {
+        "completed_final_third_entries": 30,
+        "crosses_attempted": 12,
+        "long_passes_attempted": 84
+      },
+      "Croatia": {
+        "completed_final_third_entries": 36,
+        "crosses_attempted": 10,
+        "long_passes_attempted": 91
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Iceland and Croatia start in?",
+    "How did Iceland and Croatia compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7561,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7561.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7561.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "match_id": "2018_group_d_argentina_vs_croatia",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "group_stage",
+  "date": "2018-06-21",
+  "venue": "Nizhny Novgorod Stadium, Nizhny Novgorod",
+  "team_a": "Argentina",
+  "team_b": "Croatia",
+  "score": "0-3",
+  "team_a_formation": "3-4-2-1",
+  "team_b_formation": "4-1-4-1",
+  "one_line_tactical_answer": "From starting shapes of 3-4-2-1 and 4-1-4-1, Argentina created 10 shots (1.22 xG) to Croatia's 14 (1.83 xG), with counter/set-piece shot splits of 0/4 and 1/7.",
+  "tactical_summary": "The StatsBomb event record shows that Croatia had the higher StatsBomb xG (1.83–1.22); average shot values were 0.122 for Argentina and 0.131 for Croatia. Completed final-third entries were 34–22, while explicitly tagged counterpressures were 56–24. Goal origins were Argentina: no recorded goals; Croatia: 1 from counter, 2 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 3-4-2-1. Completed 413 of 535 passes (77.2%), including 34 completed entries from outside into the final third. The passing profile contained 115 attempts of at least 30 yards and 3 completed crosses from 15 attempted. The attack produced 10 open-play shots (1.22 xG) and 10 shots overall (1.22 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 236 pressures, 11 interceptions, 19 blocks and 48 ball recoveries, with 20 fouls committed. The opponent finished 22 entries into the final third and generated 14 shots (1.83 xG).",
+  "team_a_transition": "Argentina attacking transition: produced 0 shot(s) and 0.00 xG from possessions StatsBomb tagged 'From Counter'. Argentina defensive transition: recorded 56 pressure event(s) explicitly tagged 'counterpress' and allowed Croatia 1 counterattack shot(s) (0.43 xG).",
+  "team_a_set_pieces": "Argentina took 5 corner(s) and generated 4 shot(s) from corner, free-kick or throw-in play patterns, worth 0.51 xG.",
+  "team_b_in_possession": "Started in a 4-1-4-1. Completed 274 of 382 passes (71.7%), including 22 completed entries from outside into the final third. The passing profile contained 81 attempts of at least 30 yards and 4 completed crosses from 9 attempted. The attack produced 13 open-play shots (1.79 xG) and 14 shots overall (1.83 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 194 pressures, 12 interceptions, 16 blocks and 41 ball recoveries, with 23 fouls committed. The opponent finished 34 entries into the final third and generated 10 shots (1.22 xG).",
+  "team_b_transition": "Croatia attacking transition: produced 1 shot(s) and 0.43 xG from possessions StatsBomb tagged 'From Counter'. Croatia defensive transition: recorded 24 pressure event(s) explicitly tagged 'counterpress' and allowed Argentina 0 counterattack shot(s) (0.00 xG).",
+  "team_b_set_pieces": "Croatia took 2 corner(s) and generated 7 shot(s) from corner, free-kick or throw-in play patterns, worth 0.57 xG.",
+  "key_stats": [
+    {
+      "team": "Argentina",
+      "shots": 10,
+      "shots_on_target": 3,
+      "xg": 1.22,
+      "average_shot_xg": 0.122,
+      "open_play_shots": 10,
+      "open_play_xg": 1.22,
+      "passes_attempted": 535,
+      "passes_completed": 413,
+      "pass_completion_pct": 77.2,
+      "crosses_attempted": 15,
+      "crosses_completed": 3,
+      "long_passes_attempted": 115,
+      "completed_final_third_entries": 34,
+      "corners": 5,
+      "counterattack_shots": 0,
+      "counterattack_xg": 0,
+      "set_piece_shots": 4,
+      "set_piece_xg": 0.51,
+      "pressures": 236,
+      "counterpressures": 56,
+      "interceptions": 11,
+      "blocks": 19,
+      "recoveries": 48,
+      "fouls_committed": 20,
+      "yellow_cards": 4,
+      "red_cards": 0
+    },
+    {
+      "team": "Croatia",
+      "shots": 14,
+      "shots_on_target": 5,
+      "xg": 1.83,
+      "average_shot_xg": 0.131,
+      "open_play_shots": 13,
+      "open_play_xg": 1.79,
+      "passes_attempted": 382,
+      "passes_completed": 274,
+      "pass_completion_pct": 71.7,
+      "crosses_attempted": 9,
+      "crosses_completed": 4,
+      "long_passes_attempted": 81,
+      "completed_final_third_entries": 22,
+      "corners": 2,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.43,
+      "set_piece_shots": 7,
+      "set_piece_xg": 0.57,
+      "pressures": 194,
+      "counterpressures": 24,
+      "interceptions": 12,
+      "blocks": 16,
+      "recoveries": 41,
+      "fouls_committed": 23,
+      "yellow_cards": 4,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 29,
+      "second": 13,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Argentina",
+      "player": "Enzo Nicolás Pérez",
+      "outcome": "Off T",
+      "play_pattern": "From Throw In",
+      "statsbomb_xg": 0.336
+    },
+    {
+      "minute": 32,
+      "second": 1,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Croatia",
+      "player": "Mario Mandžukić",
+      "outcome": "Off T",
+      "play_pattern": "From Throw In",
+      "statsbomb_xg": 0.243
+    },
+    {
+      "minute": 52,
+      "second": 35,
+      "event": "goal",
+      "team": "Croatia",
+      "player": "Ante Rebić",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.39
+    },
+    {
+      "minute": 79,
+      "second": 54,
+      "event": "goal",
+      "team": "Croatia",
+      "player": "Luka Modrić",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.026,
+      "assist": "Marcelo Brozović"
+    },
+    {
+      "minute": 90,
+      "second": 45,
+      "event": "goal",
+      "team": "Croatia",
+      "player": "Ivan Rakitić",
+      "play_pattern": "From Counter",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.433,
+      "assist": "Mateo Kovačić"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Argentina": {
+        "shots": 10,
+        "xg": 1.22
+      },
+      "Croatia": {
+        "shots": 14,
+        "xg": 1.83
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Argentina": {
+        "shots_from_counter": 0,
+        "counterattack_xg": 0,
+        "counterpressures": 56,
+        "opponent_counter_shots_allowed": 1
+      },
+      "Croatia": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.43,
+        "counterpressures": 24,
+        "opponent_counter_shots_allowed": 0
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Argentina": {
+        "set_piece_shots": 4,
+        "set_piece_xg": 0.51
+      },
+      "Croatia": {
+        "set_piece_shots": 7,
+        "set_piece_xg": 0.57
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Argentina": {
+        "completed_final_third_entries": 34,
+        "crosses_attempted": 15,
+        "long_passes_attempted": 115
+      },
+      "Croatia": {
+        "completed_final_third_entries": 22,
+        "crosses_attempted": 9,
+        "long_passes_attempted": 81
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Argentina and Croatia start in?",
+    "How did Argentina and Croatia compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, counterattacks and set pieces shaped the match?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7545,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7545.json",
+      "used_for": "starting formations, event counts, xG, goals, cards and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7545.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

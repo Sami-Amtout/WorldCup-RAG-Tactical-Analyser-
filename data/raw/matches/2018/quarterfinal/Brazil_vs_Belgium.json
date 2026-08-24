@@ -1,0 +1,220 @@
+{
+  "match_id": "2018_quarterfinal_brazil_vs_belgium",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "quarterfinal",
+  "date": "2018-07-06",
+  "venue": "Kazan Arena, Kazan",
+  "team_a": "Brazil",
+  "team_b": "Belgium",
+  "score": "1-2",
+  "team_a_formation": "4-3-3",
+  "team_b_formation": "4-3-3",
+  "one_line_tactical_answer": "From starting shapes of 4-3-3 and 4-3-3, Brazil created 25 shots (2.61 xG) to Belgium's 8 (0.41 xG), with counter/set-piece shot splits of 2/10 and 1/3.",
+  "tactical_summary": "The StatsBomb event record shows that Brazil had the higher StatsBomb xG (2.61–0.41); average shot values were 0.104 for Brazil and 0.051 for Belgium. Completed final-third entries were 33–24, while explicitly tagged counterpressures were 26–33. Goal origins were Brazil: 1 regular play; Belgium: 1 opponent own goal, 1 regular play. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-3-3. Completed 459 of 532 passes (86.3%), including 33 completed entries from outside into the final third. The passing profile contained 75 attempts of at least 30 yards and 6 completed crosses from 20 attempted. The attack produced 25 open-play shots (2.61 xG) and 25 shots overall (2.61 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 168 pressures, 9 interceptions, 16 blocks and 41 ball recoveries, with 20 fouls committed. The opponent finished 24 entries into the final third and generated 8 shots (0.41 xG).",
+  "team_a_transition": "Brazil attacking transition: produced 2 shot(s) and 0.30 xG from possessions StatsBomb tagged 'From Counter'. Brazil defensive transition: recorded 26 pressure event(s) explicitly tagged 'counterpress' and allowed Belgium 1 counterattack shot(s) (0.11 xG).",
+  "team_a_set_pieces": "Brazil took 8 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 0.94 xG.",
+  "team_b_in_possession": "Started in a 4-3-3. Completed 310 of 385 passes (80.5%), including 24 completed entries from outside into the final third. The passing profile contained 93 attempts of at least 30 yards and 0 completed crosses from 2 attempted. The attack produced 7 open-play shots (0.39 xG) and 8 shots overall (0.41 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 330 pressures, 3 interceptions, 23 blocks and 43 ball recoveries, with 18 fouls committed. The opponent finished 33 entries into the final third and generated 25 shots (2.61 xG).",
+  "team_b_transition": "Belgium attacking transition: produced 1 shot(s) and 0.11 xG from possessions StatsBomb tagged 'From Counter'. Belgium defensive transition: recorded 33 pressure event(s) explicitly tagged 'counterpress' and allowed Brazil 2 counterattack shot(s) (0.30 xG).",
+  "team_b_set_pieces": "Belgium took 4 corner(s) and generated 3 shot(s) from corner, free-kick or throw-in play patterns, worth 0.15 xG.",
+  "key_stats": [
+    {
+      "team": "Brazil",
+      "shots": 25,
+      "shots_on_target": 9,
+      "xg": 2.61,
+      "average_shot_xg": 0.104,
+      "open_play_shots": 25,
+      "open_play_xg": 2.61,
+      "passes_attempted": 532,
+      "passes_completed": 459,
+      "pass_completion_pct": 86.3,
+      "crosses_attempted": 20,
+      "crosses_completed": 6,
+      "long_passes_attempted": 75,
+      "completed_final_third_entries": 33,
+      "corners": 8,
+      "counterattack_shots": 2,
+      "counterattack_xg": 0.3,
+      "set_piece_shots": 10,
+      "set_piece_xg": 0.94,
+      "pressures": 168,
+      "counterpressures": 26,
+      "interceptions": 9,
+      "blocks": 16,
+      "recoveries": 41,
+      "fouls_committed": 20,
+      "yellow_cards": 2,
+      "red_cards": 0
+    },
+    {
+      "team": "Belgium",
+      "shots": 8,
+      "shots_on_target": 3,
+      "xg": 0.41,
+      "average_shot_xg": 0.051,
+      "open_play_shots": 7,
+      "open_play_xg": 0.39,
+      "passes_attempted": 385,
+      "passes_completed": 310,
+      "pass_completion_pct": 80.5,
+      "crosses_attempted": 2,
+      "crosses_completed": 0,
+      "long_passes_attempted": 93,
+      "completed_final_third_entries": 24,
+      "corners": 4,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.11,
+      "set_piece_shots": 3,
+      "set_piece_xg": 0.15,
+      "pressures": 330,
+      "counterpressures": 33,
+      "interceptions": 3,
+      "blocks": 23,
+      "recoveries": 43,
+      "fouls_committed": 18,
+      "yellow_cards": 2,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 12,
+      "second": 49,
+      "event": "own_goal_against",
+      "team": "Brazil",
+      "player": "Fernando Luiz Roza"
+    },
+    {
+      "minute": 14,
+      "second": 38,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Brazil",
+      "player": "Gabriel Fernando de Jesus",
+      "outcome": "Blocked",
+      "play_pattern": "Regular Play",
+      "statsbomb_xg": 0.276
+    },
+    {
+      "minute": 30,
+      "second": 48,
+      "event": "goal",
+      "team": "Belgium",
+      "player": "Kevin De Bruyne",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.036
+    },
+    {
+      "minute": 61,
+      "second": 15,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Belgium",
+      "player": "Eden Hazard",
+      "outcome": "Off T",
+      "play_pattern": "From Counter",
+      "statsbomb_xg": 0.111
+    },
+    {
+      "minute": 75,
+      "second": 20,
+      "event": "goal",
+      "team": "Brazil",
+      "player": "Renato Soares de Oliveira Augusto",
+      "play_pattern": "Regular Play",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.226,
+      "assist": "Philippe Coutinho Correia"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Brazil": {
+        "shots": 25,
+        "xg": 2.61
+      },
+      "Belgium": {
+        "shots": 8,
+        "xg": 0.41
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Brazil": {
+        "shots_from_counter": 2,
+        "counterattack_xg": 0.3,
+        "counterpressures": 26,
+        "opponent_counter_shots_allowed": 1
+      },
+      "Belgium": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.11,
+        "counterpressures": 33,
+        "opponent_counter_shots_allowed": 2
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Brazil": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 0.94
+      },
+      "Belgium": {
+        "set_piece_shots": 3,
+        "set_piece_xg": 0.15
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Brazil": {
+        "completed_final_third_entries": 33,
+        "crosses_attempted": 20,
+        "long_passes_attempted": 75
+      },
+      "Belgium": {
+        "completed_final_third_entries": 24,
+        "crosses_attempted": 2,
+        "long_passes_attempted": 93
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Brazil and Belgium start in?",
+    "How did Brazil and Belgium compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, transitions and set pieces shaped the match?",
+    "Did the match require extra time or a penalty shootout, and what happened?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 8650,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/8650.json",
+      "used_for": "formations, event counts, xG, goals, cards, extra time, shootouts and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/8650.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Shootout kicks are listed as key moments but excluded from match shot and xG totals.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

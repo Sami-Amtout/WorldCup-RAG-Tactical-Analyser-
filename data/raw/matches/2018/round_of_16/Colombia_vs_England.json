@@ -1,0 +1,283 @@
+{
+  "match_id": "2018_round_of_16_colombia_vs_england",
+  "year": 2018,
+  "competition": "FIFA World Cup",
+  "stage": "round_of_16",
+  "date": "2018-07-03",
+  "venue": "Spartak Stadium, Moscow",
+  "team_a": "Colombia",
+  "team_b": "England",
+  "score": "1-1 after extra time, England won 4-3 on penalties",
+  "team_a_formation": "4-3-3",
+  "team_b_formation": "3-5-2",
+  "one_line_tactical_answer": "From starting shapes of 4-3-3 and 3-5-2, Colombia created 14 shots (0.83 xG) to England's 17 (2.24 xG), with counter/set-piece shot splits of 1/7 and 2/10.",
+  "tactical_summary": "The StatsBomb event record shows that England had the higher StatsBomb xG (2.24–0.83); average shot values were 0.059 for Colombia and 0.132 for England. Completed final-third entries were 25–44, while explicitly tagged counterpressures were 40–33. Goal origins were Colombia: 1 from corner; England: 1 penalty. The description is limited to event evidence; it does not infer untracked team shape or coaching intent.",
+  "team_a_in_possession": "Started in a 4-3-3. Completed 429 of 556 passes (77.2%), including 25 completed entries from outside into the final third. The passing profile contained 128 attempts of at least 30 yards and 4 completed crosses from 12 attempted. The attack produced 14 open-play shots (0.83 xG) and 14 shots overall (0.83 xG).",
+  "team_a_out_of_possession": "StatsBomb recorded 190 pressures, 7 interceptions, 22 blocks and 64 ball recoveries, with 23 fouls committed. The opponent finished 44 entries into the final third and generated 17 shots (2.24 xG).",
+  "team_a_transition": "Colombia attacking transition: produced 1 shot(s) and 0.08 xG from possessions StatsBomb tagged 'From Counter'. Colombia defensive transition: recorded 40 pressure event(s) explicitly tagged 'counterpress' and allowed England 2 counterattack shot(s) (0.06 xG).",
+  "team_a_set_pieces": "Colombia took 2 corner(s) and generated 7 shot(s) from corner, free-kick or throw-in play patterns, worth 0.50 xG.",
+  "team_b_in_possession": "Started in a 3-5-2. Completed 477 of 605 passes (78.8%), including 44 completed entries from outside into the final third. The passing profile contained 125 attempts of at least 30 yards and 3 completed crosses from 13 attempted. The attack produced 14 open-play shots (1.36 xG) and 17 shots overall (2.24 xG).",
+  "team_b_out_of_possession": "StatsBomb recorded 152 pressures, 5 interceptions, 21 blocks and 49 ball recoveries, with 13 fouls committed. The opponent finished 25 entries into the final third and generated 14 shots (0.83 xG).",
+  "team_b_transition": "England attacking transition: produced 2 shot(s) and 0.06 xG from possessions StatsBomb tagged 'From Counter'. England defensive transition: recorded 33 pressure event(s) explicitly tagged 'counterpress' and allowed Colombia 1 counterattack shot(s) (0.08 xG).",
+  "team_b_set_pieces": "England took 7 corner(s) and generated 10 shot(s) from corner, free-kick or throw-in play patterns, worth 1.22 xG.",
+  "key_stats": [
+    {
+      "team": "Colombia",
+      "shots": 14,
+      "shots_on_target": 4,
+      "xg": 0.83,
+      "average_shot_xg": 0.059,
+      "open_play_shots": 14,
+      "open_play_xg": 0.83,
+      "passes_attempted": 556,
+      "passes_completed": 429,
+      "pass_completion_pct": 77.2,
+      "crosses_attempted": 12,
+      "crosses_completed": 4,
+      "long_passes_attempted": 128,
+      "completed_final_third_entries": 25,
+      "corners": 2,
+      "counterattack_shots": 1,
+      "counterattack_xg": 0.08,
+      "set_piece_shots": 7,
+      "set_piece_xg": 0.5,
+      "pressures": 190,
+      "counterpressures": 40,
+      "interceptions": 7,
+      "blocks": 22,
+      "recoveries": 64,
+      "fouls_committed": 23,
+      "yellow_cards": 6,
+      "red_cards": 0
+    },
+    {
+      "team": "England",
+      "shots": 17,
+      "shots_on_target": 2,
+      "xg": 2.24,
+      "average_shot_xg": 0.132,
+      "open_play_shots": 14,
+      "open_play_xg": 1.36,
+      "passes_attempted": 605,
+      "passes_completed": 477,
+      "pass_completion_pct": 78.8,
+      "crosses_attempted": 13,
+      "crosses_completed": 3,
+      "long_passes_attempted": 125,
+      "completed_final_third_entries": 44,
+      "corners": 7,
+      "counterattack_shots": 2,
+      "counterattack_xg": 0.06,
+      "set_piece_shots": 10,
+      "set_piece_xg": 1.22,
+      "pressures": 152,
+      "counterpressures": 33,
+      "interceptions": 5,
+      "blocks": 21,
+      "recoveries": 49,
+      "fouls_committed": 13,
+      "yellow_cards": 2,
+      "red_cards": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "minute": 15,
+      "second": 28,
+      "event": "highest_xg_non_goal_chance",
+      "team": "England",
+      "player": "Harry Kane",
+      "outcome": "Off T",
+      "play_pattern": "From Throw In",
+      "statsbomb_xg": 0.625
+    },
+    {
+      "minute": 56,
+      "second": 54,
+      "event": "goal",
+      "team": "England",
+      "player": "Harry Kane",
+      "play_pattern": "Other",
+      "shot_type": "Penalty",
+      "statsbomb_xg": 0.783
+    },
+    {
+      "minute": 84,
+      "second": 57,
+      "event": "highest_xg_non_goal_chance",
+      "team": "Colombia",
+      "player": "Davinson Sánchez Mina",
+      "outcome": "Wayward",
+      "play_pattern": "From Throw In",
+      "statsbomb_xg": 0.123
+    },
+    {
+      "minute": 92,
+      "second": 32,
+      "event": "goal",
+      "team": "Colombia",
+      "player": "Yerry Fernando Mina González",
+      "play_pattern": "From Corner",
+      "shot_type": "Open Play",
+      "statsbomb_xg": 0.169,
+      "assist": "Juan Guillermo Cuadrado Bello"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 1,
+      "team": "Colombia",
+      "player": "Radamel Falcao García Zárate",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 2,
+      "team": "England",
+      "player": "Harry Kane",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 3,
+      "team": "Colombia",
+      "player": "Juan Guillermo Cuadrado Bello",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 4,
+      "team": "England",
+      "player": "Marcus Rashford",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 5,
+      "team": "Colombia",
+      "player": "Luis Fernando Muriel Fruto",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 6,
+      "team": "England",
+      "player": "Jordan Brian Henderson",
+      "outcome": "Saved"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 7,
+      "team": "Colombia",
+      "player": "Andrés Mateus Uribe Villa",
+      "outcome": "Post"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 8,
+      "team": "England",
+      "player": "Kieran Trippier",
+      "outcome": "Goal"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 9,
+      "team": "Colombia",
+      "player": "Carlos Arturo Bacca Ahumada",
+      "outcome": "Saved"
+    },
+    {
+      "event": "penalty_shootout_kick",
+      "kick_number": 10,
+      "team": "England",
+      "player": "Eric Dier",
+      "outcome": "Goal"
+    }
+  ],
+  "tactical_patterns": [
+    {
+      "pattern": "shot_and_chance_profile",
+      "Colombia": {
+        "shots": 14,
+        "xg": 0.83
+      },
+      "England": {
+        "shots": 17,
+        "xg": 2.24
+      }
+    },
+    {
+      "pattern": "attacking_and_defensive_transition",
+      "Colombia": {
+        "shots_from_counter": 1,
+        "counterattack_xg": 0.08,
+        "counterpressures": 40,
+        "opponent_counter_shots_allowed": 2
+      },
+      "England": {
+        "shots_from_counter": 2,
+        "counterattack_xg": 0.06,
+        "counterpressures": 33,
+        "opponent_counter_shots_allowed": 1
+      }
+    },
+    {
+      "pattern": "set_piece_attack",
+      "Colombia": {
+        "set_piece_shots": 7,
+        "set_piece_xg": 0.5
+      },
+      "England": {
+        "set_piece_shots": 10,
+        "set_piece_xg": 1.22
+      }
+    },
+    {
+      "pattern": "territory_and_delivery",
+      "Colombia": {
+        "completed_final_third_entries": 25,
+        "crosses_attempted": 12,
+        "long_passes_attempted": 128
+      },
+      "England": {
+        "completed_final_third_entries": 44,
+        "crosses_attempted": 13,
+        "long_passes_attempted": 125
+      }
+    }
+  ],
+  "retrieval_questions": [
+    "What formations did Colombia and England start in?",
+    "How did Colombia and England compare in shots and StatsBomb xG?",
+    "Which goals, dismissals, transitions and set pieces shaped the match?",
+    "Did the match require extra time or a penalty shootout, and what happened?"
+  ],
+  "data_sources": [
+    {
+      "source": "StatsBomb Open Data match metadata",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/matches/43/3.json",
+      "match_id": 7585,
+      "used_for": "date, teams, score, stage and stadium cross-check"
+    },
+    {
+      "source": "StatsBomb Open Data events",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/events/7585.json",
+      "used_for": "formations, event counts, xG, goals, cards, extra time, shootouts and tactical evidence"
+    },
+    {
+      "source": "StatsBomb Open Data lineups",
+      "url": "https://github.com/statsbomb/open-data/blob/master/data/lineups/7585.json",
+      "used_for": "lineup identity cross-check"
+    },
+    {
+      "source": "FIFA 2018 World Cup Technical Study Group report",
+      "url": "https://digitalhub.fifa.com/m/649e84967b086928/original/evdvpfdkueqrdlbbrrus-pdf.pdf",
+      "used_for": "high-level transition and set-piece analysis framework; not match-event counts"
+    }
+  ],
+  "data_gaps": [
+    "StatsBomb open event data does not include 360 tracking for this match; spatial team shape and off-ball marking claims are therefore omitted.",
+    "Passing and defensive-action totals are event-data counts and may differ from another provider's definitions.",
+    "Shootout kicks are listed as key moments but excluded from match shot and xG totals.",
+    "Tactical prose is restricted to patterns directly measurable in the cited event data."
+  ]
+}

@@ -1,8 +1,45 @@
-# WorldCup-RAG
+# WorldCup-RAG | Football Tactical Analysis
+
+**Sami Amtout · Computational Modeling & Data Analytics, Virginia Tech**
+
+`Python` · `Sentence Transformers` · `BGE-large` · `ChromaDB` · `Ollama` · `pytest`
 
 WorldCup-RAG is a local retrieval-augmented generation system for evidence-grounded FIFA World Cup tactical analysis. It converts structured match data into readable match documents, chunks and embeds them with `BAAI/bge-large-en-v1.5`, retrieves relevant evidence from ChromaDB, and asks a local Ollama model to answer only from that evidence.
 
 The current knowledge base covers all 64 matches from the 2018 FIFA World Cup. It includes raw structured records, generated match documents, retrieval chunks, source provenance, and tests for the retrieval safeguards.
+
+## Results at a glance
+
+| Metric | Verified repository contents |
+| --- | ---: |
+| Tournament coverage | 2018 FIFA World Cup |
+| Match documents | 64 |
+| Metadata-enriched retrieval chunks | 704 |
+| Unit and regression test functions | 8 |
+| Raw match records passing the included validator | 64 / 64 |
+
+These are corpus, validation and test-suite counts, not measured retrieval precision or generation accuracy. The current repository does not include a complete benchmark dataset or recorded benchmark results. To reproduce the corpus counts without downloading a model, run the following from the repository root:
+
+```bash
+python3 - <<'PY'
+import json
+from pathlib import Path
+
+docs = list(Path("data/processed/match_documents/2018").rglob("*.md"))
+files = list(Path("data/processed/chunks/2018").rglob("*.json"))
+chunks = sum(len(json.loads(p.read_text(encoding="utf-8"))["chunks"])
+             for p in files)
+print(f"Match documents: {len(docs)}")
+print(f"Retrieval chunks: {chunks}")
+PY
+```
+
+## Project contributions
+
+- Structured match records into readable Markdown and section-level JSON, preserving match identity, teams, tournament stage and source provenance.
+- Implemented normalized BGE embedding retrieval backed by a persistent ChromaDB index, with explicit year and stage metadata constraints.
+- Integrated local Llama 3.1 8B generation with prompts that reject weak evidence and surface match identity and score.
+- Implemented targeted regression tests for chunk boundaries, metadata, stage ambiguity and insufficient evidence.
 
 ## Why this project exists
 
@@ -45,6 +82,8 @@ src/
   llm/                    Prompt construction and Ollama integration
   retrieval/              Embedding search and metadata safeguards
 tests/                    Unit and retrieval-regression tests
+docs/                     Data methodology and research notes
+.github/workflows/        Continuous integration
 ```
 
 The local virtual environment and generated Chroma index are intentionally not committed. Both are machine-specific or reproducible artifacts—not source data—and are rebuilt using the instructions below.
@@ -58,8 +97,8 @@ The local virtual environment and generated Chroma index are intentionally not c
 ## Setup
 
 ```bash
-git clone https://github.com/Sami-Amtout/WorldCup-RAG.git
-cd WorldCup-RAG
+git clone https://github.com/Sami-Amtout/WorldCup-RAG-Tactical-Analyser-.git
+cd WorldCup-RAG-Tactical-Analyser-
 
 python3 -m venv .venv
 source .venv/bin/activate
@@ -94,13 +133,21 @@ source .venv/bin/activate
 python -m src.llm.answer_generator
 ```
 
-Example:
+Example question (run locally; no generated answer is asserted):
 
 ```text
 what tactics did france use in the final against croatia in the 2018 world cup
 ```
 
 ## Test and validate
+
+For a quick local regression check of the chunking code, no model is needed:
+
+```bash
+python -m pytest tests/test_generate_chunks.py
+```
+
+After installing the development dependencies, run all tests and raw-record checks:
 
 ```bash
 pytest
@@ -117,7 +164,7 @@ Tests cover document chunking, metadata construction, year/stage retrieval const
 - Primary event evidence: StatsBomb Open Data
 - Additional analytical framework: FIFA Technical Study Group material
 
-Each processed match document records its own source URLs and intended use. See [DATA_CARD.md](DATA_CARD.md) and [MODEL_CARD.md](MODEL_CARD.md) for scope, limitations, and responsible-use notes.
+Each processed match document records its own source URLs and intended use. See [data methodology](docs/data-methodology.md), [data card](DATA_CARD.md) and [model card](MODEL_CARD.md) for scope, limitations, and responsible-use notes.
 
 ## Known limitations
 
